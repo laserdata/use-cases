@@ -6,4 +6,4 @@ Each folder is one use case: the problem, runnable tests, the published results 
 
 | Use case | What it shows |
 |---|---|
-| [bounded-memory-under-pressure](bounded-memory-under-pressure/) | Memory and CPU of the Laser Streams server and Laser SDK clients through a 7-million-record consumer backlog, a 60-second server outage and restarts, measured on Google Cloud VMs |
+| [bounded-memory-larger-volume](bounded-memory-larger-volume/) | Memory of the Laser Streams server and Laser SDK clients on a 3-node LaserData Cloud cluster through a 7-million-record backlog, a network outage and a server restart |
