@@ -1,0 +1,18 @@
+{
+  "keyword_hits_unique": 1292,
+  "drawn": 150,
+  "sample": 126,
+  "seed": 20261203,
+  "relevant_in_sample": 20,
+  "relevant_share": 0.159,
+  "share_95ci": [
+    0.095,
+    0.223
+  ],
+  "estimated_relevant": 210,
+  "estimated_relevant_low": 122,
+  "relevant_by_problem": {
+    "lost_or_blocked_while_unreachable": 14,
+    "duplicated_or_reordered_after_reconnect": 6
+  }
+}

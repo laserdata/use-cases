@@ -1,0 +1,154 @@
+{
+  "cluster": "LaserData Cloud, cluster mode, 3 nodes", "cluster_region": "us-central1.gcp",
+  "laser_sdk": "0.9.1",
+  "python": "3.12.3",
+  "client_host_cpu": "Architecture:                            x86_64", "client_cores": 64,
+  "client_zone": "us-central1-a",
+  "client_machine": "n2-standard-64",
+  "test": "live", "scale": 1, "rate": 150, "gateways": 50, "readers_per_gateway": 4,
+  "readers": 200, "ramp_readers": "0:24,120:48,240:100,360:200", "ramp_rates": "480:1000,600:2500,720:5000",
+  "goal_x": 5, "goal_at": 600, "goal_for": 10, "final_x": 5, "final_at": 1200, "final_for": 60,
+  "wave_at": 900, "wave_down_s": 2, "wave_every": 3,
+  "schedule": "0:150,600:750,610:150,1200:750,1260:150", "phases": "0:warmup,60:steady,600:goal,610:after-goal,900:reconnect,960:steady-2,1200:final,1260:after-final", "duration_s": 1800,
+  "partitions": 2, "matches": 200, "linger_ms": 20, "record_bytes": 256,
+  "batches_per_s_planned": 100,
+  "sdk_runtime_threads_per_process": 2, "read_mode": "direct", "commit_ms": 2000, "max_wait_ms": 1000, "retention_ms": 21600000,
+  "started": "2026-12-03T11:48:57Z"
+}
+{
+ "test": "live",
+ "pass": true,
+ "checks": {
+  "none_missing": true,
+  "none_repeated_after_catch_up": true,
+  "match_versions_in_order": true,
+  "readers_started_at_first_update": true,
+  "no_send_errors": true,
+  "not_aborted": true
+ },
+ "updates": 312000,
+ "readers": 200,
+ "deliveries_expected": 62400000,
+ "deliveries": 62400000,
+ "counts": {
+  "delivered": 62400000,
+  "reread": 7091,
+  "unexpected_repeat": 0,
+  "missing": 0,
+  "version_out_of_order": 0,
+  "errors": 3,
+  "rebuilds": 6
+ },
+ "unfinished_readers": [],
+ "not_from_first": [],
+ "producer": {
+  "batches": 158352,
+  "batches_per_s": 88.0,
+  "send_p50_ms": 4.22,
+  "send_p99_ms": 8.63,
+  "send_max_ms": 800.61,
+  "max_behind_schedule_s": 0.846,
+  "partitions": 2,
+  "matches": 200,
+  "tick_ms": 20.0,
+  "seconds": 1800.0
+ },
+ "latency_ms": {
+  "all_live": {
+   "n": 62374123,
+   "p50": 6.64,
+   "p90": 13.72,
+   "p99": 19.82,
+   "p999": 39.0,
+   "max": 2898.5
+  },
+  "phases": {
+   "warmup": {
+    "n": 1800000,
+    "p50": 6.31,
+    "p90": 13.05,
+    "p99": 30.41,
+    "p999": 117.69,
+    "max": 245.85
+   },
+   "steady": {
+    "n": 16200000,
+    "p50": 6.19,
+    "p90": 12.54,
+    "p99": 17.77,
+    "p999": 41.81,
+    "max": 673.74
+   },
+   "goal": {
+    "n": 1500000,
+    "p50": 11.93,
+    "p90": 17.42,
+    "p99": 24.68,
+    "p999": 36.02,
+    "max": 48.0
+   },
+   "after-goal": {
+    "n": 8697043,
+    "p50": 6.25,
+    "p90": 12.8,
+    "p99": 16.41,
+    "p999": 25.93,
+    "max": 246.94
+   },
+   "reconnect": {
+    "n": 1777080,
+    "p50": 6.38,
+    "p90": 12.92,
+    "p99": 31.65,
+    "p999": 1294.75,
+    "max": 2898.5
+   },
+   "steady-2": {
+    "n": 7200000,
+    "p50": 6.25,
+    "p90": 12.54,
+    "p99": 15.46,
+    "p999": 20.84,
+    "max": 232.66
+   },
+   "final": {
+    "n": 9000000,
+    "p50": 12.17,
+    "p90": 17.77,
+    "p99": 25.68,
+    "p999": 39.78,
+    "max": 271.66
+   },
+   "after-final": {
+    "n": 16200000,
+    "p50": 6.19,
+    "p90": 12.8,
+    "p99": 15.61,
+    "p999": 21.04,
+    "max": 236.4
+   }
+  },
+  "catchup": {
+   "n": 24104,
+   "p50": 3107.89,
+   "p90": 4188.97,
+   "p99": 4911.9,
+   "p999": 5214.08,
+   "max": 5327.43
+  }
+ },
+ "client_cpu_pct_of_vm_max": 57.9,
+ "client_cpu_pct_of_vm_by_phase": {
+  "warmup": 18.8,
+  "steady": 18.7,
+  "goal": 57.4,
+  "after-goal": 18.8,
+  "reconnect": 31.0,
+  "steady-2": 18.1,
+  "final": 57.9,
+  "after-final": 18.7
+ },
+ "abort": null,
+ "reconnect_max_s": 2.877
+}
+status 0

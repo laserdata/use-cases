@@ -1,0 +1,5 @@
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+group g stopped, 20 MiB unread, after 45 s: 20.5 MiB
+['Consumer group with ID: g deleted for topic with ID: events and stream with ID: local']
+45 s after deleting group g: 0.0 MiB

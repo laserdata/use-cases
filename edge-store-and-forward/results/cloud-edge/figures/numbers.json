@@ -1,0 +1,782 @@
+[
+  {
+    "dir": "rep-1-outage-10",
+    "label": "cloud-edge",
+    "env": {
+      "edge_server": "apache/iggy:0.10.0",
+      "edge_topic": "persisted, max 40GB",
+      "edge_memory_pool": "as shipped",
+      "cloud": "LaserData Cloud",
+      "laser_sdk": "0.9.1",
+      "python": "3.12.3",
+      "arch": "aarch64",
+      "edge_cores": 2,
+      "edge_zone": "us-central1-a",
+      "edge_machine": "t2a-standard-2",
+      "test": "outage-10",
+      "scale": 1,
+      "rate": 4000,
+      "partitions": 4,
+      "plan": {
+        "rate": 4000,
+        "partitions": 4,
+        "online_before_s": 300,
+        "outage_s": 600,
+        "online_after_s": 900,
+        "records": 7200000,
+        "backlog_records": 2400000
+      },
+      "started": "2026-12-02T10:32:50Z"
+    },
+    "test": "outage-10",
+    "rate": 4000,
+    "records": 7200000,
+    "device_send_errors": 0,
+    "outage_s": 600.1,
+    "outage_records": 2400202,
+    "peak_backlog_records": 2412200,
+    "catch_up_s": 27.0,
+    "forward_rate_median_catch_up": 119500,
+    "forward_rate_peak": 148000,
+    "failed_sends": 1,
+    "reconnect_attempts": 60,
+    "already_in_cloud": 0,
+    "missing": 0,
+    "duplicates": 0,
+    "out_of_order": 0,
+    "received": 7200000,
+    "edge_offset_gaps": 0,
+    "acks": {
+      "before": {
+        "p50_ms_median": 3.51,
+        "p99_ms_median": 4.33,
+        "p99_ms_max": 32.04,
+        "records_per_s_median": 4000.0
+      },
+      "outage": {
+        "p50_ms_median": 3.73,
+        "p99_ms_median": 4.38,
+        "p99_ms_max": 30.66,
+        "records_per_s_median": 4000.0
+      },
+      "catch-up": {
+        "p50_ms_median": 4.59,
+        "p99_ms_median": 7.4,
+        "p99_ms_max": 17.35,
+        "records_per_s_median": 4000.0
+      },
+      "after": {
+        "p50_ms_median": 3.46,
+        "p99_ms_median": 4.22,
+        "p99_ms_max": 30.41,
+        "records_per_s_median": 4000.0
+      }
+    },
+    "proc": {
+      "server": {
+        "before": {
+          "mem_peak_mib": 1363.2,
+          "mem_median_mib": 733.9,
+          "cpu_median_pct": 14.6,
+          "cpu_p95_pct": 15.2,
+          "rss_peak_mib": 113.8
+        },
+        "outage": {
+          "mem_peak_mib": 3895.0,
+          "mem_median_mib": 2633.6,
+          "cpu_median_pct": 4.4,
+          "cpu_p95_pct": 4.8,
+          "rss_peak_mib": 101.7
+        },
+        "catch-up": {
+          "mem_peak_mib": 4016.6,
+          "mem_median_mib": 3957.3,
+          "cpu_median_pct": 15.4,
+          "cpu_p95_pct": 19.6,
+          "rss_peak_mib": 101.8
+        },
+        "after": {
+          "mem_peak_mib": 6581.6,
+          "mem_median_mib": 5747.7,
+          "cpu_median_pct": 14.3,
+          "cpu_p95_pct": 15.3,
+          "rss_peak_mib": 107.0
+        }
+      },
+      "forwarder": {
+        "before": {
+          "mem_peak_mib": 104.1,
+          "mem_median_mib": 104.1,
+          "cpu_median_pct": 17.0,
+          "cpu_p95_pct": 18.0
+        },
+        "outage": {
+          "mem_peak_mib": 104.3,
+          "mem_median_mib": 104.3,
+          "cpu_median_pct": 0.0,
+          "cpu_p95_pct": 1.0
+        },
+        "catch-up": {
+          "mem_peak_mib": 247.6,
+          "mem_median_mib": 221.4,
+          "cpu_median_pct": 80.0,
+          "cpu_p95_pct": 128.9
+        },
+        "after": {
+          "mem_peak_mib": 229.9,
+          "mem_median_mib": 229.9,
+          "cpu_median_pct": 17.0,
+          "cpu_p95_pct": 19.0
+        }
+      },
+      "devices": {
+        "before": {
+          "mem_peak_mib": 38.8,
+          "mem_median_mib": 38.8,
+          "cpu_median_pct": 3.0,
+          "cpu_p95_pct": 4.0
+        },
+        "outage": {
+          "mem_peak_mib": 38.8,
+          "mem_median_mib": 38.8,
+          "cpu_median_pct": 4.0,
+          "cpu_p95_pct": 5.0
+        },
+        "catch-up": {
+          "mem_peak_mib": 38.8,
+          "mem_median_mib": 38.8,
+          "cpu_median_pct": 4.0,
+          "cpu_p95_pct": 5.0
+        },
+        "after": {
+          "mem_peak_mib": 38.8,
+          "mem_median_mib": 38.8,
+          "cpu_median_pct": 3.0,
+          "cpu_p95_pct": 4.0
+        }
+      }
+    },
+    "cloud": {
+      "cpu": {
+        "before": {
+          "median_pct": 3.0,
+          "max_pct": 12.1
+        },
+        "outage": {
+          "median_pct": 2.0,
+          "max_pct": 3.0
+        },
+        "catch-up": {
+          "median_pct": 20.2,
+          "max_pct": 46.0
+        },
+        "after": {
+          "median_pct": 3.0,
+          "max_pct": 12.0
+        }
+      },
+      "cpu_max_pct": 46.0,
+      "under_replicated_max": 0,
+      "below_quorum_max": 0,
+      "restarts": 0,
+      "nodes": 3,
+      "samples": 1812
+    },
+    "disk_at_cut_mib": 1236.97,
+    "disk_at_restore_mib": 3696.05,
+    "disk_peak_mib": 7391.65,
+    "backlog_disk_per_data": 1.049,
+    "t": {
+      "start": 1796207575.5051408,
+      "cut": 1796207875.5049672,
+      "restore": 1796208475.5555842,
+      "caught_up": 1796208502.5221813,
+      "end": 1796209376.2224076
+    }
+  },
+  {
+    "dir": "rep-1-outage-30",
+    "label": "cloud-edge",
+    "env": {
+      "edge_server": "apache/iggy:0.10.0",
+      "edge_topic": "persisted, max 40GB",
+      "edge_memory_pool": "as shipped",
+      "cloud": "LaserData Cloud",
+      "laser_sdk": "0.9.1",
+      "python": "3.12.3",
+      "arch": "aarch64",
+      "edge_cores": 2,
+      "edge_zone": "us-central1-a",
+      "edge_machine": "t2a-standard-2",
+      "test": "outage-30",
+      "scale": 1,
+      "rate": 4000,
+      "partitions": 4,
+      "plan": {
+        "rate": 4000,
+        "partitions": 4,
+        "online_before_s": 300,
+        "outage_s": 1800,
+        "online_after_s": 1200,
+        "records": 13200000,
+        "backlog_records": 7200000
+      },
+      "started": "2026-12-02T11:04:26Z"
+    },
+    "test": "outage-30",
+    "rate": 4000,
+    "records": 13200000,
+    "device_send_errors": 0,
+    "outage_s": 1800.0,
+    "outage_records": 7200197,
+    "peak_backlog_records": 7216200,
+    "catch_up_s": 74.4,
+    "forward_rate_median_catch_up": 115000,
+    "forward_rate_peak": 146000,
+    "failed_sends": 1,
+    "reconnect_attempts": 180,
+    "already_in_cloud": 0,
+    "missing": 0,
+    "duplicates": 0,
+    "out_of_order": 0,
+    "received": 13200000,
+    "edge_offset_gaps": 0,
+    "acks": {
+      "before": {
+        "p50_ms_median": 3.3,
+        "p99_ms_median": 4.01,
+        "p99_ms_max": 12.87,
+        "records_per_s_median": 4000.0
+      },
+      "outage": {
+        "p50_ms_median": 3.4,
+        "p99_ms_median": 3.95,
+        "p99_ms_max": 40.58,
+        "records_per_s_median": 4000.0
+      },
+      "catch-up": {
+        "p50_ms_median": 4.49,
+        "p99_ms_median": 7.27,
+        "p99_ms_max": 20.97,
+        "records_per_s_median": 4000.0
+      },
+      "after": {
+        "p50_ms_median": 3.34,
+        "p99_ms_median": 4.04,
+        "p99_ms_max": 16.32,
+        "records_per_s_median": 4000.0
+      }
+    },
+    "proc": {
+      "server": {
+        "before": {
+          "mem_peak_mib": 1363.9,
+          "mem_median_mib": 736.6,
+          "cpu_median_pct": 13.9,
+          "cpu_p95_pct": 14.3,
+          "rss_peak_mib": 113.8
+        },
+        "outage": {
+          "mem_peak_mib": 6863.8,
+          "mem_median_mib": 5165.1,
+          "cpu_median_pct": 3.7,
+          "cpu_p95_pct": 4.1,
+          "rss_peak_mib": 107.7
+        },
+        "catch-up": {
+          "mem_peak_mib": 6843.1,
+          "mem_median_mib": 6482.6,
+          "cpu_median_pct": 17.0,
+          "cpu_p95_pct": 19.7,
+          "rss_peak_mib": 107.8
+        },
+        "after": {
+          "mem_peak_mib": 6773.4,
+          "mem_median_mib": 6692.8,
+          "cpu_median_pct": 14.0,
+          "cpu_p95_pct": 14.5,
+          "rss_peak_mib": 108.7
+        }
+      },
+      "forwarder": {
+        "before": {
+          "mem_peak_mib": 101.7,
+          "mem_median_mib": 101.7,
+          "cpu_median_pct": 16.0,
+          "cpu_p95_pct": 17.0
+        },
+        "outage": {
+          "mem_peak_mib": 101.7,
+          "mem_median_mib": 74.9,
+          "cpu_median_pct": 0.0,
+          "cpu_p95_pct": 1.0
+        },
+        "catch-up": {
+          "mem_peak_mib": 264.1,
+          "mem_median_mib": 223.1,
+          "cpu_median_pct": 90.1,
+          "cpu_p95_pct": 116.9
+        },
+        "after": {
+          "mem_peak_mib": 221.4,
+          "mem_median_mib": 221.4,
+          "cpu_median_pct": 17.0,
+          "cpu_p95_pct": 18.0
+        }
+      },
+      "devices": {
+        "before": {
+          "mem_peak_mib": 38.8,
+          "mem_median_mib": 38.8,
+          "cpu_median_pct": 3.0,
+          "cpu_p95_pct": 4.0
+        },
+        "outage": {
+          "mem_peak_mib": 38.8,
+          "mem_median_mib": 38.8,
+          "cpu_median_pct": 3.0,
+          "cpu_p95_pct": 4.0
+        },
+        "catch-up": {
+          "mem_peak_mib": 38.8,
+          "mem_median_mib": 38.8,
+          "cpu_median_pct": 3.0,
+          "cpu_p95_pct": 4.0
+        },
+        "after": {
+          "mem_peak_mib": 38.8,
+          "mem_median_mib": 38.8,
+          "cpu_median_pct": 3.0,
+          "cpu_p95_pct": 4.0
+        }
+      }
+    },
+    "cloud": {
+      "cpu": {
+        "before": {
+          "median_pct": 3.0,
+          "max_pct": 9.1
+        },
+        "outage": {
+          "median_pct": 2.0,
+          "max_pct": 4.0
+        },
+        "catch-up": {
+          "median_pct": 25.3,
+          "max_pct": 46.3
+        },
+        "after": {
+          "median_pct": 3.0,
+          "max_pct": 9.1
+        }
+      },
+      "cpu_max_pct": 46.3,
+      "under_replicated_max": 0,
+      "below_quorum_max": 0,
+      "restarts": 0,
+      "nodes": 3,
+      "samples": 3310
+    },
+    "disk_at_cut_mib": 1235.7,
+    "disk_at_restore_mib": 8617.64,
+    "disk_peak_mib": 13539.35,
+    "backlog_disk_per_data": 1.05,
+    "t": {
+      "start": 1796209470.5980601,
+      "cut": 1796209770.6032352,
+      "restore": 1796211570.6524389,
+      "caught_up": 1796211645.0915642,
+      "end": 1796212770.9881968
+    }
+  },
+  {
+    "dir": "rep-2-outage-10",
+    "label": "cloud-edge",
+    "env": {
+      "edge_server": "apache/iggy:0.10.0",
+      "edge_topic": "persisted, max 40GB",
+      "edge_memory_pool": "as shipped",
+      "cloud": "LaserData Cloud",
+      "laser_sdk": "0.9.1",
+      "python": "3.12.3",
+      "arch": "aarch64",
+      "edge_cores": 2,
+      "edge_zone": "us-central1-a",
+      "edge_machine": "t2a-standard-2",
+      "test": "outage-10",
+      "scale": 1,
+      "rate": 4000,
+      "partitions": 4,
+      "plan": {
+        "rate": 4000,
+        "partitions": 4,
+        "online_before_s": 300,
+        "outage_s": 600,
+        "online_after_s": 900,
+        "records": 7200000,
+        "backlog_records": 2400000
+      },
+      "started": "2026-12-02T12:01:49Z"
+    },
+    "test": "outage-10",
+    "rate": 4000,
+    "records": 7200000,
+    "device_send_errors": 0,
+    "outage_s": 600.0,
+    "outage_records": 2400166,
+    "peak_backlog_records": 2408200,
+    "catch_up_s": 24.9,
+    "forward_rate_median_catch_up": 125000,
+    "forward_rate_peak": 156000,
+    "failed_sends": 1,
+    "reconnect_attempts": 60,
+    "already_in_cloud": 0,
+    "missing": 0,
+    "duplicates": 0,
+    "out_of_order": 0,
+    "received": 7200000,
+    "edge_offset_gaps": 0,
+    "acks": {
+      "before": {
+        "p50_ms_median": 3.3,
+        "p99_ms_median": 3.96,
+        "p99_ms_max": 17.71,
+        "records_per_s_median": 4000.0
+      },
+      "outage": {
+        "p50_ms_median": 3.36,
+        "p99_ms_median": 3.96,
+        "p99_ms_max": 18.23,
+        "records_per_s_median": 4000.0
+      },
+      "catch-up": {
+        "p50_ms_median": 4.41,
+        "p99_ms_median": 7.22,
+        "p99_ms_max": 8.75,
+        "records_per_s_median": 4000.0
+      },
+      "after": {
+        "p50_ms_median": 3.35,
+        "p99_ms_median": 4.04,
+        "p99_ms_max": 18.32,
+        "records_per_s_median": 4000.0
+      }
+    },
+    "proc": {
+      "server": {
+        "before": {
+          "mem_peak_mib": 1367.5,
+          "mem_median_mib": 738.1,
+          "cpu_median_pct": 13.9,
+          "cpu_p95_pct": 14.3,
+          "rss_peak_mib": 114.3
+        },
+        "outage": {
+          "mem_peak_mib": 3899.5,
+          "mem_median_mib": 2638.3,
+          "cpu_median_pct": 3.6,
+          "cpu_p95_pct": 4.0,
+          "rss_peak_mib": 104.7
+        },
+        "catch-up": {
+          "mem_peak_mib": 4012.4,
+          "mem_median_mib": 3957.6,
+          "cpu_median_pct": 15.9,
+          "cpu_p95_pct": 20.3,
+          "rss_peak_mib": 104.4
+        },
+        "after": {
+          "mem_peak_mib": 6738.0,
+          "mem_median_mib": 5857.3,
+          "cpu_median_pct": 13.9,
+          "cpu_p95_pct": 14.4,
+          "rss_peak_mib": 108.2
+        }
+      },
+      "forwarder": {
+        "before": {
+          "mem_peak_mib": 106.1,
+          "mem_median_mib": 106.1,
+          "cpu_median_pct": 16.0,
+          "cpu_p95_pct": 17.0
+        },
+        "outage": {
+          "mem_peak_mib": 106.3,
+          "mem_median_mib": 106.3,
+          "cpu_median_pct": 0.0,
+          "cpu_p95_pct": 1.0
+        },
+        "catch-up": {
+          "mem_peak_mib": 260.1,
+          "mem_median_mib": 240.7,
+          "cpu_median_pct": 91.0,
+          "cpu_p95_pct": 122.1
+        },
+        "after": {
+          "mem_peak_mib": 237.7,
+          "mem_median_mib": 237.7,
+          "cpu_median_pct": 17.0,
+          "cpu_p95_pct": 18.0
+        }
+      },
+      "devices": {
+        "before": {
+          "mem_peak_mib": 38.8,
+          "mem_median_mib": 38.8,
+          "cpu_median_pct": 3.0,
+          "cpu_p95_pct": 4.0
+        },
+        "outage": {
+          "mem_peak_mib": 38.8,
+          "mem_median_mib": 38.8,
+          "cpu_median_pct": 3.0,
+          "cpu_p95_pct": 4.0
+        },
+        "catch-up": {
+          "mem_peak_mib": 38.8,
+          "mem_median_mib": 38.8,
+          "cpu_median_pct": 3.0,
+          "cpu_p95_pct": 4.0
+        },
+        "after": {
+          "mem_peak_mib": 38.8,
+          "mem_median_mib": 38.8,
+          "cpu_median_pct": 3.0,
+          "cpu_p95_pct": 4.0
+        }
+      }
+    },
+    "cloud": {
+      "cpu": {
+        "before": {
+          "median_pct": 3.0,
+          "max_pct": 10.1
+        },
+        "outage": {
+          "median_pct": 1.0,
+          "max_pct": 3.0
+        },
+        "catch-up": {
+          "median_pct": 21.1,
+          "max_pct": 45.9
+        },
+        "after": {
+          "median_pct": 3.0,
+          "max_pct": 15.0
+        }
+      },
+      "cpu_max_pct": 45.9,
+      "under_replicated_max": 0,
+      "below_quorum_max": 0,
+      "restarts": 0,
+      "nodes": 3,
+      "samples": 1811
+    },
+    "disk_at_cut_mib": 1237.29,
+    "disk_at_restore_mib": 3696.36,
+    "disk_peak_mib": 7391.67,
+    "backlog_disk_per_data": 1.049,
+    "t": {
+      "start": 1796212913.0165522,
+      "cut": 1796213213.023778,
+      "restore": 1796213813.065155,
+      "caught_up": 1796213838.009105,
+      "end": 1796214713.6892083
+    }
+  },
+  {
+    "dir": "rep-2-outage-30",
+    "label": "cloud-edge",
+    "env": {
+      "edge_server": "apache/iggy:0.10.0",
+      "edge_topic": "persisted, max 40GB",
+      "edge_memory_pool": "as shipped",
+      "cloud": "LaserData Cloud",
+      "laser_sdk": "0.9.1",
+      "python": "3.12.3",
+      "arch": "aarch64",
+      "edge_cores": 2,
+      "edge_zone": "us-central1-a",
+      "edge_machine": "t2a-standard-2",
+      "test": "outage-30",
+      "scale": 1,
+      "rate": 4000,
+      "partitions": 4,
+      "plan": {
+        "rate": 4000,
+        "partitions": 4,
+        "online_before_s": 300,
+        "outage_s": 1800,
+        "online_after_s": 1200,
+        "records": 13200000,
+        "backlog_records": 7200000
+      },
+      "started": "2026-12-02T12:33:25Z"
+    },
+    "test": "outage-30",
+    "rate": 4000,
+    "records": 13200000,
+    "device_send_errors": 0,
+    "outage_s": 1800.0,
+    "outage_records": 7200190,
+    "peak_backlog_records": 7216100,
+    "catch_up_s": 75.6,
+    "forward_rate_median_catch_up": 113000,
+    "forward_rate_peak": 147000,
+    "failed_sends": 1,
+    "reconnect_attempts": 180,
+    "already_in_cloud": 0,
+    "missing": 0,
+    "duplicates": 0,
+    "out_of_order": 0,
+    "received": 13200000,
+    "edge_offset_gaps": 0,
+    "acks": {
+      "before": {
+        "p50_ms_median": 3.32,
+        "p99_ms_median": 4.0,
+        "p99_ms_max": 16.82,
+        "records_per_s_median": 4000.0
+      },
+      "outage": {
+        "p50_ms_median": 3.41,
+        "p99_ms_median": 4.06,
+        "p99_ms_max": 23.51,
+        "records_per_s_median": 4000.0
+      },
+      "catch-up": {
+        "p50_ms_median": 4.79,
+        "p99_ms_median": 7.61,
+        "p99_ms_max": 54.32,
+        "records_per_s_median": 4000.0
+      },
+      "after": {
+        "p50_ms_median": 4.11,
+        "p99_ms_median": 4.77,
+        "p99_ms_max": 19.11,
+        "records_per_s_median": 4000.0
+      }
+    },
+    "proc": {
+      "server": {
+        "before": {
+          "mem_peak_mib": 1362.1,
+          "mem_median_mib": 733.9,
+          "cpu_median_pct": 14.0,
+          "cpu_p95_pct": 14.4,
+          "rss_peak_mib": 114.3
+        },
+        "outage": {
+          "mem_peak_mib": 6914.2,
+          "mem_median_mib": 5171.5,
+          "cpu_median_pct": 3.7,
+          "cpu_p95_pct": 4.0,
+          "rss_peak_mib": 107.7
+        },
+        "catch-up": {
+          "mem_peak_mib": 6911.6,
+          "mem_median_mib": 5907.6,
+          "cpu_median_pct": 16.9,
+          "cpu_p95_pct": 20.1,
+          "rss_peak_mib": 107.6
+        },
+        "after": {
+          "mem_peak_mib": 6833.2,
+          "mem_median_mib": 6763.4,
+          "cpu_median_pct": 15.0,
+          "cpu_p95_pct": 15.9,
+          "rss_peak_mib": 106.4
+        }
+      },
+      "forwarder": {
+        "before": {
+          "mem_peak_mib": 106.0,
+          "mem_median_mib": 106.0,
+          "cpu_median_pct": 16.0,
+          "cpu_p95_pct": 17.0
+        },
+        "outage": {
+          "mem_peak_mib": 106.2,
+          "mem_median_mib": 106.2,
+          "cpu_median_pct": 0.0,
+          "cpu_p95_pct": 1.0
+        },
+        "catch-up": {
+          "mem_peak_mib": 264.7,
+          "mem_median_mib": 228.3,
+          "cpu_median_pct": 94.0,
+          "cpu_p95_pct": 112.3
+        },
+        "after": {
+          "mem_peak_mib": 228.3,
+          "mem_median_mib": 228.3,
+          "cpu_median_pct": 18.0,
+          "cpu_p95_pct": 20.0
+        }
+      },
+      "devices": {
+        "before": {
+          "mem_peak_mib": 38.9,
+          "mem_median_mib": 38.9,
+          "cpu_median_pct": 3.0,
+          "cpu_p95_pct": 4.0
+        },
+        "outage": {
+          "mem_peak_mib": 38.9,
+          "mem_median_mib": 38.9,
+          "cpu_median_pct": 3.0,
+          "cpu_p95_pct": 4.0
+        },
+        "catch-up": {
+          "mem_peak_mib": 39.0,
+          "mem_median_mib": 38.9,
+          "cpu_median_pct": 3.0,
+          "cpu_p95_pct": 4.0
+        },
+        "after": {
+          "mem_peak_mib": 39.0,
+          "mem_median_mib": 39.0,
+          "cpu_median_pct": 3.0,
+          "cpu_p95_pct": 4.0
+        }
+      }
+    },
+    "cloud": {
+      "cpu": {
+        "before": {
+          "median_pct": 3.0,
+          "max_pct": 5.0
+        },
+        "outage": {
+          "median_pct": 1.0,
+          "max_pct": 3.0
+        },
+        "catch-up": {
+          "median_pct": 22.3,
+          "max_pct": 45.0
+        },
+        "after": {
+          "median_pct": 3.0,
+          "max_pct": 7.1
+        }
+      },
+      "cpu_max_pct": 45.0,
+      "under_replicated_max": 0,
+      "below_quorum_max": 0,
+      "restarts": 0,
+      "nodes": 3,
+      "samples": 3310
+    },
+    "disk_at_cut_mib": 1235.8,
+    "disk_at_restore_mib": 8617.77,
+    "disk_peak_mib": 13539.37,
+    "backlog_disk_per_data": 1.05,
+    "t": {
+      "start": 1796214810.4553492,
+      "cut": 1796215110.4643161,
+      "restore": 1796216910.511782,
+      "caught_up": 1796216986.0826645,
+      "end": 1796218110.9932153
+    }
+  }
+]

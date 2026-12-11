@@ -1,0 +1,17 @@
+{
+  "mode": "window",
+  "minutes": [
+    20,
+    30
+  ],
+  "records_read": 1468263,
+  "copies_in_scope": 1223949,
+  "events_in_scope": 1200013,
+  "extra_copies_in_log": 23936,
+  "tenant_minutes": 10000,
+  "units": 1201108830,
+  "mismatches_vs_billed": 0,
+  "mismatches_vs_truth": 0,
+  "seconds": 148.63,
+  "records_per_s": 9879
+}

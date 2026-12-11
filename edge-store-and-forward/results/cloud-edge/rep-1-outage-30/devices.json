@@ -1,0 +1,9 @@
+{
+  "records": 13200000,
+  "rate_target": 4000,
+  "seconds": 3300.0,
+  "achieved_rate": 4000,
+  "send_errors": 0,
+  "partitions": 4,
+  "devices": 64
+}

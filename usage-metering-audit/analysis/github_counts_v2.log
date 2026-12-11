@@ -1,0 +1,21 @@
+duplicates confluentinc/librdkafka 31
+duplicates confluentinc/confluent-kafka-go 6
+duplicates confluentinc/confluent-kafka-python 8
+duplicates IBM/sarama 10
+duplicates segmentio/kafka-go 4
+duplicates tulios/kafkajs 11
+duplicates strimzi/strimzi-kafka-operator 16
+duplicates redpanda-data/redpanda 64
+duplicates apache/pulsar 107
+duplicates nats-io/nats-server 49
+replay confluentinc/librdkafka 26
+replay confluentinc/confluent-kafka-go 12
+replay confluentinc/confluent-kafka-python 13
+replay IBM/sarama 5
+replay segmentio/kafka-go 3
+replay tulios/kafkajs 9
+replay strimzi/strimzi-kafka-operator 0
+replay redpanda-data/redpanda 24
+replay apache/pulsar 43
+replay nats-io/nats-server 4
+{'duplicates': 306, 'replay': 139}

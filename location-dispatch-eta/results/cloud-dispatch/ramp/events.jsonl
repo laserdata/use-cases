@@ -1,0 +1,13 @@
+{"t": 1796295930.168657, "test": "dispatch", "event": "setup", "stream": "mobility", "partitions": 8, "retention_ms": 21600000.0}
+{"t": 1796295930.2803776, "test": "dispatch", "event": "dispatch_start", "index": 1, "life": 1, "partitions": [1]}
+{"t": 1796295930.281294, "test": "dispatch", "event": "dispatch_start", "index": 3, "life": 1, "partitions": [3]}
+{"t": 1796295930.2818465, "test": "dispatch", "event": "dispatch_start", "index": 5, "life": 1, "partitions": [5]}
+{"t": 1796295930.3232539, "test": "dispatch", "event": "dispatch_start", "index": 4, "life": 1, "partitions": [4]}
+{"t": 1796295930.3232872, "test": "dispatch", "event": "dispatch_start", "index": 7, "life": 1, "partitions": [7]}
+{"t": 1796295930.3239849, "test": "dispatch", "event": "dispatch_start", "index": 0, "life": 1, "partitions": [0]}
+{"t": 1796295930.3245308, "test": "dispatch", "event": "dispatch_start", "index": 2, "life": 1, "partitions": [2]}
+{"t": 1796295930.3245716, "test": "dispatch", "event": "dispatch_start", "index": 6, "life": 1, "partitions": [6]}
+{"t": 1796295945.0138772, "test": "dispatch", "event": "gateway_start", "index": 1, "partitions": [1, 5], "drivers": 62500}
+{"t": 1796295945.0138967, "test": "dispatch", "event": "gateway_start", "index": 0, "partitions": [0, 4], "drivers": 62500}
+{"t": 1796295945.014022, "test": "dispatch", "event": "gateway_start", "index": 2, "partitions": [2, 6], "drivers": 62500}
+{"t": 1796295945.0145497, "test": "dispatch", "event": "gateway_start", "index": 3, "partitions": [3, 7], "drivers": 62500}

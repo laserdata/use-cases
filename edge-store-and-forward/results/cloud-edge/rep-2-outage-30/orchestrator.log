@@ -1,0 +1,6 @@
+started outage-30 rep 2 at 12:33:42
+{'records': 13200000, 'rate_target': 4000, 'seconds': 3300.0, 'achieved_rate': 4000, 'send_errors': 0, 'partitions': 4, 'devices': 64}
+{'forwarded': 13200000, 'peak_backlog_records': 7216100, 'catch_up_seconds': 75.6, 'failed_sends': 180, 'reconnects': 180, 'already_in_cloud_after_failed_send': 0, 'fwd_batch': 1000}
+{'records_expected': 13200000, 'received_unique': 13200000, 'missing': 0, 'duplicates': 0, 'out_of_range': 0, 'out_of_order': 0, 'edge_offset_gaps': 0, 'edge_offset_repeats': 0, 'missing_ranges': [], 'per_partition': {0: {'records': 2887500, 'out_of_order': 0, 'edge_offset_gaps': 0, 'edge_offset_repeats': 0, 'last_edge_offset': 2887499}, 1: {'records': 3299900, 'out_of_order': 0, 'edge_offset_gaps': 0, 'edge_offset_repeats': 0, 'last_edge_offset': 3299899}, 2: {'records': 4743800, 'out_of_order': 0, 'edge_offset_gaps': 0, 'edge_offset_repeats': 0, 'last_edge_offset': 4743799}, 3: {'records': 2268800, 'out_of_order': 0, 'edge_offset_gaps': 0, 'edge_offset_repeats': 0, 'last_edge_offset': 2268799}}}
+status 0
+finished outage-30 rep 2 at 13:30:46 -> edge-store-and-forward/results/cloud-edge/rep-2-outage-30

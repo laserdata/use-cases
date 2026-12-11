@@ -1,0 +1,33 @@
+{
+  "method": "Step 2 of the issue analysis: relevance check of the deduplicated keyword hits from collect_hits.py.\n\n  python3 analysis/classify.py sample     draws a seeded random sample from each source and writes\n                                          classified_<source>.csv with an empty `relevant` column\n  (the sample is then read by hand: relevant = 1 when the issue or comment describes one of the three\n   problems in a streaming or messaging system, 0 otherwise; `problem` = 1, 2 or 3 as in mine_issues.py)\n  python3 analysis/classify.py count      scales each source's relevant share in the sample to its\n                                          deduplicated hit count and writes issue_classified.json\n\nA source whose estimate is low volume (under MIN_KEEP) is not named in the post.\n",
+  "seed": 20261203,
+  "min_keep": 100,
+  "kept_sources": [
+    "github"
+  ],
+  "github": {
+    "unique_hits": 1041,
+    "classified": 150,
+    "relevant_in_sample": 46,
+    "relevant_share": 0.307,
+    "relevant_by_problem_in_sample": {
+      "1": 12,
+      "2": 32,
+      "3": 2
+    },
+    "relevant_estimate": 319
+  },
+  "hackernews": {
+    "unique_hits": 1220,
+    "classified": 150,
+    "relevant_in_sample": 7,
+    "relevant_share": 0.047,
+    "relevant_by_problem_in_sample": {
+      "1": 2,
+      "2": 4,
+      "3": 1
+    },
+    "relevant_estimate": 57
+  },
+  "stackoverflow": "not counted: the Stack Exchange API throttled this IP (HTTP 400/429) on 2026-12-03"
+}

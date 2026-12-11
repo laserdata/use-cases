@@ -1,0 +1,16 @@
+{
+  "cluster": "LaserData Cloud, cluster mode, 3 nodes", "cluster_region": "us-central1.gcp",
+  "laser_sdk": "0.9.1",
+  "python": "3.12.3",
+  "client_host_cpu": "Architecture:                            x86_64", "client_cores": 16,
+  "client_zone": "us-central1-a",
+  "client_machine": "n2-standard-16",
+  "test": "smoke", "scale": 1, "rate": 3000, "spike_x": 5, "spike_at": 300, "spike_for": 120,
+  "schedule": "", "restarts": "", "restart_delay_s": 5,
+  "catalog_partitions": 2, "order_partitions": 1,
+  "linger_ms": 20, "max_batch": 100, "max_wait_ms": 1000, "min_count": 1, "rebuild_rate": 50000,
+  "started": "2026-12-05T10:37:05Z"
+}
+wrote 1000
+read 1000 of 1000
+status 0

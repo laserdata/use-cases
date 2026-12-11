@@ -1,0 +1,10 @@
+{
+  "server": "Laser Streams 0.10.4",
+  "server_source": "LaserData Cloud console, as reported to the lead during the runs on 2026-12-05 (the console reports the build as 0.10.4); no results file records the server version",
+  "client_sdk": "Laser SDK 0.9.1 for Python (laser-sdk on PyPI)",
+  "client_sdk_source": "env.json laser_sdk in every run folder; requirements.txt",
+  "client_language": "Python 3.12.3",
+  "client_language_source": "env.json python in every run folder",
+  "client_machine": "Google Cloud n2-standard-16 in us-central1-a",
+  "client_machine_source": "env.json client_machine and client_zone in every run folder"
+}

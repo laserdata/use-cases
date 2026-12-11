@@ -1,0 +1,1 @@
+{"sends": 0, "send_errors": {}, "records": 205380, "batches": 66323, "max_behind_schedule_s": 1.505, "seconds": 724.9, "per_partition": [103218, 102162], "matches": 200, "partitions": 2, "tick_ms": 20.0, "batches_per_s": 91.5, "send_p50_ms": 4.01, "send_p99_ms": 9.47, "send_max_ms": 747.94, "aborted": true, "duration_s": 840.0}

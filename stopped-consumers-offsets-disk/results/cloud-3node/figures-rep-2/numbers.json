@@ -1,0 +1,91 @@
+{
+  "sources": {
+    "stopped": "results/cloud-3node/rep-2-stopped",
+    "retention": "results/cloud-3node/rep-1-retention"
+  },
+  "stopped": {
+    "partitions": 2,
+    "rate": 2000,
+    "expiry_min": 10.0,
+    "max_topic_gib": 2.0,
+    "before_min": 10.0,
+    "stopped_min": 120.0,
+    "records": 22800000,
+    "received_unique": 22800000,
+    "missing": 0,
+    "duplicates": 0,
+    "all_resumed_exactly": true,
+    "resume_position": {
+      "0": {
+        "stored": 598799,
+        "first_after_resume": 598800,
+        "exact": true,
+        "last_before_stop": 598799
+      },
+      "1": {
+        "stored": 598700,
+        "first_after_resume": 598701,
+        "exact": true,
+        "last_before_stop": 598700
+      }
+    },
+    "catch_up_seconds": 1658.1,
+    "records_during_stop": 14400186,
+    "t": {
+      "start": 1796222671.5657887,
+      "stop": 1796223271.6316,
+      "resume": 1796230471.7245996,
+      "caught_up": 1796232132.3743095,
+      "produced": 1796234072.866213,
+      "end": 1796234734.6568599
+    },
+    "consumer_peak_catch_up_mib": 77.2,
+    "consumer_peak_run_mib": 77.6,
+    "received_before_stop": 1197501,
+    "received_after_resume": 21602499,
+    "producer_errors": 0,
+    "server": {
+      "cpu_max_pct": 13.1,
+      "under_replicated_max": 0,
+      "below_quorum_max": 0,
+      "restarts": 0
+    },
+    "log_start_passed_stored_offset": false,
+    "disk": {
+      "before": {
+        "max_mib": 1230.0,
+        "min_mib": 0.0
+      },
+      "stopped": {
+        "max_mib": 16039.0,
+        "min_mib": 1231.0
+      },
+      "after_tail": {
+        "max_mib": 925.0,
+        "min_mib": 923.0
+      }
+    },
+    "disk_limit_with_active_mib": 4096.0,
+    "disk_at_resume_mib": 16039.0,
+    "disk_at_resume_min_mib": 16032.0,
+    "disk_growth_gib_per_hour": 7.23,
+    "disk_base_abs_mib": 3875.0,
+    "disk_ratio_at_resume": 1.05,
+    "minutes_back_within_limit": 1.4
+  },
+  "retention": {
+    "minutes": 60.9,
+    "rate": 2000,
+    "log_start_end": 2997900,
+    "disk": {
+      "all": {
+        "max_mib": 3414.0,
+        "min_mib": 0.0
+      },
+      "last_30_min": {
+        "max_mib": 3414.0,
+        "min_mib": 1259.0
+      }
+    }
+  }
+}

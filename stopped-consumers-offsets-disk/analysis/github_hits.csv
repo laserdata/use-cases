@@ -1,0 +1,501 @@
+repo,number,url,title,created,themes
+IBM/sarama,226,https://github.com/IBM/sarama/issues/226,Uncommited offset error from Kafka server when sarama library is used. ,2014-12-16,position_lost
+IBM/sarama,228,https://github.com/IBM/sarama/issues/228,NewConsumer blocking,2014-12-17,position_lost
+IBM/sarama,452,https://github.com/IBM/sarama/issues/452,kafka consumer group expired?,2015-05-20,position_lost
+IBM/sarama,474,https://github.com/IBM/sarama/issues/474,How to handle a closed message channel?,2015-06-16,position_lost
+IBM/sarama,546,https://github.com/IBM/sarama/issues/546,Timeout issue in consumer on broker death,2015-09-29,position_lost
+IBM/sarama,661,https://github.com/IBM/sarama/issues/661,Sarama completely hangs(doesn't send) somewhere when a broker goes down in case of using DNS url,2016-05-18,disk_full
+IBM/sarama,833,https://github.com/IBM/sarama/issues/833,Broker read channel returning nil?,2017-02-19,position_lost
+IBM/sarama,844,https://github.com/IBM/sarama/issues/844,"Question: Does consuming partitions ""stops"" on a kafka log roll?",2017-03-04,position_lost
+IBM/sarama,910,https://github.com/IBM/sarama/issues/910,partition consumer shutdown because the requested offset is out of range,2017-07-06,position_lost
+IBM/sarama,1034,https://github.com/IBM/sarama/issues/1034,I produced 65536 messaged but got only hundred of them consumed,2018-02-05,unread_deleted
+IBM/sarama,1091,https://github.com/IBM/sarama/issues/1091,"Support Kafka client's ""auto.offset.reset = throw exception if no offset"" setting",2018-04-26,position_lost
+IBM/sarama,1500,https://github.com/IBM/sarama/issues/1500,Multiple consumers in consumer group get claim for the same partition,2019-09-26,unread_deleted
+IBM/sarama,1540,https://github.com/IBM/sarama/issues/1540,"Reading Azure event hubs fails with ""kafka: response did not contain all the expected topic/partition blocks""",2019-11-15,position_lost
+IBM/sarama,2365,https://github.com/IBM/sarama/issues/2365,Sarama should implement KIP-320,2022-10-17,position_lost
+IBM/sarama,2621,https://github.com/IBM/sarama/issues/2621,Consumer stops consuming messages and lag increases,2023-08-23,unread_deleted
+IBM/sarama,2677,https://github.com/IBM/sarama/issues/2677,Offsets are reset on Azure EventHubs when a consumer starts,2023-10-18,position_lost
+IBM/sarama,2682,https://github.com/IBM/sarama/issues/2682,Consumer stops consuming messages and lag increase,2023-10-23,unread_deleted|disk_full
+IBM/sarama,2855,https://github.com/IBM/sarama/issues/2855,Consumers in a consumer group stuck for 4 days after ErrOffsetOutOfRange error,2024-04-06,unread_deleted
+IBM/sarama,2982,https://github.com/IBM/sarama/issues/2982,Consumer group doesn't fetch correctly,2024-09-15,unread_deleted
+IBM/sarama,3037,https://github.com/IBM/sarama/issues/3037,Sarama TLS not working: `client has run out of available brokers to talk to: 3 errors occurred:\n\t* unexpected EOF`,2024-12-12,unread_deleted
+apache/pulsar,110,https://github.com/apache/pulsar/issues/110,100% CPU Usage on Bookies,2016-11-15,disk_full
+apache/pulsar,523,https://github.com/apache/pulsar/issues/523,Max Payload size is validated before compression,2017-06-23,disk_full
+apache/pulsar,3716,https://github.com/apache/pulsar/issues/3716,BookKeeper rack-aware placement policies,2019-02-28,disk_full
+apache/pulsar,4276,https://github.com/apache/pulsar/issues/4276,zookeeper leader log file grows and fills up disk space,2019-05-14,disk_full
+apache/pulsar,6207,https://github.com/apache/pulsar/issues/6207,[Github Action] java.lang.NullPointerException and Docker disk space issue when running tests,2020-02-04,disk_full
+apache/pulsar,6268,https://github.com/apache/pulsar/issues/6268,(Flaky-test) - no space left on device: Could not build image,2020-02-07,disk_full
+apache/pulsar,6288,https://github.com/apache/pulsar/issues/6288,Hanging ManagedLedgerBkTest.setUp,2020-02-11,disk_full
+apache/pulsar,6538,https://github.com/apache/pulsar/issues/6538,"[GitHub Action]: CI - Integration - Backwards Compatibility, failed for docker no space",2020-03-15,disk_full
+apache/pulsar,6639,https://github.com/apache/pulsar/issues/6639,The bookkeeper ledger no honoring the retention period and causing for the more disk usage.,2020-03-30,disk_full
+apache/pulsar,6847,https://github.com/apache/pulsar/issues/6847,Reader skips over large block of messages after calling `seek`,2020-04-29,disk_full
+apache/pulsar,6924,https://github.com/apache/pulsar/issues/6924,Exception creating producer on unit test using PulsarStandalone,2020-05-08,disk_full
+apache/pulsar,6935,https://github.com/apache/pulsar/issues/6935,The retention is not working due to non closing ledger,2020-05-10,disk_full
+apache/pulsar,7184,https://github.com/apache/pulsar/issues/7184,[FEATURE] Support triggering ledger rollover when maxLedgerRolloverTimeMinutes is met,2020-06-05,disk_full
+apache/pulsar,7214,https://github.com/apache/pulsar/issues/7214,bookie server's log : No ledger found while reading entry,2020-06-09,disk_full
+apache/pulsar,7391,https://github.com/apache/pulsar/issues/7391,"When creating function application, set parallelism greater than 1, and multiple jars will be copied under the same node.",2020-06-30,disk_full
+apache/pulsar,7500,https://github.com/apache/pulsar/issues/7500,"What is expected behavior when combining 100GB retention policy, 1GB backlog quota and a consumer with SubscriptionInitialPosition.Earliest setting?",2020-07-10,disk_full
+apache/pulsar,8419,https://github.com/apache/pulsar/issues/8419,multiple pulsarAdmin.topics().grantPermission calls created excessive transactions on the zookeepers,2020-11-01,disk_full
+apache/pulsar,9478,https://github.com/apache/pulsar/issues/9478," Delete the old data of the same key in topic, so as to clean up the disk space 【topic compaction enhance】",2021-02-04,disk_full
+apache/pulsar,10058,https://github.com/apache/pulsar/issues/10058,Apply-config-from-env.py to comment values,2021-03-27,disk_full
+apache/pulsar,10891,https://github.com/apache/pulsar/issues/10891,"Pulsar 2.6.1: After ZK node crash due to ""No space left on device"" - unable to recover all topics",2021-06-10,disk_full
+apache/pulsar,11962,https://github.com/apache/pulsar/issues/11962,PIP 94: Message converter at broker level,2021-09-08,disk_full
+apache/pulsar,12505,https://github.com/apache/pulsar/issues/12505,Add the backlog to the ledger of the topic's subscription,2021-10-27,disk_full
+apache/pulsar,12537,https://github.com/apache/pulsar/issues/12537,The .git directory takes up 1.42G of disk space,2021-10-29,disk_full
+apache/pulsar,12645,https://github.com/apache/pulsar/issues/12645,Pulsar Function jar file extraction fails when functions with large parallelism are created and /tmp is a mounted volume,2021-11-05,disk_full
+apache/pulsar,12693,https://github.com/apache/pulsar/issues/12693,pulsar-flink connector在broker故障后，checkpoint无法提交，且之后在flink任务批量重启后，流量突增又导致Bookie 内存溢出并批量挂掉,2021-11-09,disk_full
+apache/pulsar,13053,https://github.com/apache/pulsar/issues/13053,[Doc] add docs for backlog retention,2021-11-30,disk_full
+apache/pulsar,13167,https://github.com/apache/pulsar/issues/13167,Not enough non-faulty bookies available,2021-12-07,disk_full
+apache/pulsar,13664,https://github.com/apache/pulsar/issues/13664,Get topics list Timeout,2022-01-07,disk_full
+apache/pulsar,13925,https://github.com/apache/pulsar/issues/13925,[Help Wanted] Can not estimate *lag* correctly using Admin REST API,2022-01-24,unread_deleted
+apache/pulsar,14923,https://github.com/apache/pulsar/issues/14923,Disk space is not freed,2022-03-29,disk_full
+apache/pulsar,15332,https://github.com/apache/pulsar/issues/15332,ledgers not getting deleted when disk used exceeds threshold on all bookies,2022-04-26,disk_full
+apache/pulsar,15776,https://github.com/apache/pulsar/issues/15776,bookie failed to decommission successfully,2022-05-25,disk_full
+apache/pulsar,16859,https://github.com/apache/pulsar/issues/16859,[broker] Cursor status has always been SwitchingLedger and  pendingMarkDeleteOps has accumulated tens of thousands of requests,2022-07-29,disk_full
+apache/pulsar,20320,https://github.com/apache/pulsar/issues/20320,bookkeeper storage ledgers did not auto delete [Bug] ,2023-05-14,disk_full
+apache/pulsar,20688,https://github.com/apache/pulsar/issues/20688,"[Bug] Function becomes unresponse, does not exit on failure to unpack nar files",2023-06-29,disk_full
+apache/pulsar,22901,https://github.com/apache/pulsar/issues/22901,[Bug] Major compaction is not recovered automatically after the disk is writable again,2024-06-13,disk_full
+apache/pulsar,23599,https://github.com/apache/pulsar/issues/23599,[Bug] brokies ledger data cannot be released,2024-11-14,disk_full
+apache/pulsar,24487,https://github.com/apache/pulsar/issues/24487,[Bug]Bookie Auto-Crash During macOS Sleep When Running Pulsar via Docker,2025-07-04,disk_full
+apache/pulsar,25065,https://github.com/apache/pulsar/issues/25065,[Bug] The bookie is occupying a large amount of disk space without releasing it.,2025-12-11,disk_full
+confluentinc/confluent-kafka-go,52,https://github.com/confluentinc/confluent-kafka-go/issues/52,installation error on Ubuntu,2017-03-03,disk_full
+confluentinc/confluent-kafka-go,60,https://github.com/confluentinc/confluent-kafka-go/issues/60,Setting offsets,2017-05-10,position_lost
+confluentinc/confluent-kafka-go,209,https://github.com/confluentinc/confluent-kafka-go/issues/209,Partition offset rewinds during rebalances,2018-07-05,unread_deleted
+confluentinc/confluent-kafka-go,212,https://github.com/confluentinc/confluent-kafka-go/issues/212,Consumer does not pull offsets on restart,2018-07-12,position_lost
+confluentinc/confluent-kafka-go,359,https://github.com/confluentinc/confluent-kafka-go/issues/359,Auto offset reset policy not working,2019-07-25,unread_deleted
+confluentinc/confluent-kafka-go,475,https://github.com/confluentinc/confluent-kafka-go/issues/475,Old logs not deleting in Kafka,2020-06-02,disk_full
+confluentinc/confluent-kafka-go,538,https://github.com/confluentinc/confluent-kafka-go/issues/538,Producer.Close() hangs indefinitely when there's unflushed and unprocessed stuff remaining in producer,2020-09-27,position_lost
+confluentinc/confluent-kafka-go,748,https://github.com/confluentinc/confluent-kafka-go/issues/748,offset reset (at offset 1111) to BEGINNING: fetch failed due to requested offset not available on the broker: Broker: Offset out of range,2022-03-16,position_lost|unread_deleted
+confluentinc/confluent-kafka-go,888,https://github.com/confluentinc/confluent-kafka-go/issues/888,Consumer.Seek or Consumer.Assign having issues,2022-11-03,position_lost
+confluentinc/confluent-kafka-go,1138,https://github.com/confluentinc/confluent-kafka-go/issues/1138,admin.AlterConsumerGroupOffsets not working for existing consumer group with multiple topics,2024-02-20,unread_deleted
+confluentinc/confluent-kafka-python,76,https://github.com/confluentinc/confluent-kafka-python/issues/76,close consumer without committing,2016-11-17,disk_full
+confluentinc/confluent-kafka-python,93,https://github.com/confluentinc/confluent-kafka-python/issues/93,can't consume more than one topic partition and offset records messed up,2016-12-01,position_lost
+confluentinc/confluent-kafka-python,118,https://github.com/confluentinc/confluent-kafka-python/issues/118,KafkaConsumer and current positions,2017-02-02,position_lost
+confluentinc/confluent-kafka-python,144,https://github.com/confluentinc/confluent-kafka-python/issues/144,monitor congestion on brokers with stats_cb/position/commited?,2017-03-03,unread_deleted
+confluentinc/confluent-kafka-python,187,https://github.com/confluentinc/confluent-kafka-python/issues/187,"Topic with 2 partitions, using a single consumer not getting all messages",2017-05-03,unread_deleted
+confluentinc/confluent-kafka-python,291,https://github.com/confluentinc/confluent-kafka-python/issues/291,Consumer Keeps Resets to -1001 and difference between topic offset and consumer offset?,2017-12-21,unread_deleted
+confluentinc/confluent-kafka-python,395,https://github.com/confluentinc/confluent-kafka-python/issues/395,Process assignment events without consuming messages,2018-06-06,unread_deleted
+confluentinc/confluent-kafka-python,455,https://github.com/confluentinc/confluent-kafka-python/issues/455,Consumer offset count reset issue,2018-09-25,position_lost
+confluentinc/confluent-kafka-python,664,https://github.com/confluentinc/confluent-kafka-python/issues/664,Difference between Local & Broker Kafka Error Handling,2019-08-28,position_lost
+confluentinc/confluent-kafka-python,964,https://github.com/confluentinc/confluent-kafka-python/issues/964,on_assign() returned None,2020-10-01,position_lost
+confluentinc/confluent-kafka-python,1069,https://github.com/confluentinc/confluent-kafka-python/issues/1069,"Consumer starts from the wrong offset, going back in time",2021-03-19,unread_deleted
+confluentinc/confluent-kafka-python,1077,https://github.com/confluentinc/confluent-kafka-python/issues/1077,Question: Slowness in the consumer polling config Info -> One Producer-One Topic-One Partition-One Consumer,2021-03-30,position_lost
+confluentinc/confluent-kafka-python,1405,https://github.com/confluentinc/confluent-kafka-python/issues/1405,M1 Mac - confluent-kafka librdkafka error message when building Docker image,2022-08-04,disk_full
+confluentinc/confluent-kafka-python,1494,https://github.com/confluentinc/confluent-kafka-python/issues/1494,Kafka client keeps disconnecting after moving to SSL,2023-01-06,position_lost
+confluentinc/confluent-kafka-python,1787,https://github.com/confluentinc/confluent-kafka-python/issues/1787,Consumer doesn't detect that it cannot consume from the topic,2024-07-23,position_lost
+confluentinc/confluent-kafka-python,2375,https://github.com/confluentinc/confluent-kafka-python/issues/2375,Offset out of range error is not captured,2026-09-30,position_lost
+confluentinc/librdkafka,68,https://github.com/confluentinc/librdkafka/issues/68,Recommendations on Broker side tuning,2014-01-31,disk_full
+confluentinc/librdkafka,107,https://github.com/confluentinc/librdkafka/issues/107,0.7 branch can't seem to actually connect to kafka 0.7.0 ?,2014-04-22,position_lost
+confluentinc/librdkafka,136,https://github.com/confluentinc/librdkafka/issues/136,OFFSET_BEGINNING and OFFSET_END out of range.,2014-08-13,position_lost
+confluentinc/librdkafka,167,https://github.com/confluentinc/librdkafka/issues/167,set the start offset ,2014-11-20,position_lost
+confluentinc/librdkafka,225,https://github.com/confluentinc/librdkafka/issues/225,"The problem of ""broker"" offset store method",2015-03-27,position_lost
+confluentinc/librdkafka,296,https://github.com/confluentinc/librdkafka/issues/296,consumer partition seemingly stuck when offset request fails,2015-06-01,position_lost|unread_deleted
+confluentinc/librdkafka,516,https://github.com/confluentinc/librdkafka/issues/516,Windows - Broker transport failure: (errno: No error),2016-01-24,position_lost
+confluentinc/librdkafka,587,https://github.com/confluentinc/librdkafka/issues/587,Failed to consume from newly created topic,2016-03-24,position_lost
+confluentinc/librdkafka,799,https://github.com/confluentinc/librdkafka/issues/799,KafkaConsumer Example not working,2016-09-19,position_lost
+confluentinc/librdkafka,808,https://github.com/confluentinc/librdkafka/issues/808,How To Remove messages after a particular time,2016-09-28,position_lost
+confluentinc/librdkafka,819,https://github.com/confluentinc/librdkafka/issues/819,Can we do KafkaConsumer and KafkaProducer in same process ?,2016-10-04,position_lost
+confluentinc/librdkafka,1034,https://github.com/confluentinc/librdkafka/issues/1034,Kafka Producer issue,2017-02-02,unread_deleted
+confluentinc/librdkafka,1067,https://github.com/confluentinc/librdkafka/issues/1067,Windows Kafka Performance issue ,2017-02-18,unread_deleted
+confluentinc/librdkafka,1102,https://github.com/confluentinc/librdkafka/issues/1102,why consumer offset change to -1001? thank you,2017-03-08,position_lost
+confluentinc/librdkafka,1114,https://github.com/confluentinc/librdkafka/issues/1114,question: which debug flags to determine why a consumer is missing messages,2017-03-14,disk_full
+confluentinc/librdkafka,1187,https://github.com/confluentinc/librdkafka/issues/1187,KafkaConsumer failed to continue to consume messages after high iowait made it mistake broker/down,2017-04-21,position_lost
+confluentinc/librdkafka,1192,https://github.com/confluentinc/librdkafka/issues/1192,Intermittent weird offsets with rdkafka 0.9.4 and 0.10.2 broker in 0.9.0 message mode,2017-04-25,position_lost
+confluentinc/librdkafka,1291,https://github.com/confluentinc/librdkafka/issues/1291,Kafka consumer hangs and unable to consumer from offset provided.,2017-06-29,position_lost
+confluentinc/librdkafka,1312,https://github.com/confluentinc/librdkafka/issues/1312,"using the 'kafka-consumer-groups.sh"" display  has no active members",2017-07-08,position_lost
+confluentinc/librdkafka,1316,https://github.com/confluentinc/librdkafka/issues/1316,librdkafka cause kafka ERROR Processor got uncaught exception. (kafka.network.Processor) java.lang.ArrayIndexOutOfBoundsException,2017-07-11,position_lost
+confluentinc/librdkafka,1415,https://github.com/confluentinc/librdkafka/issues/1415,Inconsistent enable.auto.commit for Java and C++ clients,2017-09-07,position_lost
+confluentinc/librdkafka,1488,https://github.com/confluentinc/librdkafka/issues/1488,wrong offset when using auto_offset_reset= smallest,2017-10-26,unread_deleted
+confluentinc/librdkafka,1515,https://github.com/confluentinc/librdkafka/issues/1515,"Question about ""OffsetCommit: internal error"" log message",2017-11-11,position_lost
+confluentinc/librdkafka,1538,https://github.com/confluentinc/librdkafka/issues/1538,Can't committed offset after broker migrate,2017-11-21,position_lost
+confluentinc/librdkafka,1664,https://github.com/confluentinc/librdkafka/issues/1664,"Repeatable ""Broker transport failure""",2018-02-01,position_lost
+confluentinc/librdkafka,1862,https://github.com/confluentinc/librdkafka/issues/1862,Continuous throughput of messages results in semi-random latency spikes,2018-06-27,disk_full
+confluentinc/librdkafka,1927,https://github.com/confluentinc/librdkafka/issues/1927,Consumer experiencing timeouts,2018-08-08,position_lost
+confluentinc/librdkafka,1961,https://github.com/confluentinc/librdkafka/issues/1961,rd_kafka_producev: random message loss under CPU stress,2018-08-21,position_lost
+confluentinc/librdkafka,2039,https://github.com/confluentinc/librdkafka/issues/2039,Some partitions aren't being consumed.,2018-10-03,unread_deleted
+confluentinc/librdkafka,2090,https://github.com/confluentinc/librdkafka/issues/2090,Consumption underflow error,2018-11-05,position_lost
+confluentinc/librdkafka,2238,https://github.com/confluentinc/librdkafka/issues/2238,seek reset to OFFSET_END for invalid offset and returns no error,2019-02-27,position_lost
+confluentinc/librdkafka,2331,https://github.com/confluentinc/librdkafka/issues/2331,partition_cb not working with C++ API,2019-05-21,position_lost
+confluentinc/librdkafka,2363,https://github.com/confluentinc/librdkafka/issues/2363,Consumer gets stuck after temporary network connection drops,2019-06-14,position_lost
+confluentinc/librdkafka,2456,https://github.com/confluentinc/librdkafka/issues/2456,Topic partition's leader changed frequently and causing an error when kafka 'brain split',2019-08-05,position_lost
+confluentinc/librdkafka,2625,https://github.com/confluentinc/librdkafka/issues/2625,Consumer unable to consume on a partition after a leader change,2019-11-16,position_lost
+confluentinc/librdkafka,2722,https://github.com/confluentinc/librdkafka/issues/2722,kafka don't consume messages  sometimes after rebalance,2020-02-19,position_lost
+confluentinc/librdkafka,2725,https://github.com/confluentinc/librdkafka/issues/2725,Kafka Consumer failed to continue consume messages and getting error Commit Error : Local: Waiting for coordinator,2020-02-20,position_lost
+confluentinc/librdkafka,2918,https://github.com/confluentinc/librdkafka/issues/2918,"Got ""Broker: Offset out of range"" when producing message",2020-06-03,position_lost
+confluentinc/librdkafka,2961,https://github.com/confluentinc/librdkafka/issues/2961,How to revive a partition when it fails with offset out of range and auto.offset.reset is set to error?,2020-07-02,position_lost
+confluentinc/librdkafka,2991,https://github.com/confluentinc/librdkafka/issues/2991,"consumer blocks (results in timeout), when end of partition is reached",2020-07-15,position_lost
+confluentinc/librdkafka,3162,https://github.com/confluentinc/librdkafka/issues/3162,Consumer cannot consume messages during rehydration,2020-11-30,position_lost
+confluentinc/librdkafka,3396,https://github.com/confluentinc/librdkafka/issues/3396,some consumer of a group get stuck after the broker experienced leader re-election,2021-05-18,position_lost
+confluentinc/librdkafka,3559,https://github.com/confluentinc/librdkafka/issues/3559,segfault in rd_kafka_msgq_set_metadata() from /lib64/librdkafka.so.1 (corrupt TAILQ),2021-09-22,position_lost
+confluentinc/librdkafka,3710,https://github.com/confluentinc/librdkafka/issues/3710,Invalid Offsets Committed during a rebalance on shutdown,2022-02-04,position_lost
+confluentinc/librdkafka,3745,https://github.com/confluentinc/librdkafka/issues/3745,unexcepted reset offsets occasionally,2022-02-25,position_lost
+confluentinc/librdkafka,4224,https://github.com/confluentinc/librdkafka/issues/4224,Offset reset to END even auto.offset.reset set to error,2023-03-17,position_lost
+confluentinc/librdkafka,4233,https://github.com/confluentinc/librdkafka/issues/4233,query_watermark_offsets return low offset equals high offset?,2023-03-24,position_lost
+confluentinc/librdkafka,4238,https://github.com/confluentinc/librdkafka/issues/4238,offset abnormal reset,2023-03-30,position_lost
+confluentinc/librdkafka,4285,https://github.com/confluentinc/librdkafka/issues/4285,lidrakafka not Support for ControlBatch,2023-05-18,position_lost
+confluentinc/librdkafka,4493,https://github.com/confluentinc/librdkafka/issues/4493,Error propagation differences between the callback and event API,2023-11-03,position_lost
+confluentinc/librdkafka,4514,https://github.com/confluentinc/librdkafka/issues/4514,Deadlock in rd_kafka_offset_reset when concurrent with rd_kafka_destroy,2023-11-22,position_lost
+confluentinc/librdkafka,4551,https://github.com/confluentinc/librdkafka/issues/4551,Offset cannot be set for KafkaConsumer,2023-12-12,position_lost
+confluentinc/librdkafka,4836,https://github.com/confluentinc/librdkafka/issues/4836,Why consumers do not report errors if the topic is deleted,2024-09-04,position_lost
+confluentinc/librdkafka,5158,https://github.com/confluentinc/librdkafka/issues/5158,Assigned offsets are not validated and can cause an offset reset in case of partition truncation,2025-08-07,position_lost
+confluentinc/librdkafka,5379,https://github.com/confluentinc/librdkafka/issues/5379,Bug: Statistics are cut off at around 41692 characters,2026-04-01,disk_full
+confluentinc/librdkafka,5434,https://github.com/confluentinc/librdkafka/issues/5434,Intermittent hangs in calling rd_kafka_destroy to destroy consumer,2026-05-09,position_lost
+confluentinc/librdkafka,5504,https://github.com/confluentinc/librdkafka/issues/5504,Data loss consuming legacy (magic v0/v1) message-format topics over flexible Fetch,2026-06-16,position_lost
+nats-io/nats-server,1197,https://github.com/nats-io/nats-server/issues/1197,Log size limit?,2019-11-18,disk_full
+nats-io/nats-server,1967,https://github.com/nats-io/nats-server/issues/1967,Question about changing max_payload,2021-03-05,disk_full
+nats-io/nats-server,2801,https://github.com/nats-io/nats-server/issues/2801,Stream editing with external source cause message multiplying in target stream,2022-01-20,disk_full
+nats-io/nats-server,2936,https://github.com/nats-io/nats-server/issues/2936,JetStream $SYS folder keep growing after network breakdown,2022-03-21,disk_full
+nats-io/nats-server,3116,https://github.com/nats-io/nats-server/issues/3116,MQTT support should be horizontal scalable,2022-05-11,disk_full
+nats-io/nats-server,3321,https://github.com/nats-io/nats-server/issues/3321,insufficient storage resources available [10047] when updating stream to the same config,2022-08-02,disk_full
+nats-io/nats-server,3520,https://github.com/nats-io/nats-server/issues/3520,Help JetStream user to don't run wrong configuration on production,2022-10-05,disk_full
+nats-io/nats-server,3612,https://github.com/nats-io/nats-server/issues/3612,"""Dangling"" messages on stream",2022-11-08,disk_full
+nats-io/nats-server,3641,https://github.com/nats-io/nats-server/issues/3641,Jetstream store cannot be created even if already exists in jetstream_store,2022-11-17,disk_full
+nats-io/nats-server,3672,https://github.com/nats-io/nats-server/issues/3672,JetStream resource limits exceeded for server,2022-12-01,disk_full
+nats-io/nats-server,3807,https://github.com/nats-io/nats-server/issues/3807,Require configuration to limit RAFT WAL messages ,2023-01-24,disk_full
+nats-io/nats-server,3851,https://github.com/nats-io/nats-server/issues/3851,Allow to set the maximum number of rotated log file,2023-02-07,disk_full
+nats-io/nats-server,3996,https://github.com/nats-io/nats-server/issues/3996,Stream FirstSeq is far behind all consumers Ack Floor [v2.9.15],2023-03-28,disk_full
+nats-io/nats-server,3997,https://github.com/nats-io/nats-server/issues/3997,JetStream failed to store a msg on stream '$G' --- no space left on device,2023-03-28,disk_full
+nats-io/nats-server,4293,https://github.com/nats-io/nats-server/issues/4293,NATS/Jetstream server does not expire messges fast enough from the filestore when stream size is very large. ,2023-07-09,disk_full
+nats-io/nats-server,4871,https://github.com/nats-io/nats-server/issues/4871,S3 Compatibility for NATS Object Store,2023-12-11,disk_full
+nats-io/nats-server,4878,https://github.com/nats-io/nats-server/issues/4878,Discard policy does not apply,2023-12-12,disk_full
+nats-io/nats-server,5154,https://github.com/nats-io/nats-server/issues/5154,New subtype of KV bucket for long-live message execution,2024-02-29,disk_full
+nats-io/nats-server,5205,https://github.com/nats-io/nats-server/issues/5205,Nats server pod gets stuck in KV stream catchup after restart,2024-03-12,unread_deleted
+nats-io/nats-server,5382,https://github.com/nats-io/nats-server/issues/5382,NATS Deleting Recovered Stream as Orphaned,2024-05-02,disk_full
+nats-io/nats-server,5412,https://github.com/nats-io/nats-server/issues/5412,"Consumer not receiving messages when power off and restart, consumer's ack floor is ahead of stream's last sequence [v2.10.14]",2024-05-13,disk_full
+nats-io/nats-server,5871,https://github.com/nats-io/nats-server/issues/5871,Dynamic config of JetStream file store does not account for its own space taken after restart,2024-09-10,disk_full
+nats-io/nats-server,5905,https://github.com/nats-io/nats-server/issues/5905,limit maxBytes with compression calculate uncompressed size [v2.10.19],2024-09-19,disk_full
+nats-io/nats-server,6141,https://github.com/nats-io/nats-server/issues/6141,KV bucket broken after disk ran full,2024-11-18,disk_full
+nats-io/nats-server,6206,https://github.com/nats-io/nats-server/issues/6206,JetStream stream source stalls/is out of sync after sourced stream is re-created for unrelated reason [v2.10.20],2024-12-03,unread_deleted
+nats-io/nats-server,6258,https://github.com/nats-io/nats-server/issues/6258,"""JetStream resource limits exceeded for server"" error while there is enough resources",2024-12-13,disk_full
+nats-io/nats-server,6368,https://github.com/nats-io/nats-server/issues/6368,Stream snapshots and restores,2025-01-13,disk_full
+nats-io/nats-server,6546,https://github.com/nats-io/nats-server/issues/6546,Revisit JetStream Backup and Restore,2025-02-21,disk_full
+nats-io/nats-server,6559,https://github.com/nats-io/nats-server/issues/6559,Improve deleting accounts from the account resolvers,2025-02-21,disk_full
+nats-io/nats-server,7278,https://github.com/nats-io/nats-server/issues/7278,potentially missing message fetch ACKs,2025-09-08,unread_deleted
+nats-io/nats-server,7654,https://github.com/nats-io/nats-server/issues/7654,Make it more obvious that `max_file` is exceeded,2025-12-16,disk_full
+nats-io/nats-server,7838,https://github.com/nats-io/nats-server/issues/7838,nats_consumer_ack_floor_stream_seq temporarily differs across cluster nodes,2026-02-17,unread_deleted
+nats-io/nats-server,8140,https://github.com/nats-io/nats-server/issues/8140,`nats_consumer_num_pending` metric reporting different numbers across nodes,2026-05-12,unread_deleted
+nats-io/nats-server,8299,https://github.com/nats-io/nats-server/issues/8299,Support using multiple disks,2026-06-11,disk_full
+nats-io/nats-server,8322,https://github.com/nats-io/nats-server/issues/8322,"JetStream dynamic MaxStore shrinks after restart because it is recomputed from current free disk (Bavail), causing previously valid stream limits to fail",2026-06-16,disk_full
+nats-io/nats-server,8346,https://github.com/nats-io/nats-server/issues/8346,JetStream sourced stream reports lag=0 after source stream recreation but no longer ingests new messages,2026-07-01,unread_deleted
+nats-io/nats-server,8563,https://github.com/nats-io/nats-server/issues/8563,JetStream account storage usage over-counts permanently; checkAndSyncUsage only reconciles on under-count,2026-09-03,disk_full
+nats-io/nats-server,8630,https://github.com/nats-io/nats-server/issues/8630,JetStream stream source silently stops delivering until step-down,2026-09-21,unread_deleted
+nats-io/nats-server,8738,https://github.com/nats-io/nats-server/issues/8738,R3 interest stream: followers pause quorum (applied 100k behind commit) and catch-up loops on snapshot replay at ~1.4k msg/s on idle hardware after cluster restart (2.14.6),2026-10-08,disk_full
+redpanda-data/redpanda,103,https://github.com/redpanda-data/redpanda/issues/103,Problems running a producer / consumer setup using cppkafka,2020-11-16,disk_full
+redpanda-data/redpanda,269,https://github.com/redpanda-data/redpanda/issues/269,redpanda: support multiple disk configurations,2020-12-10,disk_full
+redpanda-data/redpanda,321,https://github.com/redpanda-data/redpanda/issues/321,survive data directory deletion by admin,2020-12-22,disk_full
+redpanda-data/redpanda,322,https://github.com/redpanda-data/redpanda/issues/322,rpk: add ability to create and manage ballast files,2020-12-22,disk_full
+redpanda-data/redpanda,465,https://github.com/redpanda-data/redpanda/issues/465,Excessive disk+memory usage,2021-01-24,disk_full
+redpanda-data/redpanda,689,https://github.com/redpanda-data/redpanda/issues/689,Setting retention time doesn't work,2021-02-24,disk_full
+redpanda-data/redpanda,1547,https://github.com/redpanda-data/redpanda/issues/1547,New segment appender assertion triggered,2021-06-07,disk_full
+redpanda-data/redpanda,1605,https://github.com/redpanda-data/redpanda/issues/1605,wasm engine crashes when deserializing record batch,2021-06-15,position_lost
+redpanda-data/redpanda,1711,https://github.com/redpanda-data/redpanda/issues/1711,ability to produce stalls,2021-06-25,disk_full
+redpanda-data/redpanda,2166,https://github.com/redpanda-data/redpanda/issues/2166,Improve full disk handling,2021-08-26,disk_full
+redpanda-data/redpanda,2232,https://github.com/redpanda-data/redpanda/issues/2232,Fast rolling segments prevent a node rejoining the cluser,2021-09-04,disk_full
+redpanda-data/redpanda,2390,https://github.com/redpanda-data/redpanda/issues/2390,Snappy decompression fails on iobuf reservation request,2021-09-22,position_lost
+redpanda-data/redpanda,2648,https://github.com/redpanda-data/redpanda/issues/2648,Add support for Delete Records Request (KIP-107),2021-10-14,disk_full
+redpanda-data/redpanda,2760,https://github.com/redpanda-data/redpanda/issues/2760,cannot build on ubuntu 20.04,2021-10-23,disk_full
+redpanda-data/redpanda,2877,https://github.com/redpanda-data/redpanda/issues/2877,Shrink falloc size based on disk capacity (was: use 16K for fallocate rather than 32M when developer_mode is true),2021-11-05,disk_full
+redpanda-data/redpanda,2878,https://github.com/redpanda-data/redpanda/issues/2878,fallocate can be larger than the segment.,2021-11-05,disk_full
+redpanda-data/redpanda,2918,https://github.com/redpanda-data/redpanda/issues/2918,When shadow indexing is enabled don't upload all previous data by default,2021-11-09,disk_full
+redpanda-data/redpanda,3022,https://github.com/redpanda-data/redpanda/issues/3022,k8s: integrate maintenance mode with lifecycle hooks,2021-11-19,disk_full
+redpanda-data/redpanda,3046,https://github.com/redpanda-data/redpanda/issues/3046,Topic not responsive and does not recover after high load ingestion of about 4 hrs,2021-11-22,unread_deleted
+redpanda-data/redpanda,3068,https://github.com/redpanda-data/redpanda/issues/3068,Disable fstrim by default in rpk mode production,2021-11-24,disk_full
+redpanda-data/redpanda,3146,https://github.com/redpanda-data/redpanda/issues/3146,Retention policy is not being applied,2021-12-03,disk_full
+redpanda-data/redpanda,3274,https://github.com/redpanda-data/redpanda/issues/3274,controller: refuse to create partitions that the cluster doesn't have space for,2021-12-15,disk_full
+redpanda-data/redpanda,3287,https://github.com/redpanda-data/redpanda/issues/3287,Snapshots are not deleted when the topic is deleted,2021-12-16,disk_full
+redpanda-data/redpanda,3323,https://github.com/redpanda-data/redpanda/issues/3323,storage: crash at `offset_translator_state.cc:88) 'data_offset >= min_data_offset'`,2021-12-20,position_lost
+redpanda-data/redpanda,3334,https://github.com/redpanda-data/redpanda/issues/3334,cloud_storage: holding open files prevents filesystem reclaiming space (full cache drive),2021-12-21,disk_full
+redpanda-data/redpanda,3384,https://github.com/redpanda-data/redpanda/issues/3384,Failure of `test_coproc_delete_topic` unit test,2022-01-03,disk_full
+redpanda-data/redpanda,3516,https://github.com/redpanda-data/redpanda/issues/3516,Segmentation fault on bad_alloc in cluster::rm_stm,2022-01-17,disk_full
+redpanda-data/redpanda,3531,https://github.com/redpanda-data/redpanda/issues/3531,Assert failure: (../../../src/v/raft/consensus.cc:2100) 'lstats.committed_offset >= _flushed_offset',2022-01-18,disk_full
+redpanda-data/redpanda,3805,https://github.com/redpanda-data/redpanda/issues/3805,Rebalance should take disk utilization/write into account,2022-02-15,disk_full
+redpanda-data/redpanda,3951,https://github.com/redpanda-data/redpanda/issues/3951,Turn on ballast by default in production mode,2022-03-07,disk_full
+redpanda-data/redpanda,4041,https://github.com/redpanda-data/redpanda/issues/4041,Clean up naming of `delete_retention_ms`,2022-03-18,unread_deleted|disk_full
+redpanda-data/redpanda,4086,https://github.com/redpanda-data/redpanda/issues/4086,Ensure health API is sufficient for rolling upgrade,2022-03-22,disk_full
+redpanda-data/redpanda,4166,https://github.com/redpanda-data/redpanda/issues/4166,Partition rebalancing should take disk space into account,2022-04-01,disk_full
+redpanda-data/redpanda,4181,https://github.com/redpanda-data/redpanda/issues/4181,get sentry oss tests to pass,2022-04-04,position_lost
+redpanda-data/redpanda,4254,https://github.com/redpanda-data/redpanda/issues/4254,Add Log Size in Partition API,2022-04-12,disk_full
+redpanda-data/redpanda,4318,https://github.com/redpanda-data/redpanda/issues/4318,test: failure in rptest.tests.node_metrics_test.NodeMetricsTest.test_node_storage_metrics,2022-04-19,disk_full
+redpanda-data/redpanda,4520,https://github.com/redpanda-data/redpanda/issues/4520,topic_recovery_test.TopicRecoveryTest.test_missing_segment,2022-05-03,disk_full
+redpanda-data/redpanda,4599,https://github.com/redpanda-data/redpanda/issues/4599,Topic recovery went segfault,2022-05-06,disk_full
+redpanda-data/redpanda,4624,https://github.com/redpanda-data/redpanda/issues/4624,cloud_storage: Segment deleted while S3 upload in progress (Failure in `FranzGoVerifiableWithSiTest.test_si_with_timeboxed` and `test_si_without_timeboxed`),2022-05-09,disk_full
+redpanda-data/redpanda,4645,https://github.com/redpanda-data/redpanda/issues/4645,storage: Compaction index uses hardcoded 512kB memory limit,2022-05-10,disk_full
+redpanda-data/redpanda,4702,https://github.com/redpanda-data/redpanda/issues/4702,Consumer failed to consume up to offsets in `SIPartitionMovementTest.test_shadow_indexing`,2022-05-11,position_lost
+redpanda-data/redpanda,4714,https://github.com/redpanda-data/redpanda/issues/4714,/v1/cluster_view doesn't include maintenance_status in brokers list,2022-05-12,disk_full
+redpanda-data/redpanda,4746,https://github.com/redpanda-data/redpanda/issues/4746,Full disk handling in SI cache,2022-05-13,disk_full
+redpanda-data/redpanda,4764,https://github.com/redpanda-data/redpanda/issues/4764,Production easily outruns compaction with default compaction interval,2022-05-16,disk_full
+redpanda-data/redpanda,4850,https://github.com/redpanda-data/redpanda/issues/4850,rpk: integration test w/ full disk config,2022-05-21,disk_full
+redpanda-data/redpanda,4976,https://github.com/redpanda-data/redpanda/issues/4976,Consumer failed to consume `ConsumerOffsetsMigrationTest.test_migrating_consume_offsets.failures=True.cpus=3`,2022-05-31,position_lost
+redpanda-data/redpanda,5072,https://github.com/redpanda-data/redpanda/issues/5072,Free disk alert threshold should be above the min free threshold,2022-06-08,disk_full
+redpanda-data/redpanda,5075,https://github.com/redpanda-data/redpanda/issues/5075,Integrate full disk write rejection with quota manager,2022-06-08,disk_full
+redpanda-data/redpanda,5076,https://github.com/redpanda-data/redpanda/issues/5076,"Unified, coherent, scalable cluster quorum metadata",2022-06-08,disk_full
+redpanda-data/redpanda,5115,https://github.com/redpanda-data/redpanda/issues/5115,full disk: integration test with data balancing,2022-06-14,disk_full
+redpanda-data/redpanda,5168,https://github.com/redpanda-data/redpanda/issues/5168,Forced purge of local disk for tiered storage topics,2022-06-21,disk_full
+redpanda-data/redpanda,5248,https://github.com/redpanda-data/redpanda/issues/5248,rpk: add storage space command w/ auto-config option,2022-06-27,disk_full
+redpanda-data/redpanda,5428,https://github.com/redpanda-data/redpanda/issues/5428,Cluster leadership stepping down triggers offset reset -1,2022-07-12,position_lost
+redpanda-data/redpanda,5435,https://github.com/redpanda-data/redpanda/issues/5435,kafka: OffsetForLeaderEpochResponse has offset lower than consumer on acks=-1 writes,2022-07-12,position_lost
+redpanda-data/redpanda,5479,https://github.com/redpanda-data/redpanda/issues/5479,Transfer leadership as part of full disk handling when writes get blocked,2022-07-14,disk_full
+redpanda-data/redpanda,5570,https://github.com/redpanda-data/redpanda/issues/5570,OMB baseline performance runs with v22.1.5 and v22.2,2022-07-22,disk_full
+redpanda-data/redpanda,5878,https://github.com/redpanda-data/redpanda/issues/5878,filesystem errors during KgoVerifierWithSiTestLargeSegments.test_si_without_timeboxed,2022-08-06,disk_full
+redpanda-data/redpanda,6058,https://github.com/redpanda-data/redpanda/issues/6058,cluster: rebalance on node add may not balance optimally when rack aware placement is in use,2022-08-16,disk_full
+redpanda-data/redpanda,6069,https://github.com/redpanda-data/redpanda/issues/6069,Consumer repeats messages,2022-08-17,position_lost
+redpanda-data/redpanda,6083,https://github.com/redpanda-data/redpanda/issues/6083,Redpanda nodes get slow and unresponsive when using date picker offset tool in Console,2022-08-18,unread_deleted
+redpanda-data/redpanda,6146,https://github.com/redpanda-data/redpanda/issues/6146,CI Failure in WasmFilterTest.verify_filter_test,2022-08-21,position_lost
+redpanda-data/redpanda,6316,https://github.com/redpanda-data/redpanda/issues/6316,Some storage metrics should be guages not counters,2022-09-05,disk_full
+redpanda-data/redpanda,6399,https://github.com/redpanda-data/redpanda/issues/6399,CI Failure in UpgradeBackToBackTest.test_upgrade_with_all_workloads,2022-09-14,position_lost
+redpanda-data/redpanda,6431,https://github.com/redpanda-data/redpanda/issues/6431,"Roll segments early under disk pressure, for topics with retention settings",2022-09-16,disk_full
+redpanda-data/redpanda,6432,https://github.com/redpanda-data/redpanda/issues/6432,Improved Compaction,2022-09-16,disk_full
+redpanda-data/redpanda,6434,https://github.com/redpanda-data/redpanda/issues/6434,Trim shadow indexing cache on disk pressure,2022-09-16,disk_full
+redpanda-data/redpanda,6438,https://github.com/redpanda-data/redpanda/issues/6438,Trim local logs for tiered storage topics more aggressively when disk is low,2022-09-16,disk_full
+redpanda-data/redpanda,6538,https://github.com/redpanda-data/redpanda/issues/6538,Partition balancer: better partition size calculation,2022-09-27,disk_full
+redpanda-data/redpanda,6545,https://github.com/redpanda-data/redpanda/issues/6545,Failure in `ResourceLimitsTest.test_cpu_limited`,2022-09-28,disk_full
+redpanda-data/redpanda,6608,https://github.com/redpanda-data/redpanda/issues/6608,22.2.3 | Error processing request: std::runtime_error after 24h uptime,2022-10-03,disk_full
+redpanda-data/redpanda,6728,https://github.com/redpanda-data/redpanda/issues/6728,PipeTimeout in `compatibility.arroyo_test.ArroyoTest.test_arroyo_test_suite`,2022-10-11,position_lost
+redpanda-data/redpanda,6826,https://github.com/redpanda-data/redpanda/issues/6826,Failure in `compatibility.arroyo_test.ArroyoTest.test_arroyo_test_suite`,2022-10-19,position_lost
+redpanda-data/redpanda,6846,https://github.com/redpanda-data/redpanda/issues/6846,rpk cluster config status shows decommissioned node,2022-10-20,disk_full
+redpanda-data/redpanda,6854,https://github.com/redpanda-data/redpanda/issues/6854,Snapshot frequency may become very high,2022-10-20,disk_full
+redpanda-data/redpanda,6973,https://github.com/redpanda-data/redpanda/issues/6973,Segfault in `FullDiskTest.test_full_disk_no_produce`,2022-10-27,disk_full
+redpanda-data/redpanda,6990,https://github.com/redpanda-data/redpanda/issues/6990,Update timestamps during SI upload file stream traversal,2022-10-28,disk_full
+redpanda-data/redpanda,7065,https://github.com/redpanda-data/redpanda/issues/7065,Failure in AccessControlListTestUpgrade.test_mtls_principal,2022-11-03,disk_full
+redpanda-data/redpanda,7343,https://github.com/redpanda-data/redpanda/issues/7343,Cannot Start Redpanda After Upgrading from 22.2.7 to 22.3.2 (or 22.3.1),2022-11-16,disk_full
+redpanda-data/redpanda,7355,https://github.com/redpanda-data/redpanda/issues/7355,"Can't decommission node, cluster stuck in reconciliation loop?",2022-11-17,disk_full
+redpanda-data/redpanda,7407,https://github.com/redpanda-data/redpanda/issues/7407,`Assert failure: (../../../src/v/raft/vote_stm.cc:278) '_ptr->_confirmed_term == _ptr->_term'` when a broker restarts after a failure to write to disk,2022-11-21,disk_full
+redpanda-data/redpanda,7624,https://github.com/redpanda-data/redpanda/issues/7624,Support consumer offsets retention ,2022-12-05,position_lost
+redpanda-data/redpanda,7708,https://github.com/redpanda-data/redpanda/issues/7708,Failure in `CloudRetentionTest.test_cloud_retention`,2022-12-12,position_lost
+redpanda-data/redpanda,7886,https://github.com/redpanda-data/redpanda/issues/7886,"rpk: debug tool to consume only from local storage, and only from available data or only form the remote TS for troubleshooting.",2022-12-21,position_lost
+redpanda-data/redpanda,7895,https://github.com/redpanda-data/redpanda/issues/7895,Ensure topic files are deleted when delete topic is requested,2022-12-21,disk_full
+redpanda-data/redpanda,7914,https://github.com/redpanda-data/redpanda/issues/7914,cloud_storage: cache size limit should be dynamic by default,2022-12-22,disk_full
+redpanda-data/redpanda,8045,https://github.com/redpanda-data/redpanda/issues/8045,cloud_storage: Read replica is not truncated properly,2023-01-05,position_lost
+redpanda-data/redpanda,8165,https://github.com/redpanda-data/redpanda/issues/8165,RCA on why node0 left as is whereas a new node_id 3 was assigned,2023-01-11,disk_full
+redpanda-data/redpanda,8220,https://github.com/redpanda-data/redpanda/issues/8220,Disk usage ratio check failing in `PartitionBalancerTest`.`test_full_nodes`,2023-01-13,disk_full
+redpanda-data/redpanda,8326,https://github.com/redpanda-data/redpanda/issues/8326,rpk: ability to decomm dead nodes.,2023-01-20,disk_full
+redpanda-data/redpanda,8345,https://github.com/redpanda-data/redpanda/issues/8345,Admin API: Include node version in `/v1/brokers/<broker-id>`,2023-01-20,disk_full
+redpanda-data/redpanda,8404,https://github.com/redpanda-data/redpanda/issues/8404,CI Failure (timeout waiting node_removed) in `NodeOperationFuzzyTest.test_node_operations`,2023-01-25,disk_full
+redpanda-data/redpanda,8462,https://github.com/redpanda-data/redpanda/issues/8462,CI Failure (error in admin operations fuzzer) in `RandomNodeOperationsTest.test_node_operations.enable_failures=True`,2023-01-27,disk_full
+redpanda-data/redpanda,8580,https://github.com/redpanda-data/redpanda/issues/8580,CI Failure (404 in decomission API) in `NodeOperationFuzzyTest.test_node_operations.enable_failures=True.num_to_upgrade=3.compacted_topics=True`,2023-02-02,disk_full
+redpanda-data/redpanda,8655,https://github.com/redpanda-data/redpanda/issues/8655,CI Failure (Consumers didn't see all messages) in `ManyClientsTest.test_many_clients`,2023-02-06,position_lost
+redpanda-data/redpanda,8765,https://github.com/redpanda-data/redpanda/issues/8765,[v22.3.x] Disk usage ratio check failing in `PartitionBalancerTest`.`test_full_nodes`,2023-02-09,disk_full
+redpanda-data/redpanda,9079,https://github.com/redpanda-data/redpanda/issues/9079,CI Failure (decommision hasn't finished) in `PartitionBalancerTest.test_decommission`,2023-02-23,disk_full
+redpanda-data/redpanda,9144,https://github.com/redpanda-data/redpanda/issues/9144,some `count` metric types should be `gauge` instead,2023-02-27,disk_full
+redpanda-data/redpanda,9286,https://github.com/redpanda-data/redpanda/issues/9286,"CI Failure (Can't truncate manifest up to offset ..., offset out of range (via BadLogLines)) in `CloudRetentionTest.test_cloud_retention`",2023-03-06,position_lost
+redpanda-data/redpanda,9397,https://github.com/redpanda-data/redpanda/issues/9397,CI Failure (k8s-operator) could not parse header ,2023-03-13,disk_full
+redpanda-data/redpanda,9505,https://github.com/redpanda-data/redpanda/issues/9505,"Can't truncate manifest up to offset 21788466, offset of out range",2023-03-16,position_lost
+redpanda-data/redpanda,9538,https://github.com/redpanda-data/redpanda/issues/9538,"[v23.1.x] CI Failure (Can't truncate manifest up to offset ..., offset out of range (via BadLogLines)) in `CloudRetentionTest.test_cloud_retention`",2023-03-17,position_lost
+redpanda-data/redpanda,9540,https://github.com/redpanda-data/redpanda/issues/9540,"[v22.3.x] CI Failure (Can't truncate manifest up to offset ..., offset out of range (via BadLogLines)) in `CloudRetentionTest.test_cloud_retention`",2023-03-17,position_lost
+redpanda-data/redpanda,9584,https://github.com/redpanda-data/redpanda/issues/9584,"CI Failure ""attempt to truncate manifest at offset 1"" in `CloudStorageUsageTest.test_cloud_storage_usage_reporting_with_partition_moves`",2023-03-21,position_lost
+redpanda-data/redpanda,9593,https://github.com/redpanda-data/redpanda/issues/9593,Decommissioning can be very slow,2023-03-21,disk_full
+redpanda-data/redpanda,9701,https://github.com/redpanda-data/redpanda/issues/9701,CI Failure (requested_status timeout) in `NodesDecommissioningTest.test_recommissioning_do_not_stop_all_moves_node`,2023-03-29,disk_full
+redpanda-data/redpanda,9725,https://github.com/redpanda-data/redpanda/issues/9725,cloud_storage: don't trim local data if disk isn't under pressure,2023-03-29,disk_full
+redpanda-data/redpanda,9746,https://github.com/redpanda-data/redpanda/issues/9746,Dangling future in SI cache,2023-03-30,disk_full
+redpanda-data/redpanda,9788,https://github.com/redpanda-data/redpanda/issues/9788,CI Failure (arm64 AssertionError used_ratio < 0.81) in `PartitionBalancerTest.test_full_nodes`,2023-04-03,disk_full
+redpanda-data/redpanda,10404,https://github.com/redpanda-data/redpanda/issues/10404,CI Failure (Consumer failed to consume up to offsets) in `PartitionBalancerTest.test_unavailable_nodes`,2023-04-27,position_lost
+redpanda-data/redpanda,10726,https://github.com/redpanda-data/redpanda/issues/10726,cloud_storage: limit cache by object count,2023-05-12,disk_full
+redpanda-data/redpanda,11134,https://github.com/redpanda-data/redpanda/issues/11134,CI Failure (assert current_bytes_fetched == 0) in `FollowerFetchingTest.test_basic_follower_fetching`,2023-06-01,position_lost
+redpanda-data/redpanda,11269,https://github.com/redpanda-data/redpanda/issues/11269,CI Failure (offset out of range in cloud truncate) in `ShadowIndexingCloudRetentionTest.test_cloud_time_based_retention`,2023-06-07,position_lost
+redpanda-data/redpanda,11326,https://github.com/redpanda-data/redpanda/issues/11326,Redpanda can not be updated from v23.1.11 to tip of the dev,2023-06-09,disk_full
+redpanda-data/redpanda,11362,https://github.com/redpanda-data/redpanda/issues/11362,CI Failure (`Unable to attain target rate in time`) in `FullDiskTest.test_full_disk_no_produce`,2023-06-12,disk_full
+redpanda-data/redpanda,11403,https://github.com/redpanda-data/redpanda/issues/11403,runtime_error: log offset is outside the translation range,2023-06-13,position_lost
+redpanda-data/redpanda,11680,https://github.com/redpanda-data/redpanda/issues/11680,storage: nudge the space monitor fiber when available storage _may_ be low,2023-06-26,disk_full
+redpanda-data/redpanda,11781,https://github.com/redpanda-data/redpanda/issues/11781,`rpk topic trim-prefix`,2023-06-29,position_lost
+redpanda-data/redpanda,11961,https://github.com/redpanda-data/redpanda/issues/11961,CI Failure (RpkException) in `DeleteRecordsTest.test_delete_records_empty_or_missing_topic_or_partition`,2023-07-07,position_lost
+redpanda-data/redpanda,11997,https://github.com/redpanda-data/redpanda/issues/11997,CI Failure (rpk offset out of range) in `DeleteRecordsTest.test_delete_records_bounds_checking`,2023-07-10,position_lost
+redpanda-data/redpanda,12124,https://github.com/redpanda-data/redpanda/issues/12124,"CI Failure (objects not found in S3, negative deltas) in `TopicRecoveryTest.test_fast3`",2023-07-14,disk_full
+redpanda-data/redpanda,12257,https://github.com/redpanda-data/redpanda/issues/12257,CI Failure (key symptom) in `DeleteRecordsTest.test_delete_records_empty_or_missing_topic_or_partition`,2023-07-18,position_lost
+redpanda-data/redpanda,12870,https://github.com/redpanda-data/redpanda/issues/12870,Crash after removing topics + modifying cluster config.,2023-08-17,disk_full
+redpanda-data/redpanda,13150,https://github.com/redpanda-data/redpanda/issues/13150,[v23.2.x] CI Failure (`Unable to attain target rate in time`) in `FullDiskTest.test_full_disk_no_produce`,2023-08-31,disk_full
+redpanda-data/redpanda,13419,https://github.com/redpanda-data/redpanda/issues/13419,TS Read guardrails: Constrain tiered-storage resource consumption with memory limits,2023-09-13,disk_full
+redpanda-data/redpanda,13611,https://github.com/redpanda-data/redpanda/issues/13611,Redpanda crash when disk is full,2023-09-22,disk_full
+redpanda-data/redpanda,13982,https://github.com/redpanda-data/redpanda/issues/13982,Compaction improvements,2023-10-06,disk_full
+redpanda-data/redpanda,14015,https://github.com/redpanda-data/redpanda/issues/14015,Local data/segments for topics created with `cleanup.policy=compact` with cloud storage enabled are not removed,2023-10-06,disk_full
+redpanda-data/redpanda,14320,https://github.com/redpanda-data/redpanda/issues/14320,CI Failure (AssertionError - diff in segment size) in `LocalDiskReportTimeTest.test_target_min_capacity_wanted_time_based`,2023-10-20,disk_full
+redpanda-data/redpanda,14475,https://github.com/redpanda-data/redpanda/issues/14475,[v23.2.x] Disk usage ratio check failing in `PartitionBalancerTest`.`test_full_nodes`,2023-10-27,disk_full
+redpanda-data/redpanda,14479,https://github.com/redpanda-data/redpanda/issues/14479,Disk space management may evict local data for TS topics with cloud reading disabled,2023-10-27,disk_full
+redpanda-data/redpanda,15143,https://github.com/redpanda-data/redpanda/issues/15143,Compaction may leave .staging files behind,2023-11-27,disk_full
+redpanda-data/redpanda,15172,https://github.com/redpanda-data/redpanda/issues/15172,[v23.1.x] Added log end offset to out of range log entry,2023-11-28,position_lost
+redpanda-data/redpanda,15173,https://github.com/redpanda-data/redpanda/issues/15173,[v23.2.x] Added log end offset to out of range log entry,2023-11-28,position_lost
+redpanda-data/redpanda,15291,https://github.com/redpanda-data/redpanda/issues/15291,[v23.2.x] c/partition_balancer: prioritize full-disk constraint over rack repair,2023-12-04,disk_full
+redpanda-data/redpanda,15402,https://github.com/redpanda-data/redpanda/issues/15402,CI Failure (offset outside translation range) in `ClusterRecoveryTest.test_basic_controller_snapshot_restore`,2023-12-11,position_lost
+redpanda-data/redpanda,15489,https://github.com/redpanda-data/redpanda/issues/15489,CI Failure (`BadLogLines: !!error parse error boost::wrapexcept<std::out_of_range> (field not found)`) in `CloudStorageTimingStressTest.test_cloud_storage`,2023-12-13,position_lost
+redpanda-data/redpanda,15574,https://github.com/redpanda-data/redpanda/issues/15574,CI Failure (BadLogLines: s3_client.cc:409 - !!error parse error boost::wrapexcept<std::out_of_range> (field not found)) in `CloudStorageUsageTest.test_cloud_storage_usage_reporting`,2023-12-13,position_lost
+redpanda-data/redpanda,15683,https://github.com/redpanda-data/redpanda/issues/15683,rpk debug bundle should not limit log size by default,2023-12-15,disk_full
+redpanda-data/redpanda,15702,https://github.com/redpanda-data/redpanda/issues/15702,CI Failure (`assert consumer.message_cnt() <= hwm`) in `FollowerFetchingTest.test_with_leadership_transfers`,2023-12-16,position_lost
+redpanda-data/redpanda,15863,https://github.com/redpanda-data/redpanda/issues/15863,CI Failure (Consumed from an unexpected offset) in `SimpleEndToEndTest.test_leader_acks`,2023-12-22,position_lost
+redpanda-data/redpanda,16795,https://github.com/redpanda-data/redpanda/issues/16795,Support TS and AlterConfig for kafka_internal topics,2024-02-29,disk_full
+redpanda-data/redpanda,17197,https://github.com/redpanda-data/redpanda/issues/17197,CI Failure (`list index out of range` when querying `offset_for_leader_epoch`) in `OffsetForLeaderEpochArchivalTest.test_querying_archive`,2024-03-20,position_lost
+redpanda-data/redpanda,17198,https://github.com/redpanda-data/redpanda/issues/17198,CI Failure (`list index out of range` when querying `offset_for_leader_epoch`) in `OffsetForLeaderEpochArchivalTest.test_querying_remote_partitions`,2024-03-20,position_lost
+redpanda-data/redpanda,17206,https://github.com/redpanda-data/redpanda/issues/17206,CI Failure (`rpk` command timed out) in `DataTransformsLoggingMetricsTest.test_manager_metrics_values`,2024-03-20,position_lost
+redpanda-data/redpanda,17207,https://github.com/redpanda-data/redpanda/issues/17207,CI Failure (`rpk` command timed out) in `DataTransformsLoggingTest.test_tunable_configs`,2024-03-20,position_lost
+redpanda-data/redpanda,17316,https://github.com/redpanda-data/redpanda/issues/17316,"CI Failure (`TooManyBuckets`) in `LogStorageMaxSizeSI.test_stay_below_target_size`
+",2024-03-22,disk_full
+redpanda-data/redpanda,17550,https://github.com/redpanda-data/redpanda/issues/17550,CI Failure (`ducktape.errors.TimeoutError`) in `FullDiskReclaimTest.test_full_disk_triggers_gc`,2024-04-02,disk_full
+redpanda-data/redpanda,17847,https://github.com/redpanda-data/redpanda/issues/17847,CI Failure (Consumed from an unexpected offset) in `PartitionMoveInterruption.test_cancelling_partition_move`,2024-04-12,position_lost
+redpanda-data/redpanda,17850,https://github.com/redpanda-data/redpanda/issues/17850,CI Failure (BLL: unexpected REST API error) in `LogStorageMaxSizeSI.test_stay_below_target_size`,2024-04-12,disk_full
+redpanda-data/redpanda,17854,https://github.com/redpanda-data/redpanda/issues/17854,"CI Failure (key symptom) in `FullDiskReclaimTest.test_full_disk_triggers_gc`
+",2024-04-12,disk_full
+redpanda-data/redpanda,17869,https://github.com/redpanda-data/redpanda/issues/17869,Segfault running `rpk redpanda tune disk_irq`,2024-04-15,disk_full
+redpanda-data/redpanda,17914,https://github.com/redpanda-data/redpanda/issues/17914,Failed to allocate crash,2024-04-17,disk_full
+redpanda-data/redpanda,17966,https://github.com/redpanda-data/redpanda/issues/17966,Never reach PARTITION_EOF for specific partition,2024-04-19,position_lost
+redpanda-data/redpanda,18014,https://github.com/redpanda-data/redpanda/issues/18014,CI Failure (Data never drops below 1MB) in `FullDiskReclaimTest.test_full_disk_triggers_gc`,2024-04-22,disk_full
+redpanda-data/redpanda,18286,https://github.com/redpanda-data/redpanda/issues/18286,utils/file_io write_fully: assertion triggered with full disk ,2024-05-07,disk_full
+redpanda-data/redpanda,18398,https://github.com/redpanda-data/redpanda/issues/18398,Less surprising behavior for tiered storage topics when remote hasn't been constructed,2024-05-10,disk_full
+redpanda-data/redpanda,18403,https://github.com/redpanda-data/redpanda/issues/18403,"CI Failure (Can't truncate manifest up to offset N, offset out of range) in `RandomNodeOperationsTest.test_node_operations`",2024-05-10,position_lost
+redpanda-data/redpanda,18439,https://github.com/redpanda-data/redpanda/issues/18439,[v24.1.x] utils/file_io write_fully: assertion triggered with full disk ,2024-05-13,disk_full
+redpanda-data/redpanda,18441,https://github.com/redpanda-data/redpanda/issues/18441,[v23.2.x] utils/file_io write_fully: assertion triggered with full disk ,2024-05-13,disk_full
+redpanda-data/redpanda,18443,https://github.com/redpanda-data/redpanda/issues/18443,[v23.3.x] utils/file_io write_fully: assertion triggered with full disk ,2024-05-13,disk_full
+redpanda-data/redpanda,18454,https://github.com/redpanda-data/redpanda/issues/18454,"CI Failure (key symptom) in `ShadowIndexingWhileBusyTest.test_create_or_delete_topics_while_busy`
+",2024-05-13,position_lost
+redpanda-data/redpanda,19146,https://github.com/redpanda-data/redpanda/issues/19146,"CI Failure (key symptom) in `FullDiskTest.test_full_disk_no_produce`
+",2024-06-08,disk_full
+redpanda-data/redpanda,19149,https://github.com/redpanda-data/redpanda/issues/19149,"CI Failure (key symptom) in `LogStorageMaxSizeSI.test_stay_below_target_size`
+",2024-06-08,disk_full
+redpanda-data/redpanda,19435,https://github.com/redpanda-data/redpanda/issues/19435,"CI Failure (key symptom) in `DiskStatsOverrideTest.test_disk_stat_free_delta_overrides`
+",2024-06-10,disk_full
+redpanda-data/redpanda,19436,https://github.com/redpanda-data/redpanda/issues/19436,"CI Failure (key symptom) in `DiskStatsOverrideTest.test_disk_stat_free_overrides`
+",2024-06-10,disk_full
+redpanda-data/redpanda,19437,https://github.com/redpanda-data/redpanda/issues/19437,"CI Failure (key symptom) in `DiskStatsOverrideTest.test_disk_stat_total_overrides`
+",2024-06-10,disk_full
+redpanda-data/redpanda,19438,https://github.com/redpanda-data/redpanda/issues/19438,"CI Failure (key symptom) in `FullDiskReclaimTest.test_full_disk_triggers_gc`
+",2024-06-10,disk_full
+redpanda-data/redpanda,19439,https://github.com/redpanda-data/redpanda/issues/19439,"CI Failure (key symptom) in `LocalDiskReportTest.test_basic_usage_report`
+",2024-06-10,disk_full
+redpanda-data/redpanda,19440,https://github.com/redpanda-data/redpanda/issues/19440,"CI Failure (key symptom) in `LocalDiskReportTest.test_target_min_capacity`
+",2024-06-10,disk_full
+redpanda-data/redpanda,19441,https://github.com/redpanda-data/redpanda/issues/19441,"CI Failure (key symptom) in `LocalDiskReportTest.test_target_min_capacity_wanted`
+",2024-06-10,disk_full
+redpanda-data/redpanda,19442,https://github.com/redpanda-data/redpanda/issues/19442,"CI Failure (key symptom) in `LocalDiskReportTimeTest.test_target_min_capacity_wanted_time_based`
+",2024-06-10,disk_full
+redpanda-data/redpanda,19443,https://github.com/redpanda-data/redpanda/issues/19443,"CI Failure (key symptom) in `WriteRejectTest.test_refresh_disk_health`
+",2024-06-10,disk_full
+redpanda-data/redpanda,19445,https://github.com/redpanda-data/redpanda/issues/19445,"CI Failure (key symptom) in `WriteRejectTest.test_write_rejection`
+",2024-06-10,disk_full
+redpanda-data/redpanda,19978,https://github.com/redpanda-data/redpanda/issues/19978,CI Failure (`OFFSET_OUT_OF_RANGE`) in `TimeQueryTest.test_timequery_with_trim_prefix`,2024-06-24,position_lost
+redpanda-data/redpanda,20206,https://github.com/redpanda-data/redpanda/issues/20206,"CI Failure (key symptom) in `LogStorageMaxSizeSI.test_stay_below_target_size`
+",2024-06-26,disk_full
+redpanda-data/redpanda,20343,https://github.com/redpanda-data/redpanda/issues/20343,"CI Failure (key symptom) in `FullDiskTest.test_full_disk_no_produce`
+",2024-06-27,disk_full
+redpanda-data/redpanda,20618,https://github.com/redpanda-data/redpanda/issues/20618,"CI Failure (key symptom) in `LogStorageMaxSizeSI.test_stay_below_target_size`
+",2024-06-28,disk_full
+redpanda-data/redpanda,20957,https://github.com/redpanda-data/redpanda/issues/20957,"CI Failure (key symptom) in `DiskStatsOverrideTest.test_disk_stat_free_delta_overrides`
+",2024-07-04,disk_full
+redpanda-data/redpanda,20958,https://github.com/redpanda-data/redpanda/issues/20958,"CI Failure (key symptom) in `DiskStatsOverrideTest.test_disk_stat_free_overrides`
+",2024-07-04,disk_full
+redpanda-data/redpanda,20959,https://github.com/redpanda-data/redpanda/issues/20959,"CI Failure (key symptom) in `DiskStatsOverrideTest.test_disk_stat_total_overrides`
+",2024-07-04,disk_full
+redpanda-data/redpanda,20960,https://github.com/redpanda-data/redpanda/issues/20960,"CI Failure (key symptom) in `FullDiskReclaimTest.test_full_disk_triggers_gc`
+",2024-07-04,disk_full
+redpanda-data/redpanda,20961,https://github.com/redpanda-data/redpanda/issues/20961,"CI Failure (key symptom) in `LocalDiskReportTest.test_basic_usage_report`
+",2024-07-04,disk_full
+redpanda-data/redpanda,20962,https://github.com/redpanda-data/redpanda/issues/20962,"CI Failure (key symptom) in `LocalDiskReportTest.test_target_min_capacity`
+",2024-07-04,disk_full
+redpanda-data/redpanda,20963,https://github.com/redpanda-data/redpanda/issues/20963,"CI Failure (key symptom) in `LocalDiskReportTest.test_target_min_capacity_wanted`
+",2024-07-04,disk_full
+redpanda-data/redpanda,20964,https://github.com/redpanda-data/redpanda/issues/20964,"CI Failure (key symptom) in `LocalDiskReportTimeTest.test_target_min_capacity_wanted_time_based`
+",2024-07-04,disk_full
+redpanda-data/redpanda,20965,https://github.com/redpanda-data/redpanda/issues/20965,"CI Failure (key symptom) in `WriteRejectTest.test_refresh_disk_health`
+",2024-07-04,disk_full
+redpanda-data/redpanda,20966,https://github.com/redpanda-data/redpanda/issues/20966,"CI Failure (key symptom) in `WriteRejectTest.test_write_rejection`
+",2024-07-04,disk_full
+redpanda-data/redpanda,21271,https://github.com/redpanda-data/redpanda/issues/21271,"CI Failure (key symptom) in `LocalDiskReportTimeTest.test_target_min_capacity_wanted_time_based`
+",2024-07-05,disk_full
+redpanda-data/redpanda,21593,https://github.com/redpanda-data/redpanda/issues/21593,"CI Failure (key symptom) in `LocalDiskReportTest.test_target_min_capacity_wanted`
+",2024-07-23,disk_full
+redpanda-data/redpanda,21594,https://github.com/redpanda-data/redpanda/issues/21594,"CI Failure (key symptom) in `WriteRejectTest.test_write_rejection`
+",2024-07-23,disk_full
+redpanda-data/redpanda,21896,https://github.com/redpanda-data/redpanda/issues/21896,"CI Failure (key symptom) in `LogStorageMaxSizeSI.test_stay_below_target_size`
+",2024-07-24,disk_full
+redpanda-data/redpanda,22079,https://github.com/redpanda-data/redpanda/issues/22079,"CI Failure (key symptom) in `DiskStatsOverrideTest.test_disk_stat_free_delta_overrides`
+",2024-07-24,disk_full
+redpanda-data/redpanda,22080,https://github.com/redpanda-data/redpanda/issues/22080,"CI Failure (key symptom) in `DiskStatsOverrideTest.test_disk_stat_total_overrides`
+",2024-07-24,disk_full
+redpanda-data/redpanda,22081,https://github.com/redpanda-data/redpanda/issues/22081,"CI Failure (key symptom) in `DiskStatsOverrideTest.test_disk_stat_free_overrides`
+",2024-07-24,disk_full
+redpanda-data/redpanda,22082,https://github.com/redpanda-data/redpanda/issues/22082,"CI Failure (key symptom) in `FullDiskReclaimTest.test_full_disk_triggers_gc`
+",2024-07-24,disk_full
+redpanda-data/redpanda,22083,https://github.com/redpanda-data/redpanda/issues/22083,"CI Failure (key symptom) in `LocalDiskReportTest.test_target_min_capacity`
+",2024-07-24,disk_full
+redpanda-data/redpanda,22084,https://github.com/redpanda-data/redpanda/issues/22084,"CI Failure (key symptom) in `LocalDiskReportTest.test_target_min_capacity_wanted`
+",2024-07-24,disk_full
+redpanda-data/redpanda,22085,https://github.com/redpanda-data/redpanda/issues/22085,"CI Failure (key symptom) in `LocalDiskReportTimeTest.test_target_min_capacity_wanted_time_based`
+",2024-07-24,disk_full
+redpanda-data/redpanda,22086,https://github.com/redpanda-data/redpanda/issues/22086,"CI Failure (key symptom) in `WriteRejectTest.test_refresh_disk_health`
+",2024-07-24,disk_full
+redpanda-data/redpanda,22087,https://github.com/redpanda-data/redpanda/issues/22087,"CI Failure (key symptom) in `WriteRejectTest.test_write_rejection`
+",2024-07-24,disk_full
+redpanda-data/redpanda,22390,https://github.com/redpanda-data/redpanda/issues/22390,"CI Failure (key symptom) in `FullDiskTest.test_full_disk_no_produce`
+",2024-07-26,disk_full
+redpanda-data/redpanda,22457,https://github.com/redpanda-data/redpanda/issues/22457,"CI Failure (key symptom) in `LocalDiskReportTest.test_basic_usage_report`
+",2024-07-26,disk_full
+redpanda-data/redpanda,22930,https://github.com/redpanda-data/redpanda/issues/22930,[v24.2.x] CI Failure (Data never drops below 1MB) in `FullDiskReclaimTest.test_full_disk_triggers_gc`,2024-08-19,disk_full
+redpanda-data/redpanda,22931,https://github.com/redpanda-data/redpanda/issues/22931,[v24.1.x] CI Failure (Data never drops below 1MB) in `FullDiskReclaimTest.test_full_disk_triggers_gc`,2024-08-19,disk_full
+redpanda-data/redpanda,23514,https://github.com/redpanda-data/redpanda/issues/23514,[v24.1.x] CI Failure (Data never drops below 1MB) in `FullDiskReclaimTest.test_full_disk_triggers_gc`,2024-09-26,disk_full
+redpanda-data/redpanda,23516,https://github.com/redpanda-data/redpanda/issues/23516,[v24.2.x] CI Failure (Data never drops below 1MB) in `FullDiskReclaimTest.test_full_disk_triggers_gc`,2024-09-26,disk_full
+redpanda-data/redpanda,24492,https://github.com/redpanda-data/redpanda/issues/24492,"when disk full hit, return an error to clients stating disk full condition",2024-12-09,disk_full
+redpanda-data/redpanda,24866,https://github.com/redpanda-data/redpanda/issues/24866,System Cpu usage high,2025-01-21,disk_full
+redpanda-data/redpanda,25717,https://github.com/redpanda-data/redpanda/issues/25717,[v24.3.x] CORE-8496 k/server: improve full disk produce error response,2025-04-04,disk_full
+redpanda-data/redpanda,25718,https://github.com/redpanda-data/redpanda/issues/25718,[v24.2.x] CORE-8496 k/server: improve full disk produce error response,2025-04-04,disk_full
+redpanda-data/redpanda,28546,https://github.com/redpanda-data/redpanda/issues/28546,[v25.2.x] [CORE-14558] `storage`: prevent race between `disk_log_appender` and `remove_prefix_full_segments()`,2025-11-14,disk_full
+redpanda-data/redpanda,30422,https://github.com/redpanda-data/redpanda/issues/30422,Seastar DEBUG log exception,2026-05-08,disk_full
+segmentio/kafka-go,30,https://github.com/segmentio/kafka-go/issues/30,"consuming: ""invalid memory address or nil pointer dereference""",2017-10-31,position_lost
+segmentio/kafka-go,365,https://github.com/segmentio/kafka-go/issues/365, the kafka reader is reading before the first offset ,2019-10-17,unread_deleted
+segmentio/kafka-go,620,https://github.com/segmentio/kafka-go/issues/620,ListOffsetsRequest - FirstOffset is always zero,2021-03-28,unread_deleted
+segmentio/kafka-go,847,https://github.com/segmentio/kafka-go/issues/847,GoRoutines running readers appear to stall resulting in large lags on the consumer_groups,2022-02-12,unread_deleted
+segmentio/kafka-go,891,https://github.com/segmentio/kafka-go/issues/891,"reader doesn't recover (quickly) from OffsetOutOfRange ""Offset Out Of Range"" ",2022-04-21,position_lost
+segmentio/kafka-go,955,https://github.com/segmentio/kafka-go/issues/955,GoRoutines running readers appear to stall resulting in large lags on the consumer_groups,2022-07-25,unread_deleted
+strimzi/strimzi-kafka-operator,326,https://github.com/strimzi/strimzi-kafka-operator/issues/326,Add Memory and CPU requests and limits for the Cluster Controller deployment YAML files,2018-03-22,disk_full
+strimzi/strimzi-kafka-operator,482,https://github.com/strimzi/strimzi-kafka-operator/issues/482,Add support for JBOD storage,2018-06-06,disk_full
+strimzi/strimzi-kafka-operator,1156,https://github.com/strimzi/strimzi-kafka-operator/issues/1156,Access kafka from outside of k8s cluster,2018-12-12,position_lost|disk_full
+strimzi/strimzi-kafka-operator,1328,https://github.com/strimzi/strimzi-kafka-operator/issues/1328,Add alert on disk space usage for partitions,2019-02-13,disk_full
+strimzi/strimzi-kafka-operator,1378,https://github.com/strimzi/strimzi-kafka-operator/issues/1378,"Add Kafka, zookeeper logs in JSON format",2019-02-26,position_lost
+strimzi/strimzi-kafka-operator,1471,https://github.com/strimzi/strimzi-kafka-operator/issues/1471,single node is running the rest kafka broker nodes are in CrashLoopBackOff,2019-03-25,disk_full
+strimzi/strimzi-kafka-operator,1478,https://github.com/strimzi/strimzi-kafka-operator/issues/1478,each broker being recreated every couple of minutes,2019-03-26,disk_full
+strimzi/strimzi-kafka-operator,1898,https://github.com/strimzi/strimzi-kafka-operator/issues/1898,[Question] Upgrade disks for a single broker at a time,2019-08-14,disk_full
+strimzi/strimzi-kafka-operator,2141,https://github.com/strimzi/strimzi-kafka-operator/issues/2141,[Question] How do I specify a KafkaUser that has access to all topics and is authorized to create new topics?,2019-10-29,position_lost
+strimzi/strimzi-kafka-operator,2185,https://github.com/strimzi/strimzi-kafka-operator/issues/2185,strimzi-kafka pods failing on openshift and not able to attach existing persistent volume | Crash Loop Back-off,2019-11-13,disk_full
+strimzi/strimzi-kafka-operator,2202,https://github.com/strimzi/strimzi-kafka-operator/issues/2202,[Enhancement] Add Cruise Control support to allow topic partition rebalancing,2019-11-18,disk_full
+strimzi/strimzi-kafka-operator,2370,https://github.com/strimzi/strimzi-kafka-operator/issues/2370,Strimzi kafka fails random pods on cluster,2020-01-08,disk_full
+strimzi/strimzi-kafka-operator,2627,https://github.com/strimzi/strimzi-kafka-operator/issues/2627,Operator deployement on openshift master node,2020-03-02,disk_full
+strimzi/strimzi-kafka-operator,2649,https://github.com/strimzi/strimzi-kafka-operator/issues/2649,No Prometheus service to connect Grafana,2020-03-06,disk_full
+strimzi/strimzi-kafka-operator,2738,https://github.com/strimzi/strimzi-kafka-operator/issues/2738,"Strimzi ADFS - Status: “Invalid Token""",2020-03-23,position_lost
+strimzi/strimzi-kafka-operator,2976,https://github.com/strimzi/strimzi-kafka-operator/issues/2976,"[Enhancement] Possibility to configure more containers in a Pod (sidecars, init containers)",2020-05-07,disk_full
+strimzi/strimzi-kafka-operator,3012,https://github.com/strimzi/strimzi-kafka-operator/issues/3012,[Question] Kafka broker failed to read meta.properties,2020-05-13,disk_full
+strimzi/strimzi-kafka-operator,3087,https://github.com/strimzi/strimzi-kafka-operator/issues/3087,Kafka Rolling upgrade,2020-05-25,position_lost
+strimzi/strimzi-kafka-operator,3097,https://github.com/strimzi/strimzi-kafka-operator/issues/3097,[Kafka MirrorMaker CR - Which one to be considered?????] ...,2020-05-26,position_lost
+strimzi/strimzi-kafka-operator,3323,https://github.com/strimzi/strimzi-kafka-operator/issues/3323,[Bug] Kafka Exporter do not accept SASL configuration,2020-07-15,unread_deleted
+strimzi/strimzi-kafka-operator,3417,https://github.com/strimzi/strimzi-kafka-operator/issues/3417,Getting socket connection closed in tls-sidecar container,2020-07-30,position_lost
+strimzi/strimzi-kafka-operator,3487,https://github.com/strimzi/strimzi-kafka-operator/issues/3487,[Question] consumer_offsets topic consuming all PVC space,2020-08-10,disk_full
+strimzi/strimzi-kafka-operator,3514,https://github.com/strimzi/strimzi-kafka-operator/issues/3514,Kafka Zookeeper - Monitoring disk metrics,2020-08-17,disk_full
+strimzi/strimzi-kafka-operator,3693,https://github.com/strimzi/strimzi-kafka-operator/issues/3693,Support mounting a volume to the pod,2020-09-22,disk_full
+strimzi/strimzi-kafka-operator,3762,https://github.com/strimzi/strimzi-kafka-operator/issues/3762,BYOC - Installing own CA certificates,2020-10-08,position_lost
+strimzi/strimzi-kafka-operator,3815,https://github.com/strimzi/strimzi-kafka-operator/issues/3815,Own Kafka listener certificates - SSL hand shaking error,2020-10-15,position_lost
+strimzi/strimzi-kafka-operator,3847,https://github.com/strimzi/strimzi-kafka-operator/issues/3847,kafka cluster Persistent storage Permission denied,2020-10-20,unread_deleted
+strimzi/strimzi-kafka-operator,3868,https://github.com/strimzi/strimzi-kafka-operator/issues/3868,can reinstall kafka cluster without renew certificat?,2020-10-23,disk_full
+strimzi/strimzi-kafka-operator,4001,https://github.com/strimzi/strimzi-kafka-operator/issues/4001,[Question] Connection done with two broker but not with the third broker,2020-11-24,position_lost
+strimzi/strimzi-kafka-operator,4869,https://github.com/strimzi/strimzi-kafka-operator/issues/4869,KafkaRoller may continue to try to roll a kafka's pods long after the kafka is deleted ,2021-04-30,disk_full
+strimzi/strimzi-kafka-operator,5263,https://github.com/strimzi/strimzi-kafka-operator/issues/5263,Restart loop after unclean shutdown,2021-07-07,disk_full
+strimzi/strimzi-kafka-operator,5716,https://github.com/strimzi/strimzi-kafka-operator/issues/5716,Prometheus alert in Examples uses wrong/non-matching regex,2021-10-14,disk_full
+strimzi/strimzi-kafka-operator,6398,https://github.com/strimzi/strimzi-kafka-operator/issues/6398,Zookeeper is not able to start. no space left on device,2022-02-19,disk_full
+strimzi/strimzi-kafka-operator,6919,https://github.com/strimzi/strimzi-kafka-operator/issues/6919,"Operator is leaking files in /tmp, running out of disk space",2022-06-09,disk_full
+strimzi/strimzi-kafka-operator,7121,https://github.com/strimzi/strimzi-kafka-operator/issues/7121,Operator (KafkaRoller) exception handling may lead to unexpected broker restart,2022-07-27,disk_full
+strimzi/strimzi-kafka-operator,7484,https://github.com/strimzi/strimzi-kafka-operator/issues/7484,Reconciliation error after pods crashed  [ Could not roll pod  - due to Error getting broker config ],2022-10-14,disk_full
+strimzi/strimzi-kafka-operator,8537,https://github.com/strimzi/strimzi-kafka-operator/issues/8537,[Bug]: Helm Chart couldn't apply watchNamespaces option,2023-05-20,disk_full
+strimzi/strimzi-kafka-operator,9609,https://github.com/strimzi/strimzi-kafka-operator/issues/9609,[Bug]: Kafmirrormaker2 not translating consumergroup offsets,2024-01-29,unread_deleted
+strimzi/strimzi-kafka-operator,10076,https://github.com/strimzi/strimzi-kafka-operator/issues/10076,[Bug]: podTemplate securityContext doesn't honor sysctl values,2024-05-07,position_lost
+strimzi/strimzi-kafka-operator,11007,https://github.com/strimzi/strimzi-kafka-operator/issues/11007,[Bug]: Strimzi down and certificat invalid due to wrong volume size,2025-01-06,disk_full
+strimzi/strimzi-kafka-operator,11279,https://github.com/strimzi/strimzi-kafka-operator/issues/11279,[Bug]: Strimzi restart pod with pvc in  FileSystemResizePending  state before it can be resized online without restart,2025-03-20,disk_full
+tulios/kafkajs,149,https://github.com/tulios/kafkajs/issues/149,Too many OFFSET_OUT_OF_RANGE errors,2018-10-05,position_lost
+tulios/kafkajs,316,https://github.com/tulios/kafkajs/issues/316,Phantom Lag,2019-03-13,unread_deleted
+tulios/kafkajs,334,https://github.com/tulios/kafkajs/issues/334,Consumers hang on offset out of range errors.,2019-04-09,position_lost
+tulios/kafkajs,491,https://github.com/tulios/kafkajs/issues/491,value of `offset` out of range while acting as producer,2019-09-09,position_lost
+tulios/kafkajs,580,https://github.com/tulios/kafkajs/issues/580,Allow throwing on no initial offset,2019-12-05,position_lost
+tulios/kafkajs,818,https://github.com/tulios/kafkajs/issues/818,Support KIP-320: Handle log truncation,2020-07-20,position_lost
+tulios/kafkajs,827,https://github.com/tulios/kafkajs/issues/827,Second consumer on same client fails to consume messages.,2020-07-31,position_lost
+tulios/kafkajs,1065,https://github.com/tulios/kafkajs/issues/1065,Fetch topic offsets by timestamp - when timestamp out of range ,2021-03-31,position_lost
+tulios/kafkajs,1072,https://github.com/tulios/kafkajs/issues/1072,"Consumer offset ""stuck"" on certain partitions",2021-04-09,position_lost
+tulios/kafkajs,1119,https://github.com/tulios/kafkajs/issues/1119,"Unexpected error ""Offset out of range"" causes the consumer group to drop messages",2021-06-11,position_lost|unread_deleted
+tulios/kafkajs,1144,https://github.com/tulios/kafkajs/issues/1144,KafkaJSOffsetOutOfRange infinite error loop,2021-07-02,position_lost
+tulios/kafkajs,1217,https://github.com/tulios/kafkajs/issues/1217,Consumers are incrementally committing out of range offsets indefinitely,2021-10-23,position_lost
+tulios/kafkajs,1412,https://github.com/tulios/kafkajs/issues/1412,"Some set of topic consumed by consumer, Not all topics",2022-07-08,position_lost
+tulios/kafkajs,1418,https://github.com/tulios/kafkajs/issues/1418,"The value of ""offset"" is out of range. It must be >= 0 and <= 9902. Received 9906 KafkaJSNonRetriableError",2022-07-19,position_lost
+tulios/kafkajs,1464,https://github.com/tulios/kafkajs/issues/1464,kafkajs should implement KIP-320,2022-10-17,position_lost
+tulios/kafkajs,1660,https://github.com/tulios/kafkajs/issues/1660,KafkaJS Consumer Offset Reset Issue after Manual Commit ,2024-01-19,position_lost
+tulios/kafkajs,1697,https://github.com/tulios/kafkajs/issues/1697,Re Consuming KafkaJs,2024-06-14,position_lost

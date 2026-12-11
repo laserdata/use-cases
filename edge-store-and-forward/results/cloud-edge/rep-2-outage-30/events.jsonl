@@ -1,0 +1,13 @@
+{"t": 1796214810.4177299, "test": "edge", "event": "phase", "phase": "online-before"}
+{"t": 1796214810.4553492, "test": "edge", "event": "devices_started", "rate": 4000, "records": 13200000, "partitions": 4, "devices": 64}
+{"t": 1796215110.464238, "test": "edge", "event": "phase", "phase": "uplink-down"}
+{"t": 1796215110.4643161, "test": "edge", "event": "uplink_cut", "mode": "iptables", "seconds": 1800}
+{"t": 1796215130.468008, "test": "edge", "event": "forwarder_send_failed", "error": "PublishFailedError('publish failed to edge-fleet/readings: timed out waiting for Iggy publish response')"}
+{"t": 1796216910.5111296, "test": "edge", "event": "phase", "phase": "catch-up"}
+{"t": 1796216910.511782, "test": "edge", "event": "uplink_restored", "outage_seconds": 1800.0}
+{"t": 1796216915.0780084, "test": "edge", "event": "forwarder_reconnected", "resume_offsets": [262500, 299900, 431300, 206300]}
+{"t": 1796216986.0825484, "test": "edge", "event": "phase", "phase": "online-after"}
+{"t": 1796216986.0826645, "test": "edge", "event": "caught_up", "seconds_after_restore": 75.6, "peak_backlog_records": 7216100}
+{"t": 1796218110.470273, "test": "edge", "event": "devices_done", "records": 13200000, "rate_target": 4000, "seconds": 3300.0, "achieved_rate": 4000, "send_errors": 0, "partitions": 4, "devices": 64}
+{"t": 1796218110.9932153, "test": "edge", "event": "forwarder_done", "forwarded": 13200000, "peak_backlog_records": 7216100, "catch_up_seconds": 75.6, "failed_sends": 180, "reconnects": 180, "already_in_cloud_after_failed_send": 0, "fwd_batch": 1000}
+{"t": 1796218233.545058, "test": "edge", "event": "verified", "records_expected": 13200000, "received_unique": 13200000, "missing": 0, "duplicates": 0, "out_of_range": 0, "out_of_order": 0, "edge_offset_gaps": 0, "edge_offset_repeats": 0}

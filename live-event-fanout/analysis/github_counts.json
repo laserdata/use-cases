@@ -1,0 +1,446 @@
+{
+  "run": "2026-12-03T10:28:07Z",
+  "method": "GitHub issue counts for the live-event fan-out blog (method: github_pain_mining.md; modelled on\nusage-metering-audit/analysis/github_counts_v2.py).\n\nTitle matches only (in:title), issues only, same 10 repos. Each query is run once across all 10 repos\n(multiple repo: qualifiers) and the hits are split per repo from repository_url. Union by issue URL\nwithin a theme and overall. Titles starting with \"CI Failure\" (maintainers' own test tickets) and\nproducer sequence-number errors (\"out of order sequence\") are dropped as noise.\nQueries were tuned by reading ~12-20 sampled titles each; dropped as noisy: \"consumer groups\" (admin API\nquestions), \"many clients\" (Redpanda test names), \"consumer lag\" (lag-monitoring how-tos),\nplain \"out of order\" (producer idempotence errors), plain \"reconnect\" (broker connection bugs).\nOutput: github_counts.json, github_issue_urls.json. Log: github_counts.log\n",
+  "repos": [
+    "confluentinc/librdkafka",
+    "confluentinc/confluent-kafka-go",
+    "confluentinc/confluent-kafka-python",
+    "IBM/sarama",
+    "segmentio/kafka-go",
+    "tulios/kafkajs",
+    "strimzi/strimzi-kafka-operator",
+    "redpanda-data/redpanda",
+    "apache/pulsar",
+    "nats-io/nats-server"
+  ],
+  "themes": {
+    "fanout": {
+      "queries": {
+        "\"many consumers\" in:title": {
+          "raw_hits": 12,
+          "kept": 10
+        },
+        "\"many consumer\" in:title": {
+          "raw_hits": 20,
+          "kept": 16
+        },
+        "fanout in:title": {
+          "raw_hits": 3,
+          "kept": 3
+        },
+        "\"fan out\" in:title": {
+          "raw_hits": 3,
+          "kept": 3
+        },
+        "fan-out in:title": {
+          "raw_hits": 3,
+          "kept": 3
+        },
+        "broadcast in:title": {
+          "raw_hits": 2,
+          "kept": 2
+        },
+        "\"multiple consumer groups\" in:title": {
+          "raw_hits": 6,
+          "kept": 6
+        },
+        "\"number of consumers\" in:title": {
+          "raw_hits": 8,
+          "kept": 8
+        },
+        "\"large number of\" consumers in:title": {
+          "raw_hits": 1,
+          "kept": 1
+        },
+        "\"consumer group\" slow in:title": {
+          "raw_hits": 2,
+          "kept": 2
+        },
+        "consumers cpu in:title": {
+          "raw_hits": 2,
+          "kept": 2
+        },
+        "subscribers slow in:title": {
+          "raw_hits": 1,
+          "kept": 1
+        },
+        "\"many subscriptions\" in:title": {
+          "raw_hits": 0,
+          "kept": 0
+        },
+        "\"many subscribers\" in:title": {
+          "raw_hits": 0,
+          "kept": 0
+        }
+      },
+      "per_repo": {
+        "confluentinc/librdkafka": 5,
+        "confluentinc/confluent-kafka-go": 1,
+        "confluentinc/confluent-kafka-python": 3,
+        "IBM/sarama": 5,
+        "segmentio/kafka-go": 1,
+        "tulios/kafkajs": 2,
+        "strimzi/strimzi-kafka-operator": 0,
+        "redpanda-data/redpanda": 4,
+        "apache/pulsar": 10,
+        "nats-io/nats-server": 12
+      },
+      "unique_issues": 43,
+      "top_by_engagement": [
+        {
+          "url": "https://github.com/nats-io/nats-server/issues/878",
+          "title": "Round-robin load balance fairness with slow queue subscribers",
+          "created": "2019-01-13",
+          "comments": 24,
+          "reactions": 0
+        },
+        {
+          "url": "https://github.com/redpanda-data/redpanda/issues/5056",
+          "title": "Redpanda crashes when high number of consumers are killed",
+          "created": "2022-06-07",
+          "comments": 18,
+          "reactions": 0
+        },
+        {
+          "url": "https://github.com/nats-io/nats-server/issues/4841",
+          "title": " Cannot use nats.go's Subscribe function because of a context deadline exceeded error when the number of ephemeral consumers is about 30,000.",
+          "created": "2023-12-04",
+          "comments": 18,
+          "reactions": 0
+        },
+        {
+          "url": "https://github.com/nats-io/nats-server/issues/6652",
+          "title": "Use Fanout Pattern for NoResponders Event",
+          "created": "2025-03-12",
+          "comments": 2,
+          "reactions": 10
+        },
+        {
+          "url": "https://github.com/nats-io/nats-server/issues/5609",
+          "title": "`nats: context deadline exceeded` error when reaching a large number of consumers around 50-60K consumers.",
+          "created": "2024-07-01",
+          "comments": 10,
+          "reactions": 0
+        },
+        {
+          "url": "https://github.com/nats-io/nats-server/issues/6296",
+          "title": "Nats[2.10.21] inaccessible consumers in nats with 3 node cluster, slowness in publishing messages, high CPU and memory, idle consumers",
+          "created": "2024-12-23",
+          "comments": 8,
+          "reactions": 1
+        },
+        {
+          "url": "https://github.com/nats-io/nats-server/issues/5824",
+          "title": "Error writing term and vote file no such file or directory - when many consumers are deleted in parallel with high load [v2.10.18]",
+          "created": "2024-08-23",
+          "comments": 7,
+          "reactions": 0
+        },
+        {
+          "url": "https://github.com/nats-io/nats-server/issues/659",
+          "title": "Route behavior in high fan-out",
+          "created": "2018-03-26",
+          "comments": 1,
+          "reactions": 6
+        },
+        {
+          "url": "https://github.com/nats-io/nats-server/issues/4831",
+          "title": "NATS server panics when creating many consumers",
+          "created": "2023-11-30",
+          "comments": 6,
+          "reactions": 0
+        },
+        {
+          "url": "https://github.com/nats-io/nats-server/issues/6046",
+          "title": "Limit number of filter subjects on consumers",
+          "created": "2024-10-28",
+          "comments": 6,
+          "reactions": 0
+        }
+      ]
+    },
+    "tail_latency_spike": {
+      "queries": {
+        "\"latency spike\" in:title": {
+          "raw_hits": 7,
+          "kept": 7
+        },
+        "\"latency spikes\" in:title": {
+          "raw_hits": 7,
+          "kept": 7
+        },
+        "\"slow consumer\" in:title": {
+          "raw_hits": 41,
+          "kept": 41
+        },
+        "\"slow consumers\" in:title": {
+          "raw_hits": 9,
+          "kept": 9
+        },
+        "p99 in:title": {
+          "raw_hits": 4,
+          "kept": 1
+        },
+        "consumer latency in:title": {
+          "raw_hits": 8,
+          "kept": 8
+        },
+        "\"latency increase\" in:title": {
+          "raw_hits": 7,
+          "kept": 7
+        },
+        "\"high latency\" in:title": {
+          "raw_hits": 15,
+          "kept": 14
+        },
+        "lag increasing in:title": {
+          "raw_hits": 1,
+          "kept": 1
+        },
+        "\"lag spike\" in:title": {
+          "raw_hits": 0,
+          "kept": 0
+        }
+      },
+      "per_repo": {
+        "confluentinc/librdkafka": 17,
+        "confluentinc/confluent-kafka-go": 5,
+        "confluentinc/confluent-kafka-python": 4,
+        "IBM/sarama": 7,
+        "segmentio/kafka-go": 2,
+        "tulios/kafkajs": 2,
+        "strimzi/strimzi-kafka-operator": 1,
+        "redpanda-data/redpanda": 5,
+        "apache/pulsar": 10,
+        "nats-io/nats-server": 25
+      },
+      "unique_issues": 78,
+      "top_by_engagement": [
+        {
+          "url": "https://github.com/confluentinc/librdkafka/issues/1384",
+          "title": "0.11 consumer memory usage and slow performance",
+          "created": "2017-08-19",
+          "comments": 62,
+          "reactions": 0
+        },
+        {
+          "url": "https://github.com/confluentinc/librdkafka/issues/2912",
+          "title": "Random latency spikes when producing messages",
+          "created": "2020-05-31",
+          "comments": 34,
+          "reactions": 0
+        },
+        {
+          "url": "https://github.com/confluentinc/librdkafka/issues/304",
+          "title": "High latency when produce message",
+          "created": "2015-06-05",
+          "comments": 28,
+          "reactions": 0
+        },
+        {
+          "url": "https://github.com/IBM/sarama/issues/1608",
+          "title": "Rebalancing issues with slow consumers",
+          "created": "2020-02-10",
+          "comments": 11,
+          "reactions": 15
+        },
+        {
+          "url": "https://github.com/confluentinc/librdkafka/issues/853",
+          "title": "How to minimize the latency involved in kafka messaging  while high load",
+          "created": "2016-10-22",
+          "comments": 24,
+          "reactions": 0
+        },
+        {
+          "url": "https://github.com/confluentinc/confluent-kafka-python/issues/1568",
+          "title": "Consumer lag increasing issue on `2.1.0` and `2.1.1` versions",
+          "created": "2023-05-11",
+          "comments": 20,
+          "reactions": 3
+        },
+        {
+          "url": "https://github.com/confluentinc/confluent-kafka-python/issues/1077",
+          "title": "Question: Slowness in the consumer polling config Info -> One Producer-One Topic-One Partition-One Consumer",
+          "created": "2021-03-30",
+          "comments": 22,
+          "reactions": 0
+        },
+        {
+          "url": "https://github.com/nats-io/nats-server/issues/5659",
+          "title": "Reading messages as consumer sometimes slows down suddenly.",
+          "created": "2024-07-16",
+          "comments": 17,
+          "reactions": 1
+        },
+        {
+          "url": "https://github.com/nats-io/nats-server/issues/5394",
+          "title": "Performance degradation with slow consumers [v2.9.X, v2.10.X]",
+          "created": "2024-05-07",
+          "comments": 14,
+          "reactions": 4
+        },
+        {
+          "url": "https://github.com/confluentinc/librdkafka/issues/1385",
+          "title": "Consumer in 0.11 is very slow compared to 0.9.5",
+          "created": "2017-08-19",
+          "comments": 16,
+          "reactions": 2
+        }
+      ]
+    },
+    "reconnect": {
+      "queries": {
+        "\"reconnect storm\" in:title": {
+          "raw_hits": 0,
+          "kept": 0
+        },
+        "\"thundering herd\" in:title": {
+          "raw_hits": 0,
+          "kept": 0
+        },
+        "reconnect consumer in:title": {
+          "raw_hits": 20,
+          "kept": 20
+        },
+        "reconnect subscription in:title": {
+          "raw_hits": 4,
+          "kept": 4
+        },
+        "\"after reconnect\" in:title": {
+          "raw_hits": 18,
+          "kept": 18
+        },
+        "\"after reconnecting\" in:title": {
+          "raw_hits": 3,
+          "kept": 3
+        },
+        "reconnect messages in:title": {
+          "raw_hits": 5,
+          "kept": 5
+        },
+        "reconnect lost in:title": {
+          "raw_hits": 1,
+          "kept": 1
+        },
+        "\"frequent rebalance\" in:title": {
+          "raw_hits": 1,
+          "kept": 1
+        },
+        "\"out of order\" consumer in:title": {
+          "raw_hits": 4,
+          "kept": 4
+        },
+        "\"out of order\" messages in:title": {
+          "raw_hits": 6,
+          "kept": 6
+        },
+        "\"message order\" in:title": {
+          "raw_hits": 29,
+          "kept": 29
+        },
+        "\"message ordering\" in:title": {
+          "raw_hits": 6,
+          "kept": 6
+        }
+      },
+      "per_repo": {
+        "confluentinc/librdkafka": 10,
+        "confluentinc/confluent-kafka-go": 6,
+        "confluentinc/confluent-kafka-python": 1,
+        "IBM/sarama": 9,
+        "segmentio/kafka-go": 5,
+        "tulios/kafkajs": 6,
+        "strimzi/strimzi-kafka-operator": 0,
+        "redpanda-data/redpanda": 1,
+        "apache/pulsar": 22,
+        "nats-io/nats-server": 8
+      },
+      "unique_issues": 68,
+      "top_by_engagement": [
+        {
+          "url": "https://github.com/IBM/sarama/issues/2619",
+          "title": "AsyncProducer produces messages in out-of-order when retries happen",
+          "created": "2023-08-22",
+          "comments": 21,
+          "reactions": 5
+        },
+        {
+          "url": "https://github.com/apache/pulsar/issues/9585",
+          "title": "The consumer doesn't reconnect to the multi partitioned topic after the topic deletion and recreating",
+          "created": "2021-02-14",
+          "comments": 21,
+          "reactions": 0
+        },
+        {
+          "url": "https://github.com/segmentio/kafka-go/issues/686",
+          "title": "v0.4 Writer does not preserve order of messages",
+          "created": "2021-06-22",
+          "comments": 14,
+          "reactions": 4
+        },
+        {
+          "url": "https://github.com/apache/pulsar/issues/7455",
+          "title": "Key_Shared consumers with different subscriptions get messages out-of-order in 2.6.0.",
+          "created": "2020-07-06",
+          "comments": 17,
+          "reactions": 0
+        },
+        {
+          "url": "https://github.com/nats-io/nats-server/issues/3571",
+          "title": "Router connection closed: Slow Consumer And no longer reconnect #48",
+          "created": "2022-10-21",
+          "comments": 15,
+          "reactions": 0
+        },
+        {
+          "url": "https://github.com/apache/pulsar/issues/23315",
+          "title": "[Bug] Hash range collision causes out-of-order cases between existing consumers in Key_Shared",
+          "created": "2024-09-18",
+          "comments": 13,
+          "reactions": 0
+        },
+        {
+          "url": "https://github.com/apache/pulsar/issues/21199",
+          "title": "[Bug] Subscription consumption stuck on consumer reconnect",
+          "created": "2023-09-18",
+          "comments": 11,
+          "reactions": 1
+        },
+        {
+          "url": "https://github.com/confluentinc/confluent-kafka-go/issues/381",
+          "title": "lose messages when consumer reconnect",
+          "created": "2019-10-12",
+          "comments": 11,
+          "reactions": 0
+        },
+        {
+          "url": "https://github.com/nats-io/nats-server/issues/193",
+          "title": "are subscriptions lost on reconnect?",
+          "created": "2016-02-05",
+          "comments": 10,
+          "reactions": 0
+        },
+        {
+          "url": "https://github.com/IBM/sarama/issues/1162",
+          "title": "ClusterAdmin should reconnect broker after disconnected",
+          "created": "2018-09-03",
+          "comments": 10,
+          "reactions": 0
+        }
+      ]
+    }
+  },
+  "total_unique_issues": 185,
+  "per_repo_overall": {
+    "confluentinc/librdkafka": 32,
+    "confluentinc/confluent-kafka-go": 12,
+    "confluentinc/confluent-kafka-python": 7,
+    "IBM/sarama": 21,
+    "segmentio/kafka-go": 7,
+    "tulios/kafkajs": 10,
+    "strimzi/strimzi-kafka-operator": 1,
+    "redpanda-data/redpanda": 10,
+    "apache/pulsar": 42,
+    "nats-io/nats-server": 43
+  }
+}

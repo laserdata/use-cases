@@ -1,0 +1,26 @@
+{
+  "confirmed": 22800000,
+  "received_unique": 22800000,
+  "duplicates": 0,
+  "out_of_range": 0,
+  "missing": 0,
+  "missing_runs": [],
+  "received_before_stop": 1197501,
+  "received_after_resume": 21602499,
+  "resume_position": {
+    "0": {
+      "stored": 598799,
+      "first_after_resume": 598800,
+      "exact": true,
+      "last_before_stop": 598799
+    },
+    "1": {
+      "stored": 598700,
+      "first_after_resume": 598701,
+      "exact": true,
+      "last_before_stop": 598700
+    }
+  },
+  "all_resumed_exactly": true,
+  "catch_up_seconds": 1658.1
+}

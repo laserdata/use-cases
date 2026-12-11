@@ -1,0 +1,47 @@
+{
+  "events_expected": 600000,
+  "events_recorded": 600000,
+  "missing": 0,
+  "out_of_range": 0,
+  "not_in_outbox": 0,
+  "tenants": 1000,
+  "tenant_minutes": 5998,
+  "units_truth": 600371952,
+  "units_billed": 600371952,
+  "tenant_minute_mismatches": 0,
+  "mismatch_examples": [],
+  "tenant_mismatches": 0,
+  "totals_vs_recount_mismatches": 0,
+  "repeats_dropped": 0,
+  "repeats_reread_after_restart": 0,
+  "repeats_extra_copies_in_log": 0,
+  "resent_events_on_purpose": 0,
+  "retried_batches": 0,
+  "emitter_lives": 1,
+  "meter_lives": 1,
+  "send_failures": 0,
+  "meter_rebuilt": 0,
+  "fault_windows": 0,
+  "delivered_ms": {
+    "p50": 34.4,
+    "p99": 72.1,
+    "max": 422.4
+  },
+  "recorded_ms": {
+    "p50": 95.5,
+    "p99": 136.2,
+    "max": 516.6
+  },
+  "delivered_ms_steady": {
+    "p50": 34.4,
+    "p99": 72.1,
+    "max": 422.4,
+    "events": 600000
+  },
+  "recorded_ms_steady": {
+    "p50": 95.5,
+    "p99": 136.2,
+    "max": 516.6
+  },
+  "pass": true
+}

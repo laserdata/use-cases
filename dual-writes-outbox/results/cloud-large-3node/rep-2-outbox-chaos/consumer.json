@@ -1,0 +1,28 @@
+{
+  "orders_planned": 7000000,
+  "events_received": 6930981,
+  "distinct_orders": 6930006,
+  "duplicates": 975,
+  "out_of_range": 0,
+  "end_to_end_delay_ms": {
+    "p50": 356580,
+    "p90": 461590,
+    "p99": 482840,
+    "max": 488512.0
+  },
+  "errors": {
+    "init TransportError: Operation 288 has an unknown outcome": 1,
+    "init TransportError: Operation 483 has an unknown outcome": 1,
+    "init TransportError: Operation 566 has an unknown outcome": 1
+  },
+  "recreations": 3,
+  "recreated_at": [
+    1796211488.0232608,
+    1796211911.0869968,
+    1796212064.3685143
+  ],
+  "repeats_skipped": 975,
+  "repeat_seconds": {
+    "1796211554": 975
+  }
+}

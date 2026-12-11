@@ -1,0 +1,139 @@
+trigger_latency 379 {'confluentinc/librdkafka': 95, 'confluentinc/confluent-kafka-go': 32, 'confluentinc/confluent-kafka-python': 30, 'IBM/sarama': 35, 'segmentio/kafka-go': 25, 'tulios/kafkajs': 30, 'confluentinc/confluent-kafka-javascript': 5, 'strimzi/strimzi-kafka-operator': 24, 'redpanda-data/redpanda': 42, 'apache/pulsar': 32, 'nats-io/nats-server': 23, 'faust-streaming/faust': 3, 'quixio/quix-streams': 2, 'bytewax/bytewax': 1}
+gh error repo:confluentinc/librdkafka is:issue "duplicate messages" OR "duplicated messages" OR "processed twice" OR "consumed twice" OR "message loss" OR "lost messages" OR "messages lost" gh: Validation Failed (HTTP 422)
+
+gh error repo:confluentinc/confluent-kafka-go is:issue "duplicate messages" OR "duplicated messages" OR "processed twice" OR "consumed twice" OR "message loss" OR "lost messages" OR "messages lost" gh: Validation Failed (HTTP 422)
+
+gh error repo:confluentinc/confluent-kafka-python is:issue "duplicate messages" OR "duplicated messages" OR "processed twice" OR "consumed twice" OR "message loss" OR "lost messages" OR "messages lost" gh: Validation Failed (HTTP 422)
+
+gh error repo:IBM/sarama is:issue "duplicate messages" OR "duplicated messages" OR "processed twice" OR "consumed twice" OR "message loss" OR "lost messages" OR "messages lost" gh: Validation Failed (HTTP 422)
+
+gh error repo:segmentio/kafka-go is:issue "duplicate messages" OR "duplicated messages" OR "processed twice" OR "consumed twice" OR "message loss" OR "lost messages" OR "messages lost" gh: Validation Failed (HTTP 422)
+
+gh error repo:tulios/kafkajs is:issue "duplicate messages" OR "duplicated messages" OR "processed twice" OR "consumed twice" OR "message loss" OR "lost messages" OR "messages lost" gh: Validation Failed (HTTP 422)
+
+gh error repo:confluentinc/confluent-kafka-javascript is:issue "duplicate messages" OR "duplicated messages" OR "processed twice" OR "consumed twice" OR "message loss" OR "lost messages" OR "messages lost" gh: Validation Failed (HTTP 422)
+
+gh error repo:strimzi/strimzi-kafka-operator is:issue "duplicate messages" OR "duplicated messages" OR "processed twice" OR "consumed twice" OR "message loss" OR "lost messages" OR "messages lost" gh: Validation Failed (HTTP 422)
+
+gh error repo:redpanda-data/redpanda is:issue "duplicate messages" OR "duplicated messages" OR "processed twice" OR "consumed twice" OR "message loss" OR "lost messages" OR "messages lost" gh: Validation Failed (HTTP 422)
+
+gh error repo:apache/pulsar is:issue "duplicate messages" OR "duplicated messages" OR "processed twice" OR "consumed twice" OR "message loss" OR "lost messages" OR "messages lost" gh: Validation Failed (HTTP 422)
+
+gh error repo:nats-io/nats-server is:issue "duplicate messages" OR "duplicated messages" OR "processed twice" OR "consumed twice" OR "message loss" OR "lost messages" OR "messages lost" gh: Validation Failed (HTTP 422)
+
+gh error repo:faust-streaming/faust is:issue "duplicate messages" OR "duplicated messages" OR "processed twice" OR "consumed twice" OR "message loss" OR "lost messages" OR "messages lost" gh: Validation Failed (HTTP 422)
+
+gh error repo:quixio/quix-streams is:issue "duplicate messages" OR "duplicated messages" OR "processed twice" OR "consumed twice" OR "message loss" OR "lost messages" OR "messages lost" gh: Validation Failed (HTTP 422)
+
+gh error repo:bytewax/bytewax is:issue "duplicate messages" OR "duplicated messages" OR "processed twice" OR "consumed twice" OR "message loss" OR "lost messages" OR "messages lost" gh: Validation Failed (HTTP 422)
+
+duplicate_or_missing 0 {'confluentinc/librdkafka': -1, 'confluentinc/confluent-kafka-go': -1, 'confluentinc/confluent-kafka-python': -1, 'IBM/sarama': -1, 'segmentio/kafka-go': -1, 'tulios/kafkajs': -1, 'confluentinc/confluent-kafka-javascript': -1, 'strimzi/strimzi-kafka-operator': -1, 'redpanda-data/redpanda': -1, 'apache/pulsar': -1, 'nats-io/nats-server': -1, 'faust-streaming/faust': -1, 'quixio/quix-streams': -1, 'bytewax/bytewax': -1}
+gh error repo:confluentinc/librdkafka is:issue "state store" OR "restore state" OR "state restoration" OR "rebuild state" OR "state recovery" OR "restoring state" OR "lost state" gh: Validation Failed (HTTP 422)
+
+gh error repo:confluentinc/confluent-kafka-go is:issue "state store" OR "restore state" OR "state restoration" OR "rebuild state" OR "state recovery" OR "restoring state" OR "lost state" gh: Validation Failed (HTTP 422)
+
+gh error repo:confluentinc/confluent-kafka-python is:issue "state store" OR "restore state" OR "state restoration" OR "rebuild state" OR "state recovery" OR "restoring state" OR "lost state" gh: Validation Failed (HTTP 422)
+
+gh error repo:IBM/sarama is:issue "state store" OR "restore state" OR "state restoration" OR "rebuild state" OR "state recovery" OR "restoring state" OR "lost state" gh: Validation Failed (HTTP 422)
+
+gh error repo:segmentio/kafka-go is:issue "state store" OR "restore state" OR "state restoration" OR "rebuild state" OR "state recovery" OR "restoring state" OR "lost state" gh: Validation Failed (HTTP 422)
+
+gh error repo:tulios/kafkajs is:issue "state store" OR "restore state" OR "state restoration" OR "rebuild state" OR "state recovery" OR "restoring state" OR "lost state" gh: Validation Failed (HTTP 422)
+
+gh error repo:confluentinc/confluent-kafka-javascript is:issue "state store" OR "restore state" OR "state restoration" OR "rebuild state" OR "state recovery" OR "restoring state" OR "lost state" gh: Validation Failed (HTTP 422)
+
+gh error repo:strimzi/strimzi-kafka-operator is:issue "state store" OR "restore state" OR "state restoration" OR "rebuild state" OR "state recovery" OR "restoring state" OR "lost state" gh: Validation Failed (HTTP 422)
+
+gh error repo:redpanda-data/redpanda is:issue "state store" OR "restore state" OR "state restoration" OR "rebuild state" OR "state recovery" OR "restoring state" OR "lost state" gh: Validation Failed (HTTP 422)
+
+gh error repo:apache/pulsar is:issue "state store" OR "restore state" OR "state restoration" OR "rebuild state" OR "state recovery" OR "restoring state" OR "lost state" gh: Validation Failed (HTTP 422)
+
+gh error repo:nats-io/nats-server is:issue "state store" OR "restore state" OR "state restoration" OR "rebuild state" OR "state recovery" OR "restoring state" OR "lost state" gh: Validation Failed (HTTP 422)
+
+gh error repo:faust-streaming/faust is:issue "state store" OR "restore state" OR "state restoration" OR "rebuild state" OR "state recovery" OR "restoring state" OR "lost state" gh: Validation Failed (HTTP 422)
+
+gh error repo:quixio/quix-streams is:issue "state store" OR "restore state" OR "state restoration" OR "rebuild state" OR "state recovery" OR "restoring state" OR "lost state" gh: Validation Failed (HTTP 422)
+
+gh error repo:bytewax/bytewax is:issue "state store" OR "restore state" OR "state restoration" OR "rebuild state" OR "state recovery" OR "restoring state" OR "lost state" gh: Validation Failed (HTTP 422)
+
+state_after_restart 0 {'confluentinc/librdkafka': -1, 'confluentinc/confluent-kafka-go': -1, 'confluentinc/confluent-kafka-python': -1, 'IBM/sarama': -1, 'segmentio/kafka-go': -1, 'tulios/kafkajs': -1, 'confluentinc/confluent-kafka-javascript': -1, 'strimzi/strimzi-kafka-operator': -1, 'redpanda-data/redpanda': -1, 'apache/pulsar': -1, 'nats-io/nats-server': -1, 'faust-streaming/faust': -1, 'quixio/quix-streams': -1, 'bytewax/bytewax': -1}
+so trigger_latency 416 errors 0
+so error redpanda consumed twice HTTP Error 400: Bad Request
+so error redpanda message loss HTTP Error 400: Bad Request
+so error redpanda lost messages HTTP Error 429: Too Many Requests
+so error redpanda messages lost HTTP Error 429: Too Many Requests
+so error nats.io duplicate messages HTTP Error 429: Too Many Requests
+so error nats.io processed twice HTTP Error 429: Too Many Requests
+so error nats.io consumed twice HTTP Error 429: Too Many Requests
+so error nats.io message loss HTTP Error 429: Too Many Requests
+so error nats.io lost messages HTTP Error 429: Too Many Requests
+so error nats.io messages lost HTTP Error 429: Too Many Requests
+so error apache-flink duplicate messages HTTP Error 429: Too Many Requests
+so error apache-flink processed twice HTTP Error 429: Too Many Requests
+so error apache-flink consumed twice HTTP Error 429: Too Many Requests
+so error apache-flink message loss HTTP Error 429: Too Many Requests
+so error apache-flink lost messages HTTP Error 429: Too Many Requests
+so error apache-flink messages lost HTTP Error 429: Too Many Requests
+so error confluent-kafka-python duplicate messages HTTP Error 429: Too Many Requests
+so error confluent-kafka-python processed twice HTTP Error 429: Too Many Requests
+so error confluent-kafka-python consumed twice HTTP Error 429: Too Many Requests
+so error confluent-kafka-python message loss HTTP Error 429: Too Many Requests
+so error confluent-kafka-python lost messages HTTP Error 429: Too Many Requests
+so error confluent-kafka-python messages lost HTTP Error 429: Too Many Requests
+so error faust duplicate messages HTTP Error 429: Too Many Requests
+so error faust processed twice HTTP Error 429: Too Many Requests
+so error faust consumed twice HTTP Error 429: Too Many Requests
+so error faust message loss HTTP Error 429: Too Many Requests
+so error faust lost messages HTTP Error 429: Too Many Requests
+so error faust messages lost HTTP Error 429: Too Many Requests
+so duplicate_or_missing 588 errors 28
+so error apache-kafka state store restore HTTP Error 429: Too Many Requests
+so error apache-kafka restore state HTTP Error 429: Too Many Requests
+so error apache-kafka rebuild state HTTP Error 429: Too Many Requests
+so error apache-kafka state recovery HTTP Error 429: Too Many Requests
+so error apache-kafka state lost restart HTTP Error 429: Too Many Requests
+so error kafka-consumer-api state store restore HTTP Error 429: Too Many Requests
+so error kafka-consumer-api restore state HTTP Error 429: Too Many Requests
+so error kafka-consumer-api rebuild state HTTP Error 429: Too Many Requests
+so error kafka-consumer-api state recovery HTTP Error 429: Too Many Requests
+so error kafka-consumer-api state lost restart HTTP Error 429: Too Many Requests
+so error apache-kafka-streams state store restore HTTP Error 429: Too Many Requests
+so error apache-kafka-streams restore state HTTP Error 429: Too Many Requests
+so error apache-kafka-streams rebuild state HTTP Error 429: Too Many Requests
+so error apache-kafka-streams state recovery HTTP Error 429: Too Many Requests
+so error apache-kafka-streams state lost restart HTTP Error 429: Too Many Requests
+so error apache-pulsar state store restore HTTP Error 429: Too Many Requests
+so error apache-pulsar restore state HTTP Error 429: Too Many Requests
+so error apache-pulsar rebuild state HTTP Error 429: Too Many Requests
+so error apache-pulsar state recovery HTTP Error 429: Too Many Requests
+so error apache-pulsar state lost restart HTTP Error 429: Too Many Requests
+so error redpanda state store restore HTTP Error 429: Too Many Requests
+so error redpanda restore state HTTP Error 429: Too Many Requests
+so error redpanda rebuild state HTTP Error 429: Too Many Requests
+so error redpanda state recovery HTTP Error 429: Too Many Requests
+so error redpanda state lost restart HTTP Error 429: Too Many Requests
+so error nats.io state store restore HTTP Error 429: Too Many Requests
+so error nats.io restore state HTTP Error 429: Too Many Requests
+so error nats.io rebuild state HTTP Error 429: Too Many Requests
+so error nats.io state recovery HTTP Error 429: Too Many Requests
+so error nats.io state lost restart HTTP Error 429: Too Many Requests
+so error apache-flink state store restore HTTP Error 429: Too Many Requests
+so error apache-flink restore state HTTP Error 429: Too Many Requests
+so error apache-flink rebuild state HTTP Error 429: Too Many Requests
+so error apache-flink state recovery HTTP Error 429: Too Many Requests
+so error apache-flink state lost restart HTTP Error 429: Too Many Requests
+so error confluent-kafka-python state store restore HTTP Error 429: Too Many Requests
+so error confluent-kafka-python restore state HTTP Error 429: Too Many Requests
+so error confluent-kafka-python rebuild state HTTP Error 429: Too Many Requests
+so error confluent-kafka-python state recovery HTTP Error 429: Too Many Requests
+so error confluent-kafka-python state lost restart HTTP Error 429: Too Many Requests
+so error faust state store restore HTTP Error 429: Too Many Requests
+so error faust restore state HTTP Error 429: Too Many Requests
+so error faust rebuild state HTTP Error 429: Too Many Requests
+so error faust state recovery HTTP Error 429: Too Many Requests
+so error faust state lost restart HTTP Error 429: Too Many Requests
+so state_after_restart 0 errors 45
+hn trigger_latency 630
+hn duplicate_or_missing 434
+hn state_after_restart 428
+{"github_issues": 379, "stackoverflow_questions": 1004, "hackernews_comments": 1492}

@@ -1,0 +1,474 @@
+{
+  "env": {
+    "cluster": "LaserData Cloud, cluster mode, 3 nodes",
+    "cluster_region": "us-central1.gcp",
+    "laser_sdk": "0.9.1",
+    "python": "3.12.3",
+    "client_host_cpu": "Intel(R) Xeon(R) CPU @ 2.80GHz",
+    "client_cores": 16,
+    "client_zone": "us-central1-a",
+    "client_machine": "n2-standard-16",
+    "test": "run",
+    "scale": 1,
+    "drivers": 50000,
+    "rush_x": 2.5,
+    "rush_at": 600,
+    "rush_for": 300,
+    "restart_at": 1080,
+    "restart_delay_s": 2,
+    "replay_at": 1200,
+    "schedule": "0:50000,600:125000,900:50000",
+    "duration_s": 1500,
+    "partitions": 8,
+    "gateways": 4,
+    "dispatchers": 8,
+    "linger_ms": 40,
+    "max_batch": 1000,
+    "max_wait_ms": 1000,
+    "min_count": 1,
+    "commit_ms": 1000,
+    "rebuild_s": 30,
+    "budget_ms": 500,
+    "drivers_x": 1,
+    "replay_rate": 0,
+    "started": "2026-12-03T11:44:06Z"
+  },
+  "deployment": {
+    "note": "The LaserData Cloud deployment every run in this folder used, as the LaserData Cloud console showed it when the deployment was created (2026-12-03 ~10:25Z). Deleted after the runs.",
+    "provider": "LaserData Cloud",
+    "tier": "Standard",
+    "cloud": "Google Cloud",
+    "region": "us-central1",
+    "nodes": 3,
+    "node_size": "Large",
+    "node_vcpu": 4,
+    "node_disk_gb": 100,
+    "replication": "every partition on all three nodes",
+    "server": "Laser Streams",
+    "server_version": "0.10.4",
+    "client_sdk": "Laser SDK for Python (laser-sdk on PyPI), version in each run's env.json"
+  },
+  "issues": {
+    "github": 470,
+    "hackernews": null,
+    "stackoverflow": null,
+    "note": "Sources under 100 on-topic items are left out as low volume. Stack Overflow left out: the Stack Exchange API throttled this IP, so its hits could not be collected and checked."
+  },
+  "pings_per_run": [
+    19499982,
+    19499984
+  ],
+  "pings_total": 38999966,
+  "drivers_base": 50000,
+  "drivers_rush": 125000,
+  "minutes": 25,
+  "ping_interval_s": 5.0,
+  "phase_p50_max": {
+    "steady": 27.26,
+    "rush-hour": 36.02,
+    "after-rush": 28.08,
+    "after-restart": 27.26,
+    "during-replay": 27.53
+  },
+  "phase_p99_max": {
+    "steady": 44.83,
+    "rush-hour": 83.08,
+    "after-rush": 75.21,
+    "after-restart": 44.83,
+    "during-replay": 46.19
+  },
+  "phase_p999_max": {
+    "steady": 128.71,
+    "rush-hour": 163.43,
+    "after-rush": 99.37,
+    "after-restart": 79.05,
+    "during-replay": 69.45
+  },
+  "phase_max_max": {
+    "steady": 256.92,
+    "rush-hour": 266.79,
+    "after-rush": 252.52,
+    "after-restart": 258.29,
+    "during-replay": 298.43
+  },
+  "live_max_ms": 298.43,
+  "p99_max_all": 83.08,
+  "missing": 0,
+  "duplicates": 0,
+  "wrong_position": 0,
+  "drivers_checked_min": 50000,
+  "restart": {
+    "down_s_max": 2.11,
+    "live_s_max": 4.51,
+    "drivers_online_min": 50000,
+    "drivers_restored_min": 50000,
+    "rebuild_pings_min": 272183,
+    "backlog_max_s": 4.84154,
+    "reread_max": 6222,
+    "reread_per_run": [
+      6222,
+      4746
+    ],
+    "drivers_offline_not_held": [
+      75000,
+      75000
+    ]
+  },
+  "replay": {
+    "in_window_min": 7499760,
+    "seconds_max": 26.9,
+    "per_s_min": 282478,
+    "window_min": 5
+  },
+  "batches_per_s_max": 188.0,
+  "ramp": {
+    "phases": {
+      "drivers-50000": {
+        "n": 1199843,
+        "p50": 27.26,
+        "p99": 44.39,
+        "p999": 46.19,
+        "max": 255.83
+      },
+      "drivers-100000": {
+        "n": 2399829,
+        "p50": 32.93,
+        "p99": 46.19,
+        "p999": 56.36,
+        "max": 252.59
+      },
+      "drivers-150000": {
+        "n": 3599872,
+        "p50": 39.0,
+        "p99": 55.25,
+        "p999": 168.39,
+        "max": 216.84
+      },
+      "drivers-200000": {
+        "n": 4799859,
+        "p50": 2730.79,
+        "p99": 5875.35,
+        "p999": 6299.17,
+        "max": 6331.27
+      },
+      "drivers-250000": {
+        "n": 6000518,
+        "p50": 22737.4,
+        "p99": 40493.05,
+        "p999": 42072.68,
+        "max": 42072.68
+      }
+    },
+    "aborted": null,
+    "steps": [
+      {
+        "drivers": 50000,
+        "pings_per_s": 10000,
+        "n": 1199843,
+        "p50": 27.26,
+        "p99": 44.39,
+        "p999": 46.19,
+        "max": 255.83,
+        "within_budget": true,
+        "dispatch_cpu_mean_pct": 22.0,
+        "server_cpu_max_pct": 10.1
+      },
+      {
+        "drivers": 100000,
+        "pings_per_s": 20000,
+        "n": 2399829,
+        "p50": 32.93,
+        "p99": 46.19,
+        "p999": 56.36,
+        "max": 252.59,
+        "within_budget": true,
+        "dispatch_cpu_mean_pct": 47.2,
+        "server_cpu_max_pct": 10.1
+      },
+      {
+        "drivers": 150000,
+        "pings_per_s": 30000,
+        "n": 3599872,
+        "p50": 39.0,
+        "p99": 55.25,
+        "p999": 168.39,
+        "max": 216.84,
+        "within_budget": true,
+        "dispatch_cpu_mean_pct": 76.8,
+        "server_cpu_max_pct": 14.0
+      },
+      {
+        "drivers": 200000,
+        "pings_per_s": 40000,
+        "n": 4799859,
+        "p50": 2730.79,
+        "p99": 5875.35,
+        "p999": 6299.17,
+        "max": 6331.27,
+        "within_budget": false,
+        "dispatch_cpu_mean_pct": 111.7,
+        "server_cpu_max_pct": 11.0
+      },
+      {
+        "drivers": 250000,
+        "pings_per_s": 50000,
+        "n": 6000518,
+        "p50": 22737.4,
+        "p99": 40493.05,
+        "p999": 42072.68,
+        "max": 42072.68,
+        "within_budget": false,
+        "dispatch_cpu_mean_pct": 111.8,
+        "server_cpu_max_pct": 10.1
+      }
+    ],
+    "held_max_drivers": 150000,
+    "held_max_pings_per_s": 30000,
+    "held_p99_max": 55.25,
+    "over": [
+      {
+        "drivers": 200000,
+        "pings_per_s": 40000,
+        "n": 4799859,
+        "p50": 2730.79,
+        "p99": 5875.35,
+        "p999": 6299.17,
+        "max": 6331.27,
+        "within_budget": false,
+        "dispatch_cpu_mean_pct": 111.7,
+        "server_cpu_max_pct": 11.0
+      },
+      {
+        "drivers": 250000,
+        "pings_per_s": 50000,
+        "n": 6000518,
+        "p50": 22737.4,
+        "p99": 40493.05,
+        "p999": 42072.68,
+        "max": 42072.68,
+        "within_budget": false,
+        "dispatch_cpu_mean_pct": 111.8,
+        "server_cpu_max_pct": 10.1
+      }
+    ],
+    "server_cpu_max_pct": 14.0,
+    "missing": 0,
+    "duplicates": 0
+  },
+  "disk": {
+    "growth_gib_max_per_node": 4.08,
+    "bytes_per_ping_per_node": 225,
+    "retention_h": 6.0,
+    "node_disk_gb": 100,
+    "gib_at_base_full_retention": 45.2,
+    "gib_at_rush_full_retention": 113.0
+  },
+  "server": [
+    {
+      "nodes": 3,
+      "samples": 1592,
+      "t_start": 1796298205.488,
+      "t_end": 1796299795.495,
+      "cpu_max_pct": 60.6,
+      "cpu_median_pct": 8.0,
+      "under_replicated_max": 0,
+      "below_quorum_max": 0,
+      "restarts": 0,
+      "per_node": {
+        "1": {
+          "cpu_max_pct": 48.5,
+          "disk_growth_gib": 4.08,
+          "written_gib": 4.4,
+          "role_end": "follower"
+        },
+        "2": {
+          "cpu_max_pct": 33.2,
+          "disk_growth_gib": 3.61,
+          "written_gib": 4.4,
+          "role_end": "leader"
+        },
+        "3": {
+          "cpu_max_pct": 60.6,
+          "disk_growth_gib": 3.61,
+          "written_gib": 4.4,
+          "role_end": "follower"
+        }
+      },
+      "cpu_max_pct_in": {
+        "rush hour, 2.5x drivers": 11.1,
+        "rush hour replayed": 14.1
+      },
+      "source": "results/cloud-dispatch/run-1",
+      "faults": {
+        "dispatch service restarted": 1
+      }
+    },
+    {
+      "nodes": 3,
+      "samples": 1647,
+      "t_start": 1796301538.488,
+      "t_end": 1796303182.827,
+      "cpu_max_pct": 46.9,
+      "cpu_median_pct": 8.0,
+      "under_replicated_max": 0,
+      "below_quorum_max": 0,
+      "restarts": 0,
+      "per_node": {
+        "1": {
+          "cpu_max_pct": 46.9,
+          "disk_growth_gib": 3.61,
+          "written_gib": 4.4,
+          "role_end": "follower"
+        },
+        "2": {
+          "cpu_max_pct": 40.4,
+          "disk_growth_gib": 3.61,
+          "written_gib": 4.4,
+          "role_end": "leader"
+        },
+        "3": {
+          "cpu_max_pct": 20.5,
+          "disk_growth_gib": 3.61,
+          "written_gib": 4.4,
+          "role_end": "follower"
+        }
+      },
+      "cpu_max_pct_in": {
+        "rush hour, 2.5x drivers": 10.1,
+        "rush hour replayed": 15.0
+      },
+      "source": "results/cloud-dispatch/run-2",
+      "faults": {
+        "dispatch service restarted": 1
+      }
+    }
+  ],
+  "per_run": [
+    {
+      "phases": {
+        "warmup": {
+          "p50": 26.99,
+          "p99": 43.95,
+          "p999": 45.28,
+          "max": 213.41
+        },
+        "steady": {
+          "p50": 27.26,
+          "p99": 44.83,
+          "p999": 128.71,
+          "max": 256.92
+        },
+        "rush-hour": {
+          "p50": 36.02,
+          "p99": 83.08,
+          "p999": 163.43,
+          "max": 266.79
+        },
+        "after-rush": {
+          "p50": 28.08,
+          "p99": 75.21,
+          "p999": 99.37,
+          "max": 252.52
+        },
+        "after-restart": {
+          "p50": 27.26,
+          "p99": 44.83,
+          "p999": 79.05,
+          "max": 254.26
+        },
+        "during-replay": {
+          "p50": 27.53,
+          "p99": 46.19,
+          "p999": 69.45,
+          "max": 298.43
+        }
+      },
+      "replay": {
+        "from_s": 600.0,
+        "to_s": 900.0,
+        "rate_limit": 0.0,
+        "started_s": 1201.7,
+        "seek_seconds": 0.04,
+        "read": 7600000,
+        "in_window": 7499760,
+        "seconds": 26.8,
+        "per_s": 283612,
+        "missing": 0,
+        "duplicates": 0
+      },
+      "down_s": 2.11,
+      "live_s": 4.51,
+      "drivers_online": 50000,
+      "drivers_restored": 50000,
+      "pings_sent": 19499982
+    },
+    {
+      "phases": {
+        "warmup": {
+          "p50": 27.53,
+          "p99": 44.39,
+          "p999": 45.28,
+          "max": 50.77
+        },
+        "steady": {
+          "p50": 27.26,
+          "p99": 44.83,
+          "p999": 63.51,
+          "max": 253.63
+        },
+        "rush-hour": {
+          "p50": 36.02,
+          "p99": 80.63,
+          "p999": 97.42,
+          "max": 215.6
+        },
+        "after-rush": {
+          "p50": 27.81,
+          "p99": 72.27,
+          "p999": 92.69,
+          "max": 214.22
+        },
+        "after-restart": {
+          "p50": 27.26,
+          "p99": 44.83,
+          "p999": 61.64,
+          "max": 258.29
+        },
+        "during-replay": {
+          "p50": 27.53,
+          "p99": 45.73,
+          "p999": 64.78,
+          "max": 254.36
+        }
+      },
+      "replay": {
+        "from_s": 600.0,
+        "to_s": 900.0,
+        "rate_limit": 0.0,
+        "started_s": 1201.7,
+        "seek_seconds": 0.07,
+        "read": 7600000,
+        "in_window": 7499773,
+        "seconds": 26.9,
+        "per_s": 282478,
+        "missing": 0,
+        "duplicates": 0
+      },
+      "down_s": 2.11,
+      "live_s": 4.13,
+      "drivers_online": 50000,
+      "drivers_restored": 50000,
+      "pings_sent": 19499984
+    }
+  ],
+  "issue_sources": {
+    "github": {
+      "unique": 1842,
+      "relevant": 470
+    },
+    "hackernews": {
+      "unique": 1106,
+      "relevant": 40
+    }
+  }
+}

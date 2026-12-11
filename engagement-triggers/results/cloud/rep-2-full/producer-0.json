@@ -1,0 +1,28 @@
+{
+  "index": 0,
+  "partitions": [
+    0,
+    3
+  ],
+  "sent": 1919992,
+  "acked": 1919992,
+  "failed": 0,
+  "kinds": {
+    "session_start": 130831,
+    "view": 1397118,
+    "cart": 303177,
+    "purchase": 88866
+  },
+  "seconds": 1200.0,
+  "backpressure_s": 0.0,
+  "max_schedule_lag_ms": 0.0,
+  "send_ack_ms": {
+    "p50": 1.23,
+    "p99": 2.1,
+    "p999": 2.69,
+    "max": 23.48
+  },
+  "batches": 44037,
+  "batches_per_s": 36.7,
+  "mean_batch": 43.6
+}

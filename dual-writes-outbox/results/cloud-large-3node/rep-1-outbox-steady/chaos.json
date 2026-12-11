@@ -1,0 +1,8 @@
+{
+  "relay_kills": 0,
+  "writer_kills": 0,
+  "network_drops": 0,
+  "network_drop_seconds": 0.0,
+  "relay_starts": 1,
+  "writer_starts": 16
+}

@@ -1,0 +1,68 @@
+{
+  "cluster": "LaserData Cloud", "cluster_region": "us-central1.gcp",
+  "laser_sdk_python": "0.11.0",
+  "relay": "outbox-relay (Laser SDK 0.11.0 for Rust)",
+  "postgres": "16.15 (Ubuntu 16.15-0ubuntu0.24.04.1)",
+  "client_cores": 8,
+  "client_zone": "us-central1-a",
+  "client_machine": "n2-standard-8",
+  "test": "outbox-steady", "scale": 1, "orders": 7000000, "rate": 5000, "writers": 16,
+  "partitions": 12, "batch": 100, "rollback_pct": 1.0,
+  "started": "2026-12-02T10:00:12Z"
+}
+created outbox-test/orders with 12 partitions, persisted durability
+{
+ "orders_attempted": 7000000,
+ "orders_committed": 6930006,
+ "orders_rolled_back": 69994,
+ "outbox_rows": 6930006,
+ "outbox_distinct_orders": 6930006,
+ "outbox_without_order": 0,
+ "outbox_pending": 0,
+ "events_distinct": 6930006,
+ "events_received": 6930006,
+ "missing": 0,
+ "phantom": 0,
+ "duplicates": 0,
+ "out_of_range": 0,
+ "stored_in_topic": 6930006,
+ "batches": 799809,
+ "offset_gaps": 0,
+ "offset_overlaps": 0,
+ "publish_delay_ms": {
+  "p50": 26.667,
+  "p90": 36.68,
+  "p99": 67.28790000000036,
+  "max": 2460.503
+ },
+ "end_to_end_delay_ms": {
+  "p50": 262200,
+  "p90": 353260,
+  "p99": 374210,
+  "max": 378517.6
+ },
+ "relay_kills": 0,
+ "relay_aborts_after_send": 0,
+ "relay_starts": 1,
+ "writer_kills": 0,
+ "network_drops": 0,
+ "network_drop_seconds": 0.0,
+ "open_batches_resent": 0,
+ "resent_already_stored": 0,
+ "producer_refusals": 0,
+ "relay_send_retries": 0,
+ "consumer_errors": {},
+ "writer_resumes": 0,
+ "checks": {
+  "every committed order has exactly one outbox row": true,
+  "no committed order without an event": true,
+  "no event for a rolled-back order": true,
+  "no duplicate event received": true,
+  "topic stores exactly one message per committed order": true,
+  "acknowledged batches tile each partition's offsets": true,
+  "outbox fully published": true,
+  "no producer refusal": true
+ },
+ "pass": true
+}
+status 0

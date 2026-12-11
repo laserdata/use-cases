@@ -1,0 +1,45 @@
+{
+  "method": "Step 2 of the issue analysis: scale the hand-classified sample to an estimate per source.\n\nInput:  analysis/hits_dedup.json      (fetch_hits.py: deduplicated hits and a random sample per source)\n        analysis/sample_labels.json   (hand labels for the sample, one per id, see below)\nOutput: analysis/issue_analysis.json  (what the blog quotes)\n\nEach sampled hit was read (title and the start of the body, or the comment) and labelled:\n  latency  - tail latency / latency spikes of a streaming system hurting delivery time\n  loss_dup - records lost, or delivered or processed twice, in a streaming system\n  replay   - reading stored history back by time or offset (seek, rewind, reprocess)\n  no       - none of the three (keyword matched in passing, another topic, or not a streaming system)\nA hit is relevant if its label is not \"no\". estimated_relevant = round(deduped * relevant / sample size).\nA source is left out of the post when its estimate is low volume (below MIN_IN_POST).\n\nRun: python3 analysis/classify.py\n",
+  "pulled": "2026-12-03",
+  "keyword_hits_summed_before_dedup": {
+    "github_issues": 925,
+    "stackoverflow_questions": 964,
+    "hackernews_comments": 1397
+  },
+  "sources": {
+    "github": {
+      "deduped_hits": 881,
+      "sample_size": 120,
+      "relevant_in_sample": 40,
+      "relevant_share": 0.333,
+      "by_label": {
+        "latency": 8,
+        "loss_dup": 20,
+        "replay": 12,
+        "no": 80
+      },
+      "estimated_relevant": 294,
+      "in_post": true
+    },
+    "stackoverflow": {
+      "deduped_hits": null,
+      "estimated_relevant": null,
+      "in_post": false,
+      "note": "not fetched: the Stack Exchange API throttled this IP on the pull date"
+    },
+    "hackernews": {
+      "deduped_hits": 1342,
+      "sample_size": 120,
+      "relevant_in_sample": 15,
+      "relevant_share": 0.125,
+      "by_label": {
+        "latency": 2,
+        "loss_dup": 10,
+        "replay": 3,
+        "no": 105
+      },
+      "estimated_relevant": 168,
+      "in_post": true
+    }
+  }
+}

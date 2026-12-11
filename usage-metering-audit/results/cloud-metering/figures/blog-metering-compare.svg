@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="660" viewBox="0 0 900 330" role="img" aria-label="The three problems found in public issues, and what LaserData measured for each: A retried or re-sent batch is counted twice: 7,199,534,681 units billed, 0 units of difference; A restarted consumer reads records again: 7,200,000 of 7,200,000 events, each billed once; Past usage is hard to read back for an audit: 1,200,013 events in 149 s, 0 differences">
+<rect width="900" height="330" fill="#0A1722"/>
+<text x="28" y="34" style="font:600 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;letter-spacing:.06em;fill:#93A0B6">PROBLEMS REPORTED IN PUBLIC ISSUES · MEASURED ON LASERDATA CLOUD</text>
+<rect x="28" y="64" width="844" height="60" rx="10" fill="#0F1E2B" stroke="#24344A"/>
+<circle cx="52" cy="94" r="7" fill="#0A1722" stroke="#F6B94A" stroke-width="2.5"/>
+<text x="70.0" y="90.0" text-anchor="start" style="font:500 14px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">A retried or re-sent batch is counted twice</text>
+<text x="70.0" y="109.0" text-anchor="start" style="font:400 11.5px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#93A0B6">144,440 re-sent copies stored on the cluster, dropped by event id</text>
+<circle cx="520" cy="94" r="7" fill="#8CC63F"/>
+<text x="538.0" y="99.0" text-anchor="start" style="font:600 13px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8CC63F">7,199,534,681 units billed, 0 units of difference</text>
+<rect x="28" y="136" width="844" height="60" rx="10" fill="#0F1E2B" stroke="#24344A"/>
+<circle cx="52" cy="166" r="7" fill="#0A1722" stroke="#F6B94A" stroke-width="2.5"/>
+<text x="70.0" y="162.0" text-anchor="start" style="font:500 14px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">A restarted consumer reads records again</text>
+<text x="70.0" y="181.0" text-anchor="start" style="font:400 11.5px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#93A0B6">billing meter killed 5 times, gateway killed once</text>
+<circle cx="520" cy="166" r="7" fill="#8CC63F"/>
+<text x="538.0" y="171.0" text-anchor="start" style="font:600 13px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8CC63F">7,200,000 of 7,200,000 events, each billed once</text>
+<rect x="28" y="208" width="844" height="60" rx="10" fill="#0F1E2B" stroke="#24344A"/>
+<circle cx="52" cy="238" r="7" fill="#0A1722" stroke="#F6B94A" stroke-width="2.5"/>
+<text x="70.0" y="234.0" text-anchor="start" style="font:500 14px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">Past usage is hard to read back for an audit</text>
+<text x="70.0" y="253.0" text-anchor="start" style="font:400 11.5px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#93A0B6">10 minutes of usage replayed from a timestamp</text>
+<circle cx="520" cy="238" r="7" fill="#8CC63F"/>
+<text x="538.0" y="243.0" text-anchor="start" style="font:600 13px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8CC63F">1,200,013 events in 149 s, 0 differences</text>
+<circle cx="34" cy="304" r="5.5" fill="#0A1722" stroke="#F6B94A" stroke-width="2.5"/><text x="46.0" y="308.0" text-anchor="start" style="font:400 12px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">Problem reported in public issues of other open-source streaming projects</text>
+<circle cx="560" cy="304" r="6" fill="#8CC63F"/><text x="572.0" y="308.0" text-anchor="start" style="font:400 12px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">Measured: meter on LaserData, 3-node cluster</text>
+</svg>

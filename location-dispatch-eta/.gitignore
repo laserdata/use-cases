@@ -1,0 +1,18 @@
+__pycache__/
+_src/
+*.pyc
+cluster.env
+# Per-ping verifier state, per-process raw results and run-state markers: large or transient.
+# run.json / ramp.json, lives.json and latency-seconds.csv hold what they summarise (see results/RUNS.md).
+results/**/bits-*
+results/**/state-*.bin
+results/**/sent-*.bin
+results/**/ckpt-*.json
+results/**/hw-*.json
+results/**/dispatch-*-life*.json
+results/**/*.finished
+results/**/*.lives
+results/**/pids/
+results/**/stop
+results/**/stop_dispatch
+results/**/phase

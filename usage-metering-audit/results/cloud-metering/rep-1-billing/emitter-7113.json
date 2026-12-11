@@ -1,0 +1,1 @@
+{"pid": 7113, "start_seq": 0, "restarted": false, "sends": 233868, "send_failures": 0, "retried_batches": 0, "resent_batches": 4644, "resent_events": 77095, "errors": {}, "max_behind_schedule_s": 13.17}

@@ -1,0 +1,7 @@
+{
+  "before": 442,
+  "after": 378,
+  "duplicates": 259,
+  "replay": 119,
+  "noise_pattern": "CI Failure|\\[DUPLICATE\\]|symbol|compile|build|flag|duplicate topic|duplicate key in|duplicate (config|metric|label|name|header|field|entr|resource|depend|definition|log)|\\bdoc|\\bPIP-|\\bKIP-|test_|Test\\b|flaky|Duplicated code|redelivery delay"
+}

@@ -1,0 +1,396 @@
+{
+  "test": "peak",
+  "shards": 1,
+  "bidders": 3,
+  "event_partitions": 1,
+  "deadline_ms": 100.0,
+  "think_ms": [
+    10.0,
+    30.0
+  ],
+  "request_bytes": 1536,
+  "reply_bytes": 192,
+  "event_bytes": 256,
+  "linger_ms": {
+    "request": 15.0,
+    "reply": 20.0,
+    "event": 100.0
+  },
+  "max_batch": 1000,
+  "max_wait_ms": 1000.0,
+  "min_count": 1,
+  "commit_ms": 5000.0,
+  "event_retention_ms": 21600000.0,
+  "event_retention_h": 6.0,
+  "click_share": 0.02,
+  "auction_retention_ms": 3600000.0,
+  "schedule": [
+    [
+      0.0,
+      1000.0
+    ],
+    [
+      420.0,
+      3000.0
+    ],
+    [
+      480.0,
+      1000.0
+    ]
+  ],
+  "duration_s": 900.0,
+  "requests_sent": 1019999,
+  "request_send_failed": 0,
+  "bidder_requests_read": 3059997,
+  "bidder_missing": 0,
+  "bidder_duplicates": 0,
+  "bidder_out_of_order": 0,
+  "replies_read": 3059997,
+  "reply_missing": 0,
+  "reply_duplicates": 0,
+  "reply_send_failed": 0,
+  "replies_late": 1383,
+  "on_time_share": 0.999548,
+  "on_time_by_phase": {
+    "warmup": 1.0,
+    "steady": 0.999828,
+    "peak": 0.998557,
+    "after-peak": 1.0,
+    "replay": 0.999536
+  },
+  "late_by_phase": {
+    "steady": 186,
+    "peak": 779,
+    "replay": 418
+  },
+  "auctions": {
+    "auctions_closed": 1019999,
+    "closed_all_replied": 1018895,
+    "closed_at_deadline": 1104,
+    "auctions_won": 943993,
+    "events_win": 943993,
+    "events_click": 18665
+  },
+  "events_sent": 962658,
+  "event_send_failed": 0,
+  "events_missing": {
+    "live": 0,
+    "replay": 0
+  },
+  "events_live": {
+    "mode": "live",
+    "read": 962658,
+    "kinds": {
+      "win": 943993,
+      "click": 18665
+    },
+    "duplicates": 0,
+    "out_of_range": 0,
+    "closed_to_read_ms": {
+      "warmup": {
+        "n": 56613,
+        "p50": 59.82,
+        "p99": 103.41,
+        "p999": 104.3,
+        "max": 104.3
+      },
+      "steady": {
+        "n": 339746,
+        "p50": 59.82,
+        "p99": 103.41,
+        "p999": 104.44,
+        "max": 105.66
+      },
+      "peak": {
+        "n": 169776,
+        "p50": 68.09,
+        "p99": 105.49,
+        "p999": 106.54,
+        "max": 107.13
+      },
+      "after-peak": {
+        "n": 113285,
+        "p50": 59.82,
+        "p99": 103.41,
+        "p999": 104.44,
+        "max": 105.58
+      },
+      "replay": {
+        "n": 283238,
+        "p50": 60.42,
+        "p99": 103.41,
+        "p999": 104.44,
+        "max": 107.72
+      }
+    }
+  },
+  "events_replay": {
+    "mode": "replay",
+    "read": 962658,
+    "kinds": {
+      "win": 943993,
+      "click": 18665
+    },
+    "duplicates": 0,
+    "out_of_range": 0,
+    "errors": {},
+    "rate_limit": 0.0,
+    "started_s": 600.7,
+    "history_records": 679991,
+    "catch_up_seconds": 51.9,
+    "history_records_per_s": 13105
+  },
+  "read_errors": {},
+  "batches_per_s_total": 109.6,
+  "batches_per_s_by_phase": {
+    "warmup": {
+      "mean": 110.7,
+      "max": 112
+    },
+    "steady": {
+      "mean": 110.8,
+      "max": 112
+    },
+    "peak": {
+      "mean": 108.9,
+      "max": 110
+    },
+    "after-peak": {
+      "mean": 110.7,
+      "max": 112
+    },
+    "replay": {
+      "mean": 110.4,
+      "max": 112
+    }
+  },
+  "lanes": [
+    {
+      "topic": "bid-requests",
+      "partition": 0,
+      "linger_ms": 15.0,
+      "acked": 1019999,
+      "failed": 0,
+      "batches": 51387,
+      "batches_per_s": 57.1,
+      "mean_batch": 19.85,
+      "send_ack_ms": {
+        "p50": 1.86,
+        "p99": 2.67,
+        "p999": 3.05,
+        "max": 46.12
+      }
+    },
+    {
+      "topic": "bid-replies",
+      "partition": 0,
+      "linger_ms": 20.0,
+      "acked": 3059997,
+      "failed": 0,
+      "batches": 40018,
+      "batches_per_s": 43.6,
+      "mean_batch": 76.47,
+      "send_ack_ms": {
+        "p50": 1.82,
+        "p99": 2.73,
+        "p999": 3.23,
+        "max": 18.29
+      }
+    },
+    {
+      "topic": "ad-events",
+      "partition": 0,
+      "linger_ms": 100.0,
+      "acked": 962658,
+      "failed": 0,
+      "batches": 8068,
+      "batches_per_s": 8.9,
+      "mean_batch": 119.32,
+      "send_ack_ms": {
+        "p50": 1.82,
+        "p99": 2.6,
+        "p999": 3.01,
+        "max": 6.88
+      }
+    }
+  ],
+  "max_schedule_lag_ms": [
+    9.0
+  ],
+  "backpressure_s": [
+    0.0
+  ],
+  "phases": {
+    "warmup": {
+      "round_trip": {
+        "n": 179952,
+        "p50": 50.01,
+        "p99": 68.77,
+        "p999": 72.27,
+        "max": 75.38
+      },
+      "to_bidder": {
+        "n": 179952,
+        "p50": 13.45,
+        "p99": 20.63,
+        "p999": 21.25,
+        "max": 23.73
+      },
+      "to_exchange": {
+        "n": 179952,
+        "p50": 15.77,
+        "p99": 24.19,
+        "p999": 24.92,
+        "max": 25.96
+      },
+      "transport": {
+        "n": 179952,
+        "p50": 29.22,
+        "p99": 42.65,
+        "p999": 44.39,
+        "max": 46.26
+      }
+    },
+    "steady": {
+      "round_trip": {
+        "n": 1080000,
+        "p50": 49.52,
+        "p99": 68.77,
+        "p999": 72.27,
+        "max": 275.72
+      },
+      "to_bidder": {
+        "n": 1080000,
+        "p50": 13.32,
+        "p99": 20.63,
+        "p999": 21.25,
+        "max": 226.43
+      },
+      "to_exchange": {
+        "n": 1080000,
+        "p50": 15.93,
+        "p99": 24.43,
+        "p999": 25.17,
+        "max": 31.29
+      },
+      "transport": {
+        "n": 1080000,
+        "p50": 29.22,
+        "p99": 42.23,
+        "p999": 44.39,
+        "max": 247.2
+      }
+    },
+    "peak": {
+      "round_trip": {
+        "n": 539919,
+        "p50": 63.51,
+        "p99": 83.08,
+        "p999": 106.54,
+        "max": 144.61
+      },
+      "to_bidder": {
+        "n": 539919,
+        "p50": 19.05,
+        "p99": 23.02,
+        "p999": 60.42,
+        "max": 93.61
+      },
+      "to_exchange": {
+        "n": 539919,
+        "p50": 24.43,
+        "p99": 40.99,
+        "p999": 48.06,
+        "max": 51.45
+      },
+      "transport": {
+        "n": 539919,
+        "p50": 43.51,
+        "p99": 61.64,
+        "p999": 83.91,
+        "max": 117.48
+      }
+    },
+    "after-peak": {
+      "round_trip": {
+        "n": 360084,
+        "p50": 49.52,
+        "p99": 68.77,
+        "p999": 72.27,
+        "max": 75.71
+      },
+      "to_bidder": {
+        "n": 360084,
+        "p50": 13.18,
+        "p99": 20.43,
+        "p999": 21.04,
+        "max": 26.37
+      },
+      "to_exchange": {
+        "n": 360084,
+        "p50": 16.09,
+        "p99": 24.43,
+        "p999": 25.17,
+        "max": 26.04
+      },
+      "transport": {
+        "n": 360084,
+        "p50": 29.22,
+        "p99": 42.23,
+        "p999": 44.39,
+        "max": 48.14
+      }
+    },
+    "replay": {
+      "round_trip": {
+        "n": 900042,
+        "p50": 50.01,
+        "p99": 68.77,
+        "p999": 73.0,
+        "max": 282.04
+      },
+      "to_bidder": {
+        "n": 900042,
+        "p50": 13.32,
+        "p99": 20.63,
+        "p999": 21.25,
+        "max": 229.43
+      },
+      "to_exchange": {
+        "n": 900042,
+        "p50": 16.09,
+        "p99": 24.43,
+        "p999": 25.42,
+        "max": 42.48
+      },
+      "transport": {
+        "n": 900042,
+        "p50": 29.52,
+        "p99": 42.65,
+        "p999": 45.28,
+        "max": 253.62
+      }
+    }
+  },
+  "aborted": null,
+  "stalls": {
+    "late_replies": 1507,
+    "episodes": 6,
+    "longest_episode_s": 0.198,
+    "max_round_trip_ms": 282.0,
+    "gap_between_episodes_s": {
+      "min": 3.5,
+      "max": 266.3
+    },
+    "episodes_mostly_to_bidder": 6,
+    "episodes_mostly_to_exchange": 0
+  },
+  "checks": {
+    "every_request_acknowledged": true,
+    "every_bidder_read_every_request_once_in_order": true,
+    "every_reply_read_once": true,
+    "every_event_read_once_live": true,
+    "every_event_read_once_on_replay": true
+  },
+  "pass": true
+}

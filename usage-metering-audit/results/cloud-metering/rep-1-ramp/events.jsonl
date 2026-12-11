@@ -1,0 +1,10 @@
+{"t": 1796204951.2837389, "test": "ramp", "event": "phase", "phase": "rate-2000"}
+{"t": 1796205071.284775, "test": "ramp", "event": "step", "target": 2000, "achieved": 2000, "seconds": 120, "errors": 0, "send_p50_ms": 2.8, "send_p99_ms": 6.8, "send_max_ms": 251.2, "healthy": true}
+{"t": 1796205071.2852128, "test": "ramp", "event": "phase", "phase": "rate-5000"}
+{"t": 1796205191.2869363, "test": "ramp", "event": "step", "target": 5000, "achieved": 5000, "seconds": 120, "errors": 0, "send_p50_ms": 2.7, "send_p99_ms": 5.8, "send_max_ms": 10.7, "healthy": true}
+{"t": 1796205191.2873359, "test": "ramp", "event": "phase", "phase": "rate-10000"}
+{"t": 1796205311.2898479, "test": "ramp", "event": "step", "target": 10000, "achieved": 10000, "seconds": 120, "errors": 0, "send_p50_ms": 2.6, "send_p99_ms": 3.2, "send_max_ms": 337.9, "healthy": true}
+{"t": 1796205311.2902308, "test": "ramp", "event": "phase", "phase": "rate-20000"}
+{"t": 1796205431.294892, "test": "ramp", "event": "step", "target": 20000, "achieved": 20000, "seconds": 120, "errors": 0, "send_p50_ms": 2.4, "send_p99_ms": 3.0, "send_max_ms": 419.5, "healthy": true}
+{"t": 1796205431.2952766, "test": "ramp", "event": "phase", "phase": "rate-40000"}
+{"t": 1796205551.3056803, "test": "ramp", "event": "step", "target": 40000, "achieved": 39218, "seconds": 120, "errors": 0, "send_p50_ms": 2.1, "send_p99_ms": 2.7, "send_max_ms": 546.2, "healthy": true}

@@ -1,0 +1,1 @@
+{'view': 'pricing', 'topic': 'catalog', 'partition': 1, 'incarnation': 0, 'rebuild': None, 'final': True, 'writer': 1, 'restart_s': None, 'caught_up_s': None, 'rebuild_read_s': None, 'cursor_records': 0, 'seek_offset': None, 'history': 0, 'applied': 1591161, 'older': 0, 'gaps': 0, 'unique': 1591161, 'duplicates': 0, 'out_of_range': 0, 'errors': {}}

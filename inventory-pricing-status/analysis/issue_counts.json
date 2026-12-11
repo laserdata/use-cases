@@ -1,0 +1,74 @@
+{
+  "method": "Step 2 of the issue analysis: sample, classify by hand, and count.\n\n  python3 analysis/classify.py sample   draws a random sample of SAMPLE_N items per source from\n                                        matched_items.json (seed SEED) and writes classified_sample.csv\n                                        with an empty `label` column to fill in by hand\n  python3 analysis/classify.py count    reads the hand labels and writes issue_counts.json\n\nLabels (one per item, read from the GitHub or Stack Overflow title, or the Hacker News comment\ntext; GitHub and Stack Overflow items were labelled from their titles only):\n  key_order     a key's or partition's records stored, delivered or applied out of order (retries\n                that reorder, ordering lost across partitions or after a rebalance), or how to keep\n                per-key order so state is not left on an older value\n  view_rebuild  rebuilding a view, cache, table or state store from the stream: replay from the start,\n                from an offset or from a point in time (seek, offsetsForTimes), compacted topics used as\n                state, state restore that is slow, skips records or ends on the wrong state\n  spike_lag     readers falling behind, consumer lag growing or latency spiking under load or during a\n                traffic spike or burst\n  unrelated     a keyword hit that is about something else (a feature request, docs, CI, a different\n                product, a general opinion with no problem in it)\n\nThe count for each source is its unique matches times the share of its sample that is about one of\nthe three problems (rounded to the nearest 10). A source whose count falls below LOW_VOLUME is left\nout of the blog. Only ids, URLs, public titles (GitHub, Stack Overflow) and labels are stored.\n",
+  "pulled": "2026-12-05",
+  "low_volume_below": 100,
+  "sample_seed": 20261205,
+  "hits_before_dedup": {
+    "github": {
+      "key_order": 278,
+      "view_rebuild": 343,
+      "spike_lag": 208
+    },
+    "hackernews": {
+      "key_order": 555,
+      "view_rebuild": 175,
+      "spike_lag": 504
+    },
+    "stackoverflow": {
+      "key_order": 1229,
+      "view_rebuild": 557,
+      "spike_lag": 337
+    }
+  },
+  "sources": {
+    "github": {
+      "hits_before_dedup": 829,
+      "unique": 815,
+      "sample_n": 100,
+      "sample_relevant": 19,
+      "share": 0.19,
+      "sample_by_problem": {
+        "key_order": 10,
+        "view_rebuild": 8,
+        "spike_lag": 1
+      },
+      "relevant_est": 150
+    },
+    "stackoverflow": {
+      "hits_before_dedup": 2123,
+      "unique": 1195,
+      "sample_n": 100,
+      "sample_relevant": 37,
+      "share": 0.37,
+      "sample_by_problem": {
+        "key_order": 12,
+        "view_rebuild": 21,
+        "spike_lag": 4
+      },
+      "relevant_est": 440
+    },
+    "hackernews": {
+      "hits_before_dedup": 1234,
+      "unique": 1077,
+      "sample_n": 100,
+      "sample_relevant": 10,
+      "share": 0.1,
+      "sample_by_problem": {
+        "key_order": 3,
+        "view_rebuild": 6,
+        "spike_lag": 1
+      },
+      "relevant_est": 110
+    }
+  },
+  "problems_by_share": [
+    "view_rebuild",
+    "key_order",
+    "spike_lag"
+  ],
+  "relevant_by_problem_est": {
+    "key_order": 260,
+    "view_rebuild": 380,
+    "spike_lag": 70
+  }
+}

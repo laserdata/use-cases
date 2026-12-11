@@ -1,0 +1,8 @@
+results/**/stop
+results/**/phase
+results/**/stop_readers
+results/**/ready/
+results/local*/
+_src/
+__pycache__/
+results/**/lat-g*.jsonl

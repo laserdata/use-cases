@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="660" viewBox="0 0 900 330" role="img" aria-label="Reported in public issues compared with measured on LaserData: latency under a burst, time to recover after a consumer restart, and records out of order">
+<rect width="900" height="330" fill="#0A1722"/>
+<text x="28" y="34" style="font:600 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;letter-spacing:.06em;fill:#93A0B6">REPORTED IN PUBLIC ISSUES VS MEASURED ON LASERDATA (LOG SCALE)</text>
+<line x1="300.0" y1="56" x2="300.0" y2="190" stroke="#24344A"/>
+<text x="300.0" y="206" text-anchor="middle" style="font:400 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">10 ms</text>
+<line x1="425.6" y1="56" x2="425.6" y2="190" stroke="#24344A"/>
+<text x="425.6" y="206" text-anchor="middle" style="font:400 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">100 ms</text>
+<line x1="551.1" y1="56" x2="551.1" y2="190" stroke="#24344A"/>
+<text x="551.1" y="206" text-anchor="middle" style="font:400 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">1 s</text>
+<line x1="676.7" y1="56" x2="676.7" y2="190" stroke="#24344A"/>
+<text x="676.7" y="206" text-anchor="middle" style="font:400 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">10 s</text>
+<line x1="802.2" y1="56" x2="802.2" y2="190" stroke="#24344A"/>
+<text x="802.2" y="206" text-anchor="middle" style="font:400 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">100 s</text>
+<text x="28" y="88" style="font:500 14px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">Rush hour, 2.5x the drivers online</text>
+<text x="28" y="105" style="font:400 11.5px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#93A0B6">ping to dispatch, p99, 125,000 drivers</text>
+<line x1="415.4" y1="90" x2="551.1" y2="90" stroke="#3A4A60" stroke-width="2" stroke-dasharray="3 4"/>
+<circle cx="415.4" cy="90" r="8" fill="#8CC63F"/>
+<text x="415.4" y="76" text-anchor="middle" style="font:600 12px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8CC63F">83 ms p99</text>
+<circle cx="551.1" cy="90" r="7" fill="#0A1722" stroke="#F6B94A" stroke-width="2.5"/>
+<text x="551.1" y="76" text-anchor="middle" style="font:500 12px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#F6B94A">spikes up to 1 s</text>
+<text x="28" y="154" style="font:500 14px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">Whole dispatch service restarted</text>
+<text x="28" y="171" style="font:400 11.5px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#93A0B6">killed to applying new pings within 100 ms again</text>
+<line x1="654.2" y1="156" x2="774.4" y2="156" stroke="#3A4A60" stroke-width="2" stroke-dasharray="3 4"/>
+<circle cx="654.2" cy="156" r="8" fill="#8CC63F"/>
+<text x="654.2" y="142" text-anchor="middle" style="font:600 12px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8CC63F">6.6 s</text>
+<circle cx="774.4" cy="156" r="7" fill="#0A1722" stroke="#F6B94A" stroke-width="2.5"/>
+<text x="774.4" y="142" text-anchor="middle" style="font:500 12px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#F6B94A">1 to 2 minutes</text>
+<text x="28" y="248" style="font:500 14px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">A driver&apos;s pings out of order</text>
+<text x="28" y="265" style="font:400 11.5px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#93A0B6">every ping checked, both runs</text>
+<circle cx="300.0" cy="250" r="8" fill="#8CC63F"/>
+<text x="314" y="254" style="font:600 12px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8CC63F">0 of 38,999,966 pings</text>
+<circle cx="560.0" cy="250" r="7" fill="#0A1722" stroke="#F6B94A" stroke-width="2.5"/>
+<text x="574" y="254" style="font:500 12px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#F6B94A">records out of order after retries</text>
+<circle cx="34" cy="304" r="6" fill="#8CC63F"/><text x="46" y="308" style="font:400 12px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">Measured on LaserData, 3-node cluster (worst of two runs)</text>
+<circle cx="430" cy="304" r="5.5" fill="#0A1722" stroke="#F6B94A" stroke-width="2.5"/><text x="442" y="308" style="font:400 12px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">Reported in a public issue, on that team&apos;s own setup</text>
+</svg>

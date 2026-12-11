@@ -1,0 +1,201 @@
+source,id,url,title,matched_by,label
+github,https://github.com/confluentinc/confluent-kafka-python/issues/1270,https://github.com/confluentinc/confluent-kafka-python/issues/1270,Use function consume  lost message after call seek,lost_or_duplicate,lost_or_duplicate
+github,https://github.com/nats-io/nats-server/issues/8612,https://github.com/nats-io/nats-server/issues/8612,Stream sourcing throughput capped at ~20K msg/s by a single goroutine,lost_or_duplicate,unrelated
+github,https://github.com/apache/pulsar/issues/26373,https://github.com/apache/pulsar/issues/26373,[improve][ws] WebSocket proxy producers have no backpressure: the client memory limit is always disabled,peak_backpressure,peak_backpressure
+github,https://github.com/tulios/kafkajs/issues/1528,https://github.com/tulios/kafkajs/issues/1528,Kafka Consumer taking too much memory and CPU utilization. ,peak_backpressure,unrelated
+github,https://github.com/confluentinc/confluent-kafka-go/issues/807,https://github.com/confluentinc/confluent-kafka-go/issues/807,kafka send fail:Local: Queue full,peak_backpressure,peak_backpressure
+github,https://github.com/redpanda-data/redpanda/issues/3545,https://github.com/redpanda-data/redpanda/issues/3545,cloud_storage: `AssertionError: 21 acked message did not make it to the Consumer.` after partition movement,lost_or_duplicate,lost_or_duplicate
+github,https://github.com/apache/pulsar/issues/25107,https://github.com/apache/pulsar/issues/25107,[Bug] Transaction abort may cause duplicate message consumption,lost_or_duplicate,lost_or_duplicate
+github,https://github.com/nats-io/nats-server/issues/2912,https://github.com/nats-io/nats-server/issues/2912,Jetstream can't restore after a network breakdown,lost_or_duplicate,unrelated
+github,https://github.com/confluentinc/confluent-kafka-go/issues/344,https://github.com/confluentinc/confluent-kafka-go/issues/344,Kafka consumer gets stuck after exceeding max.poll.interval.ms,tail_latency,unrelated
+github,https://github.com/segmentio/kafka-go/issues/432,https://github.com/segmentio/kafka-go/issues/432,on consumer start generation contains last already ack messages,lost_or_duplicate,lost_or_duplicate
+github,https://github.com/confluentinc/confluent-kafka-python/issues/1196,https://github.com/confluentinc/confluent-kafka-python/issues/1196,Lost of acknowledgement of messages,lost_or_duplicate,lost_or_duplicate
+github,https://github.com/apache/pulsar/issues/24436,https://github.com/apache/pulsar/issues/24436,[Bug]Pulsar 3.0.5 Topic service unavailable due to broken ledger in __change_events system topic,peak_backpressure,unrelated
+github,https://github.com/confluentinc/librdkafka/issues/4996,https://github.com/confluentinc/librdkafka/issues/4996,High Watermark Offset (`hi_offset`) Not Updated for Paused Partitions,peak_backpressure,unrelated
+github,https://github.com/segmentio/kafka-go/issues/65,https://github.com/segmentio/kafka-go/issues/65,Q: What is the intended design for fast producers ?,lost_or_duplicate,peak_backpressure
+github,https://github.com/confluentinc/librdkafka/issues/2030,https://github.com/confluentinc/librdkafka/issues/2030,"the produced message seems nerver sent to server, the outq_len() always none zero and nerver decrease",peak_backpressure,peak_backpressure
+github,https://github.com/redpanda-data/redpanda/issues/10221,https://github.com/redpanda-data/redpanda/issues/10221,Log offset is outside the translation range with low retention and segment time,peak_backpressure,unrelated
+github,https://github.com/apache/pulsar/issues/19966,https://github.com/apache/pulsar/issues/19966,[Draft] PIP-262: A limitation for the max size of ack records to persistent,tail_latency+lost_or_duplicate,unrelated
+github,https://github.com/nats-io/nats-server/issues/1872,https://github.com/nats-io/nats-server/issues/1872,"Combining accounts, clustering and leafnodes results in message duplication",lost_or_duplicate,lost_or_duplicate
+github,https://github.com/confluentinc/confluent-kafka-python/issues/62,https://github.com/confluentinc/confluent-kafka-python/issues/62,Is produce() fully non-blocking?,peak_backpressure,peak_backpressure
+github,https://github.com/nats-io/nats-server/issues/3612,https://github.com/nats-io/nats-server/issues/3612,"""Dangling"" messages on stream",lost_or_duplicate,unrelated
+github,https://github.com/apache/pulsar/issues/21009,https://github.com/apache/pulsar/issues/21009,[Bug] Pulsar Consumer receives same message more than once in SHARED subscription,lost_or_duplicate,lost_or_duplicate
+github,https://github.com/apache/pulsar/issues/15149,https://github.com/apache/pulsar/issues/15149,autoReadDisabledRateLimiting is not corrent when limiting by pendingSendRequest,peak_backpressure,unrelated
+github,https://github.com/apache/pulsar/issues/26454,https://github.com/apache/pulsar/issues/26454,"[Bug] Shared subscription stalls forever: havePendingRead=true while the cursor has no read (pendingReadOps=0, waitingReadOp=false) — the #26174 invariant, unguarded on PersistentDispatcherMultipleConsumers",peak_backpressure,unrelated
+github,https://github.com/nats-io/nats-server/issues/22,https://github.com/nats-io/nats-server/issues/22,"Published messages are sent to consumers twice, once, or zero times when sent through certain members",lost_or_duplicate,lost_or_duplicate
+github,https://github.com/apache/pulsar/issues/8138,https://github.com/apache/pulsar/issues/8138,[Pulsar Java Client] Reader API usage with a lot of shortly used Reader instances (created-used-closed) under heavy load causes the client's memory consumption to grow until there is an OOM,peak_backpressure,unrelated
+github,https://github.com/redpanda-data/redpanda/issues/29940,https://github.com/redpanda-data/redpanda/issues/29940,nats_jetstream input: allow configurable batch size for Fetch() to improve throughput,tail_latency,unrelated
+github,https://github.com/nats-io/nats-server/issues/2384,https://github.com/nats-io/nats-server/issues/2384,Jetstream: transactional batch publish messages,tail_latency,unrelated
+github,https://github.com/apache/pulsar/issues/12250,https://github.com/apache/pulsar/issues/12250,pulsar python client always log ERROR at consumer close,peak_backpressure,unrelated
+github,https://github.com/confluentinc/librdkafka/issues/4423,https://github.com/confluentinc/librdkafka/issues/4423,producer poll(0) after produce without dr_cb set got stuck for  a long time.,peak_backpressure,peak_backpressure
+github,https://github.com/IBM/sarama/issues/1927,https://github.com/IBM/sarama/issues/1927,Consumer facing higher latency after a preferred leader election,tail_latency,tail_latency
+github,https://github.com/apache/pulsar/issues/27831,https://github.com/apache/pulsar/issues/27831,[Bug] Client logs ERROR for ServiceNotReady lookup responses that a graceful broker rollout routinely produces,lost_or_duplicate,unrelated
+github,https://github.com/IBM/sarama/issues/1751,https://github.com/IBM/sarama/issues/1751,Performance degradation when Kafka connection breaks,peak_backpressure,unrelated
+github,https://github.com/redpanda-data/redpanda/issues/15334,https://github.com/redpanda-data/redpanda/issues/15334,CI Failure (aggregatedEndToEndLatency99pct to high) in `OMBValidationTest.test_retention`,tail_latency,unrelated
+github,https://github.com/nats-io/nats-server/issues/6980,https://github.com/nats-io/nats-server/issues/6980,Batch publish - optimize deduplication,lost_or_duplicate,unrelated
+github,https://github.com/nats-io/nats-server/issues/4033,https://github.com/nats-io/nats-server/issues/4033,Resetting WAL state errors on workqueues,lost_or_duplicate,unrelated
+github,https://github.com/confluentinc/confluent-kafka-python/issues/58,https://github.com/confluentinc/confluent-kafka-python/issues/58,Finalization kills flush,lost_or_duplicate,lost_or_duplicate
+github,https://github.com/confluentinc/librdkafka/issues/1818,https://github.com/confluentinc/librdkafka/issues/1818,high throughput producer solution,peak_backpressure,peak_backpressure
+github,https://github.com/redpanda-data/redpanda/issues/11739,https://github.com/redpanda-data/redpanda/issues/11739,Latency spikes associated with rm_stm compact,tail_latency,tail_latency
+github,https://github.com/apache/pulsar/issues/26288,https://github.com/apache/pulsar/issues/26288,[Bug] Shared subscription throughput can remain 30–40% lower after frequent consumer reconnects,peak_backpressure,unrelated
+github,https://github.com/nats-io/nats-server/issues/8426,https://github.com/nats-io/nats-server/issues/8426,Make leafNode..dialTimeout configurable,tail_latency,unrelated
+github,https://github.com/nats-io/nats-server/issues/2097,https://github.com/nats-io/nats-server/issues/2097,the messeges  are deleted  after rm consumer on InterestPolicy stream,lost_or_duplicate,lost_or_duplicate
+github,https://github.com/apache/pulsar/issues/24926,https://github.com/apache/pulsar/issues/24926,[Bug] Pulsar dispatchers don't consider Netty channel backpressure consistently and can lead to OOM or consumer stuck issues,tail_latency+peak_backpressure,peak_backpressure
+github,https://github.com/apache/pulsar/issues/23200,https://github.com/apache/pulsar/issues/23200,[Bug] Key_Shared subscription could deliver messages late and nonContiguousDeletedMessagesRange could exceed managedLedgerMaxUnackedRangesToPersist,tail_latency+lost_or_duplicate,tail_latency
+github,https://github.com/apache/pulsar/issues/6161,https://github.com/apache/pulsar/issues/6161,Cloning subscriptions,lost_or_duplicate,unrelated
+github,https://github.com/apache/pulsar/issues/25135,https://github.com/apache/pulsar/issues/25135,[Bug] Potential OOM in FileSource due to unbounded LinkedBlockingQueue (UBSCQ),peak_backpressure,peak_backpressure
+github,https://github.com/confluentinc/librdkafka/issues/638,https://github.com/confluentinc/librdkafka/issues/638,Meaning of 'Batch size' in rdkafka_performance tool,tail_latency,unrelated
+github,https://github.com/IBM/sarama/issues/1739,https://github.com/IBM/sarama/issues/1739,Messages for newly added partitions lost for a consumer group until proper re-balance occurs,lost_or_duplicate,lost_or_duplicate
+github,https://github.com/nats-io/nats-server/issues/5154,https://github.com/nats-io/nats-server/issues/5154,New subtype of KV bucket for long-live message execution,lost_or_duplicate,unrelated
+github,https://github.com/IBM/sarama/issues/3369,https://github.com/IBM/sarama/issues/3369,Async producer Input() channel full under load,peak_backpressure,peak_backpressure
+github,https://github.com/IBM/sarama/issues/1570,https://github.com/IBM/sarama/issues/1570,commit offset manually when using consumer group ,lost_or_duplicate,unrelated
+github,https://github.com/confluentinc/confluent-kafka-python/issues/771,https://github.com/confluentinc/confluent-kafka-python/issues/771,"Facing ""Timed out ProduceRequest in flight"" messages",tail_latency,peak_backpressure
+github,https://github.com/confluentinc/librdkafka/issues/1128,https://github.com/confluentinc/librdkafka/issues/1128,some messages are lost while shipping large amount of data in one batch to rdkafka in RHOS,lost_or_duplicate,lost_or_duplicate
+github,https://github.com/confluentinc/librdkafka/issues/963,https://github.com/confluentinc/librdkafka/issues/963,destroy producer will be  blocked more than 10 minutes,peak_backpressure+lost_or_duplicate,unrelated
+github,https://github.com/confluentinc/librdkafka/issues/4249,https://github.com/confluentinc/librdkafka/issues/4249,Short metadata refresh time triggers a refetch of already fetched message despite no cluster changes,lost_or_duplicate,lost_or_duplicate
+github,https://github.com/confluentinc/librdkafka/issues/4881,https://github.com/confluentinc/librdkafka/issues/4881,Unneeded connections to unavailable brokers,tail_latency,unrelated
+github,https://github.com/nats-io/nats-server/issues/2642,https://github.com/nats-io/nats-server/issues/2642,JetStream Cluster becomes inconsistent: catchup for stream stalled,tail_latency,unrelated
+github,https://github.com/confluentinc/librdkafka/issues/204,https://github.com/confluentinc/librdkafka/issues/204,Atomic/transactional batches,peak_backpressure,unrelated
+github,https://github.com/apache/pulsar/issues/26074,https://github.com/apache/pulsar/issues/26074,Silent message loss / permanently stuck backlog when producing into an empty head ledger that was fenced+CLOSED by BookKeeper auto-recovery,lost_or_duplicate,lost_or_duplicate
+github,https://github.com/confluentinc/librdkafka/issues/2067,https://github.com/confluentinc/librdkafka/issues/2067,core dumped when rd_kafka_poll is called at end of producer send,peak_backpressure,unrelated
+github,https://github.com/apache/pulsar/issues/12651,https://github.com/apache/pulsar/issues/12651,[PIP] Add rate limiter to topic loading throttling.,tail_latency,unrelated
+github,https://github.com/apache/pulsar/issues/7344,https://github.com/apache/pulsar/issues/7344,The python consumer cannot receive the data of topic.,peak_backpressure,unrelated
+github,https://github.com/confluentinc/librdkafka/issues/890,https://github.com/confluentinc/librdkafka/issues/890,Ssl and plaintext ,tail_latency,unrelated
+github,https://github.com/segmentio/kafka-go/issues/829,https://github.com/segmentio/kafka-go/issues/829,Producing first message with the AWS_IAM_MSK authentication take a very long time,tail_latency,unrelated
+github,https://github.com/nats-io/nats-server/issues/941,https://github.com/nats-io/nats-server/issues/941,Performance issues with locks and sublist cache,tail_latency+peak_backpressure,unrelated
+github,https://github.com/apache/pulsar/issues/12601,https://github.com/apache/pulsar/issues/12601,"Geo Replica with one producer and two ""Shared"" Consumers",lost_or_duplicate,unrelated
+github,https://github.com/confluentinc/librdkafka/issues/1891,https://github.com/confluentinc/librdkafka/issues/1891,Strange  behavior reading 2 topics with one consumer question,peak_backpressure,unrelated
+github,https://github.com/apache/pulsar/issues/7554,https://github.com/apache/pulsar/issues/7554,Messages that have already been acked are redelivered when upgrading Pulsar version,lost_or_duplicate,lost_or_duplicate
+github,https://github.com/confluentinc/librdkafka/issues/1064,https://github.com/confluentinc/librdkafka/issues/1064,"Messages ""stuck"" in queue for 5 minutes after metadata timing out, and then they are dropped",lost_or_duplicate,lost_or_duplicate
+github,https://github.com/nats-io/nats-server/issues/5739,https://github.com/nats-io/nats-server/issues/5739,k8s: OOM killed when using JetStream WorkQueue on cpu:1 and mem:1GB machines [v2.10.18],lost_or_duplicate,unrelated
+github,https://github.com/segmentio/kafka-go/issues/1179,https://github.com/segmentio/kafka-go/issues/1179,Data loss when using consumer groups + commit offsets sync,lost_or_duplicate,lost_or_duplicate
+github,https://github.com/confluentinc/confluent-kafka-python/issues/693,https://github.com/confluentinc/confluent-kafka-python/issues/693,Consumer restart is ignoring previous manual reset offset,lost_or_duplicate,unrelated
+github,https://github.com/IBM/sarama/issues/1608,https://github.com/IBM/sarama/issues/1608,Rebalancing issues with slow consumers,lost_or_duplicate,unrelated
+github,https://github.com/nats-io/nats-server/issues/7760,https://github.com/nats-io/nats-server/issues/7760,Consumer filter subjects stop matching after leader step-down,lost_or_duplicate,unrelated
+github,https://github.com/confluentinc/confluent-kafka-javascript/issues/335,https://github.com/confluentinc/confluent-kafka-javascript/issues/335,Produce Latency 10x Slower Than KafkaJS,tail_latency,tail_latency
+github,https://github.com/confluentinc/librdkafka/issues/3590,https://github.com/confluentinc/librdkafka/issues/3590,"Out of 3 broker's only 1 broker state is showing ""UP""",tail_latency,unrelated
+github,https://github.com/segmentio/kafka-go/issues/587,https://github.com/segmentio/kafka-go/issues/587,Need to optimize the write fail log,lost_or_duplicate,unrelated
+github,https://github.com/nats-io/nats-server/issues/2489,https://github.com/nats-io/nats-server/issues/2489,Messages not delivered to JetStream subscriptions with queue groups in 2.4.0 unless there is also a subscription with no queue group,lost_or_duplicate,lost_or_duplicate
+github,https://github.com/tulios/kafkajs/issues/1439,https://github.com/tulios/kafkajs/issues/1439,Can KafkaJS failover when a broker is down?,lost_or_duplicate,unrelated
+github,https://github.com/apache/pulsar/issues/23991,https://github.com/apache/pulsar/issues/23991,Past Acknowledged messages are redelivered,lost_or_duplicate,lost_or_duplicate
+github,https://github.com/tulios/kafkajs/issues/398,https://github.com/tulios/kafkajs/issues/398,How about the performance compared with node-rdkafka?,peak_backpressure,unrelated
+github,https://github.com/redpanda-data/redpanda/issues/2228,https://github.com/redpanda-data/redpanda/issues/2228,v8_engine: Failure in `stress_test` on ARM,peak_backpressure,unrelated
+github,https://github.com/confluentinc/librdkafka/issues/1961,https://github.com/confluentinc/librdkafka/issues/1961,rd_kafka_producev: random message loss under CPU stress,lost_or_duplicate,lost_or_duplicate
+github,https://github.com/apache/pulsar/issues/7538,https://github.com/apache/pulsar/issues/7538,[Question] How to generate sequenceId for commit marker in partition topic,lost_or_duplicate,unrelated
+github,https://github.com/confluentinc/librdkafka/issues/1786,https://github.com/confluentinc/librdkafka/issues/1786,Initial messages delayed after running offsetsForTimes,tail_latency,tail_latency
+github,https://github.com/nats-io/nats-server/issues/3006,https://github.com/nats-io/nats-server/issues/3006,JetStream memory stream potentially duplicates/redelivers messages during restart,lost_or_duplicate,lost_or_duplicate
+github,https://github.com/apache/pulsar/issues/6273,https://github.com/apache/pulsar/issues/6273,Deduplication fails when the batch message contains duplicate message and valid message,lost_or_duplicate,lost_or_duplicate
+github,https://github.com/confluentinc/confluent-kafka-python/issues/665,https://github.com/confluentinc/confluent-kafka-python/issues/665,AvroConsumer consume batch deserialize,lost_or_duplicate,unrelated
+github,https://github.com/confluentinc/librdkafka/issues/4195,https://github.com/confluentinc/librdkafka/issues/4195,Seeing occasional segfaults with latest release,peak_backpressure,unrelated
+github,https://github.com/confluentinc/confluent-kafka-python/issues/1054,https://github.com/confluentinc/confluent-kafka-python/issues/1054,Consumer performance problems in 1.6.0,tail_latency+peak_backpressure,unrelated
+github,https://github.com/apache/pulsar/issues/3388,https://github.com/apache/pulsar/issues/3388,[Go Client] - Add ability to send an atomic batch,lost_or_duplicate,unrelated
+github,https://github.com/confluentinc/confluent-kafka-python/issues/1224,https://github.com/confluentinc/confluent-kafka-python/issues/1224,Producer queue not getting emptied,peak_backpressure+lost_or_duplicate,peak_backpressure
+github,https://github.com/nats-io/nats-server/issues/5930,https://github.com/nats-io/nats-server/issues/5930,"Consumer from WorkQueue with MaxMessagesPerSubject:1 seems to be dropping messages [v2.10.20, v2.10.21]",peak_backpressure+lost_or_duplicate,lost_or_duplicate
+github,https://github.com/confluentinc/librdkafka/issues/1858,https://github.com/confluentinc/librdkafka/issues/1858,High CPU Usage caused by librdkafka,peak_backpressure,unrelated
+github,https://github.com/nats-io/nats-server/issues/3368,https://github.com/nats-io/nats-server/issues/3368,Message count in nats stream ls VS localhost:8222/jsz monitoring endpoint,lost_or_duplicate,unrelated
+github,https://github.com/nats-io/nats-server/issues/8872,https://github.com/nats-io/nats-server/issues/8872,Crash during stream creation leaves meta.inf without meta.sum; the re-created stream then loses all acknowledged messages on the next restart,lost_or_duplicate,lost_or_duplicate
+github,https://github.com/confluentinc/librdkafka/issues/4772,https://github.com/confluentinc/librdkafka/issues/4772,Produce failed: Local: Queue full,peak_backpressure,peak_backpressure
+github,https://github.com/apache/pulsar/issues/25540,https://github.com/apache/pulsar/issues/25540,Add WARN log when cursor ack holes exceed managedLedgerMaxUnackedRangesToPersist,lost_or_duplicate,unrelated
+github,https://github.com/apache/pulsar/issues/19568,https://github.com/apache/pulsar/issues/19568,[Bug] DeadLock risk of producer when resend messages in exception.,lost_or_duplicate,unrelated
+github,https://github.com/nats-io/nats-server/issues/2792,https://github.com/nats-io/nats-server/issues/2792,"JetStream does not survive after ""stale NFS file handle"" error",lost_or_duplicate,unrelated
+github,https://github.com/segmentio/kafka-go/issues/448,https://github.com/segmentio/kafka-go/issues/448,"Consumer is stuck, when facing a message with unsupported compression",lost_or_duplicate,unrelated
+hackernews,23102336,https://news.ycombinator.com/item?id=23102336,,lost_or_duplicate,unrelated
+hackernews,14665576,https://news.ycombinator.com/item?id=14665576,,lost_or_duplicate,lost_or_duplicate
+hackernews,20563497,https://news.ycombinator.com/item?id=20563497,,lost_or_duplicate,lost_or_duplicate
+hackernews,47606371,https://news.ycombinator.com/item?id=47606371,,tail_latency,unrelated
+hackernews,17807301,https://news.ycombinator.com/item?id=17807301,,lost_or_duplicate,lost_or_duplicate
+hackernews,31371206,https://news.ycombinator.com/item?id=31371206,,peak_backpressure,unrelated
+hackernews,23286266,https://news.ycombinator.com/item?id=23286266,,tail_latency,unrelated
+hackernews,8279599,https://news.ycombinator.com/item?id=8279599,,lost_or_duplicate,unrelated
+hackernews,28054057,https://news.ycombinator.com/item?id=28054057,,peak_backpressure,peak_backpressure
+hackernews,40630401,https://news.ycombinator.com/item?id=40630401,,lost_or_duplicate,lost_or_duplicate
+hackernews,28354601,https://news.ycombinator.com/item?id=28354601,,lost_or_duplicate,unrelated
+hackernews,35956846,https://news.ycombinator.com/item?id=35956846,,lost_or_duplicate,lost_or_duplicate
+hackernews,14665412,https://news.ycombinator.com/item?id=14665412,,lost_or_duplicate,unrelated
+hackernews,27899290,https://news.ycombinator.com/item?id=27899290,,lost_or_duplicate,unrelated
+hackernews,9490583,https://news.ycombinator.com/item?id=9490583,,lost_or_duplicate,unrelated
+hackernews,45953298,https://news.ycombinator.com/item?id=45953298,,lost_or_duplicate,unrelated
+hackernews,42039936,https://news.ycombinator.com/item?id=42039936,,lost_or_duplicate,unrelated
+hackernews,13079313,https://news.ycombinator.com/item?id=13079313,,lost_or_duplicate,unrelated
+hackernews,16569559,https://news.ycombinator.com/item?id=16569559,,lost_or_duplicate,unrelated
+hackernews,44865736,https://news.ycombinator.com/item?id=44865736,,lost_or_duplicate,unrelated
+hackernews,23808784,https://news.ycombinator.com/item?id=23808784,,lost_or_duplicate,lost_or_duplicate
+hackernews,41959069,https://news.ycombinator.com/item?id=41959069,,lost_or_duplicate,unrelated
+hackernews,12278576,https://news.ycombinator.com/item?id=12278576,,lost_or_duplicate,unrelated
+hackernews,35951290,https://news.ycombinator.com/item?id=35951290,,lost_or_duplicate,lost_or_duplicate
+hackernews,14666648,https://news.ycombinator.com/item?id=14666648,,lost_or_duplicate,lost_or_duplicate
+hackernews,8939570,https://news.ycombinator.com/item?id=8939570,,lost_or_duplicate,unrelated
+hackernews,12648699,https://news.ycombinator.com/item?id=12648699,,lost_or_duplicate,unrelated
+hackernews,35953430,https://news.ycombinator.com/item?id=35953430,,lost_or_duplicate,lost_or_duplicate
+hackernews,41709219,https://news.ycombinator.com/item?id=41709219,,lost_or_duplicate,lost_or_duplicate
+hackernews,26914278,https://news.ycombinator.com/item?id=26914278,,lost_or_duplicate,unrelated
+hackernews,23209075,https://news.ycombinator.com/item?id=23209075,,tail_latency,tail_latency
+hackernews,27369082,https://news.ycombinator.com/item?id=27369082,,lost_or_duplicate,unrelated
+hackernews,28431258,https://news.ycombinator.com/item?id=28431258,,lost_or_duplicate,unrelated
+hackernews,23208913,https://news.ycombinator.com/item?id=23208913,,tail_latency,lost_or_duplicate
+hackernews,15185450,https://news.ycombinator.com/item?id=15185450,,lost_or_duplicate,unrelated
+hackernews,25110418,https://news.ycombinator.com/item?id=25110418,,tail_latency,tail_latency
+hackernews,49535124,https://news.ycombinator.com/item?id=49535124,,lost_or_duplicate,unrelated
+hackernews,49229034,https://news.ycombinator.com/item?id=49229034,,tail_latency,unrelated
+hackernews,19934585,https://news.ycombinator.com/item?id=19934585,,lost_or_duplicate,unrelated
+hackernews,9580597,https://news.ycombinator.com/item?id=9580597,,lost_or_duplicate,unrelated
+hackernews,40965477,https://news.ycombinator.com/item?id=40965477,,lost_or_duplicate,unrelated
+hackernews,45706821,https://news.ycombinator.com/item?id=45706821,,lost_or_duplicate,unrelated
+hackernews,30276112,https://news.ycombinator.com/item?id=30276112,,lost_or_duplicate,unrelated
+hackernews,6738959,https://news.ycombinator.com/item?id=6738959,,tail_latency,unrelated
+hackernews,13165237,https://news.ycombinator.com/item?id=13165237,,peak_backpressure+lost_or_duplicate,peak_backpressure
+hackernews,41505725,https://news.ycombinator.com/item?id=41505725,,lost_or_duplicate,unrelated
+hackernews,23267960,https://news.ycombinator.com/item?id=23267960,,peak_backpressure+lost_or_duplicate,lost_or_duplicate
+hackernews,27824765,https://news.ycombinator.com/item?id=27824765,,peak_backpressure,peak_backpressure
+hackernews,45809550,https://news.ycombinator.com/item?id=45809550,,tail_latency,unrelated
+hackernews,42488312,https://news.ycombinator.com/item?id=42488312,,tail_latency,unrelated
+hackernews,23811981,https://news.ycombinator.com/item?id=23811981,,lost_or_duplicate,lost_or_duplicate
+hackernews,46208557,https://news.ycombinator.com/item?id=46208557,,lost_or_duplicate,unrelated
+hackernews,44171219,https://news.ycombinator.com/item?id=44171219,,tail_latency,unrelated
+hackernews,44975740,https://news.ycombinator.com/item?id=44975740,,lost_or_duplicate,unrelated
+hackernews,35529974,https://news.ycombinator.com/item?id=35529974,,lost_or_duplicate,unrelated
+hackernews,42116297,https://news.ycombinator.com/item?id=42116297,,lost_or_duplicate,lost_or_duplicate
+hackernews,41712281,https://news.ycombinator.com/item?id=41712281,,lost_or_duplicate,lost_or_duplicate
+hackernews,45004350,https://news.ycombinator.com/item?id=45004350,,peak_backpressure,unrelated
+hackernews,45477057,https://news.ycombinator.com/item?id=45477057,,tail_latency,unrelated
+hackernews,23209558,https://news.ycombinator.com/item?id=23209558,,tail_latency,unrelated
+hackernews,33092067,https://news.ycombinator.com/item?id=33092067,,lost_or_duplicate,unrelated
+hackernews,14456669,https://news.ycombinator.com/item?id=14456669,,lost_or_duplicate,unrelated
+hackernews,23791730,https://news.ycombinator.com/item?id=23791730,,tail_latency,tail_latency
+hackernews,23209852,https://news.ycombinator.com/item?id=23209852,,lost_or_duplicate,unrelated
+hackernews,40362497,https://news.ycombinator.com/item?id=40362497,,lost_or_duplicate,unrelated
+hackernews,49928469,https://news.ycombinator.com/item?id=49928469,,tail_latency,unrelated
+hackernews,18668223,https://news.ycombinator.com/item?id=18668223,,lost_or_duplicate,unrelated
+hackernews,34988033,https://news.ycombinator.com/item?id=34988033,,lost_or_duplicate,lost_or_duplicate
+hackernews,48358244,https://news.ycombinator.com/item?id=48358244,,tail_latency,unrelated
+hackernews,42487941,https://news.ycombinator.com/item?id=42487941,,lost_or_duplicate,unrelated
+hackernews,15607486,https://news.ycombinator.com/item?id=15607486,,tail_latency,unrelated
+hackernews,16290525,https://news.ycombinator.com/item?id=16290525,,tail_latency,unrelated
+hackernews,23217747,https://news.ycombinator.com/item?id=23217747,,tail_latency,unrelated
+hackernews,1174044,https://news.ycombinator.com/item?id=1174044,,lost_or_duplicate,unrelated
+hackernews,40723655,https://news.ycombinator.com/item?id=40723655,,lost_or_duplicate,unrelated
+hackernews,26643678,https://news.ycombinator.com/item?id=26643678,,lost_or_duplicate,unrelated
+hackernews,21940408,https://news.ycombinator.com/item?id=21940408,,tail_latency,unrelated
+hackernews,28014953,https://news.ycombinator.com/item?id=28014953,,lost_or_duplicate,lost_or_duplicate
+hackernews,45794659,https://news.ycombinator.com/item?id=45794659,,lost_or_duplicate,unrelated
+hackernews,48359200,https://news.ycombinator.com/item?id=48359200,,tail_latency,unrelated
+hackernews,36898127,https://news.ycombinator.com/item?id=36898127,,tail_latency,unrelated
+hackernews,19935814,https://news.ycombinator.com/item?id=19935814,,lost_or_duplicate,unrelated
+hackernews,19933418,https://news.ycombinator.com/item?id=19933418,,lost_or_duplicate,unrelated
+hackernews,41598458,https://news.ycombinator.com/item?id=41598458,,lost_or_duplicate,unrelated
+hackernews,27445509,https://news.ycombinator.com/item?id=27445509,,peak_backpressure,unrelated
+hackernews,24923820,https://news.ycombinator.com/item?id=24923820,,tail_latency,unrelated
+hackernews,34988399,https://news.ycombinator.com/item?id=34988399,,lost_or_duplicate,unrelated
+hackernews,18523371,https://news.ycombinator.com/item?id=18523371,,lost_or_duplicate,lost_or_duplicate
+hackernews,27550406,https://news.ycombinator.com/item?id=27550406,,lost_or_duplicate,unrelated
+hackernews,49525256,https://news.ycombinator.com/item?id=49525256,,tail_latency,unrelated
+hackernews,29849636,https://news.ycombinator.com/item?id=29849636,,lost_or_duplicate,unrelated
+hackernews,23762560,https://news.ycombinator.com/item?id=23762560,,lost_or_duplicate,unrelated
+hackernews,18563475,https://news.ycombinator.com/item?id=18563475,,tail_latency,unrelated
+hackernews,34722795,https://news.ycombinator.com/item?id=34722795,,lost_or_duplicate,unrelated
+hackernews,37660458,https://news.ycombinator.com/item?id=37660458,,peak_backpressure,unrelated
+hackernews,19935052,https://news.ycombinator.com/item?id=19935052,,lost_or_duplicate,unrelated
+hackernews,23011286,https://news.ycombinator.com/item?id=23011286,,lost_or_duplicate,unrelated
+hackernews,47980605,https://news.ycombinator.com/item?id=47980605,,tail_latency,unrelated
+hackernews,22650347,https://news.ycombinator.com/item?id=22650347,,lost_or_duplicate,unrelated
+hackernews,23208247,https://news.ycombinator.com/item?id=23208247,,lost_or_duplicate,unrelated

@@ -1,0 +1,246 @@
+{
+  "test": "ramp",
+  "partitions": 8,
+  "gateways": 4,
+  "dispatchers": 8,
+  "retention_ms": 21600000.0,
+  "ping_interval_s": 5.0,
+  "budget_ms": 500.0,
+  "schedule": [
+    [
+      0.0,
+      50000
+    ],
+    [
+      120.0,
+      100000
+    ],
+    [
+      240.0,
+      150000
+    ],
+    [
+      360.0,
+      200000
+    ],
+    [
+      480.0,
+      250000
+    ]
+  ],
+  "duration_s": 600.0,
+  "linger_ms": 40.0,
+  "max_batch": 1000,
+  "commit_ms": 1000.0,
+  "rebuild_s": 30.0,
+  "pings_sent": 17999921,
+  "send_failed": 0,
+  "missing": 0,
+  "duplicates": 0,
+  "drivers": 250000,
+  "wrong_last_ping": 0,
+  "wrong_position": 0,
+  "batches": 112363,
+  "batches_per_s": 187.3,
+  "mean_batch": 160.2,
+  "gateway_send_ack_ms": [
+    {
+      "p50": 1.9,
+      "p99": 2.99,
+      "p999": 6.38,
+      "max": 154.82
+    },
+    {
+      "p50": 1.83,
+      "p99": 2.88,
+      "p999": 6.17,
+      "max": 211.23
+    },
+    {
+      "p50": 1.9,
+      "p99": 2.96,
+      "p999": 6.17,
+      "max": 155.15
+    },
+    {
+      "p50": 1.9,
+      "p99": 3.01,
+      "p999": 6.66,
+      "max": 155.05
+    }
+  ],
+  "gateway_max_schedule_lag_s": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "gateway_backpressure_s": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "read_errors": {},
+  "phases": {
+    "drivers-50000": {
+      "n": 1199843,
+      "p50": 27.26,
+      "p99": 44.39,
+      "p999": 46.19,
+      "max": 255.83
+    },
+    "drivers-100000": {
+      "n": 2399829,
+      "p50": 32.93,
+      "p99": 46.19,
+      "p999": 56.36,
+      "max": 252.59
+    },
+    "drivers-150000": {
+      "n": 3599872,
+      "p50": 39.0,
+      "p99": 55.25,
+      "p999": 168.39,
+      "max": 216.84
+    },
+    "drivers-200000": {
+      "n": 4799859,
+      "p50": 2730.79,
+      "p99": 5875.35,
+      "p999": 6299.17,
+      "max": 6331.27
+    },
+    "drivers-250000": {
+      "n": 6000518,
+      "p50": 22737.4,
+      "p99": 40493.05,
+      "p999": 42072.68,
+      "max": 42072.68
+    }
+  },
+  "all_live": {
+    "n": 17999921,
+    "p50": 2005.98,
+    "p99": 38913.03,
+    "p999": 42072.68,
+    "max": 42072.68
+  },
+  "rides": 102146,
+  "rides_unmatched": 18,
+  "position_age_ms": {
+    "n": 102128,
+    "p50": 3985.66,
+    "p99": 42558.6,
+    "p999": 46084.87,
+    "max": 50099.78
+  },
+  "eta_min": {
+    "n": 102128,
+    "p50": 0.25,
+    "p99": 0.89,
+    "p999": 1.41,
+    "max": 7.61
+  },
+  "restart": null,
+  "replay": null,
+  "lives": [
+    {
+      "index": 0,
+      "life": 1,
+      "applied": 2249995,
+      "rebuild_seconds": null,
+      "drivers_at_head": null,
+      "duplicates": 0,
+      "reread": 0,
+      "order_violations": 0,
+      "gaps": 0
+    },
+    {
+      "index": 1,
+      "life": 1,
+      "applied": 2249995,
+      "rebuild_seconds": null,
+      "drivers_at_head": null,
+      "duplicates": 0,
+      "reread": 0,
+      "order_violations": 0,
+      "gaps": 0
+    },
+    {
+      "index": 2,
+      "life": 1,
+      "applied": 2249986,
+      "rebuild_seconds": null,
+      "drivers_at_head": null,
+      "duplicates": 0,
+      "reread": 0,
+      "order_violations": 0,
+      "gaps": 0
+    },
+    {
+      "index": 3,
+      "life": 1,
+      "applied": 2249983,
+      "rebuild_seconds": null,
+      "drivers_at_head": null,
+      "duplicates": 0,
+      "reread": 0,
+      "order_violations": 0,
+      "gaps": 0
+    },
+    {
+      "index": 4,
+      "life": 1,
+      "applied": 2249994,
+      "rebuild_seconds": null,
+      "drivers_at_head": null,
+      "duplicates": 0,
+      "reread": 0,
+      "order_violations": 0,
+      "gaps": 0
+    },
+    {
+      "index": 5,
+      "life": 1,
+      "applied": 2249991,
+      "rebuild_seconds": null,
+      "drivers_at_head": null,
+      "duplicates": 0,
+      "reread": 0,
+      "order_violations": 0,
+      "gaps": 0
+    },
+    {
+      "index": 6,
+      "life": 1,
+      "applied": 2249991,
+      "rebuild_seconds": null,
+      "drivers_at_head": null,
+      "duplicates": 0,
+      "reread": 0,
+      "order_violations": 0,
+      "gaps": 0
+    },
+    {
+      "index": 7,
+      "life": 1,
+      "applied": 2249986,
+      "rebuild_seconds": null,
+      "drivers_at_head": null,
+      "duplicates": 0,
+      "reread": 0,
+      "order_violations": 0,
+      "gaps": 0
+    }
+  ],
+  "aborted": null,
+  "checks": {
+    "every_ping_acknowledged": true,
+    "every_ping_applied_once": true,
+    "per_driver_order_kept": true,
+    "latest_position_matches_last_ping": true,
+    "p99_within_budget": false
+  },
+  "pass": false
+}

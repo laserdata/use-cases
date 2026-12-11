@@ -1,0 +1,8 @@
+{"t": 1796294588.624045, "test": "bid", "event": "topic_created", "topic": "bid-requests", "partitions": 1, "expire_after_ms": 3600000.0}
+{"t": 1796294588.6290972, "test": "bid", "event": "topic_created", "topic": "bid-replies", "partitions": 1, "expire_after_ms": 3600000.0}
+{"t": 1796294588.6335201, "test": "bid", "event": "topic_created", "topic": "ad-events", "partitions": 1, "expire_after_ms": 21600000.0}
+{"t": 1796294588.7132263, "test": "bid", "event": "events_live_start"}
+{"t": 1796294588.7169254, "test": "bid", "event": "bidder_start", "bidders": [0, 1, 2]}
+{"t": 1796294589.4483304, "test": "bid", "event": "collector_start", "collector": 0}
+{"t": 1796294603.014864, "test": "bid", "event": "sender_start", "shard": 0}
+{"t": 1796294731.5906765, "test": "bid", "event": "abort", "reason": "60 s round-trip p99 149.4 ms over 100 ms at second 125"}

@@ -1,0 +1,5 @@
+{"t": 1796467148.0222652, "test": "views", "event": "setup", "stream": "commerce", "partitions": {"catalog": 2, "orders": 1}, "retention_ms": 259200000.0}
+{"t": 1796467163.0145717, "test": "views", "event": "writer_start", "index": 2, "topic": "orders", "partition": 0}
+{"t": 1796467163.0145876, "test": "views", "event": "writer_start", "index": 1, "topic": "catalog", "partition": 1}
+{"t": 1796467163.0148003, "test": "views", "event": "writer_start", "index": 0, "topic": "catalog", "partition": 0}
+{"t": 1796467668.208356, "test": "views", "event": "abort", "reason": "view-storefront-p1: 10 s p99 224.7 ms over 100 ms at second 502"}

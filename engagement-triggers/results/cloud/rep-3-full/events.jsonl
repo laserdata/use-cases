@@ -1,0 +1,18 @@
+{"t": 1796297528.0729616, "test": "triggers", "event": "setup", "stream": "engagement", "partitions": 6, "retention_ms": 86400000.0}
+{"t": 1796297528.1913798, "test": "triggers", "event": "app_start", "index": 0, "partitions": [0, 2, 4]}
+{"t": 1796297528.193453, "test": "triggers", "event": "app_start", "index": 1, "partitions": [1, 3, 5]}
+{"t": 1796297528.6939826, "test": "triggers", "event": "trigger_start", "partition": 5, "stored_offset": -1, "last_action_source_offset": -1, "rebuild_from_us": null, "restart": false}
+{"t": 1796297529.0285401, "test": "triggers", "event": "trigger_start", "partition": 4, "stored_offset": -1, "last_action_source_offset": -1, "rebuild_from_us": null, "restart": false}
+{"t": 1796297529.583852, "test": "triggers", "event": "trigger_start", "partition": 3, "stored_offset": -1, "last_action_source_offset": -1, "rebuild_from_us": null, "restart": false}
+{"t": 1796297529.6233056, "test": "triggers", "event": "trigger_start", "partition": 1, "stored_offset": -1, "last_action_source_offset": -1, "rebuild_from_us": null, "restart": false}
+{"t": 1796297529.9473283, "test": "triggers", "event": "trigger_start", "partition": 2, "stored_offset": -1, "last_action_source_offset": -1, "rebuild_from_us": null, "restart": false}
+{"t": 1796297530.1830738, "test": "triggers", "event": "trigger_start", "partition": 0, "stored_offset": -1, "last_action_source_offset": -1, "rebuild_from_us": null, "restart": false}
+{"t": 1796297543.0141957, "test": "triggers", "event": "producer_start", "index": 0, "partitions": [0, 3]}
+{"t": 1796297543.0141983, "test": "triggers", "event": "producer_start", "index": 1, "partitions": [1, 4]}
+{"t": 1796297543.0145772, "test": "triggers", "event": "producer_start", "index": 2, "partitions": [2, 5]}
+{"t": 1796298263.0004456, "test": "triggers", "event": "trigger_killed", "partition": 0, "pid": 11934, "at_s": 720.0}
+{"t": 1796298268.799735, "test": "triggers", "event": "trigger_start", "partition": 0, "stored_offset": 637219, "last_action_source_offset": 637518, "rebuild_from_us": 1796297932475892, "restart": true}
+{"t": 1796298271.112981, "test": "triggers", "event": "trigger_rebuilt", "partition": 0, "replayed": 340964, "seconds": 3.03, "users": 22288}
+{"t": 1796298503.0004063, "test": "triggers", "event": "trigger_killed", "partition": 3, "pid": 11940, "at_s": 960.0}
+{"t": 1796298508.9426334, "test": "triggers", "event": "trigger_start", "partition": 3, "stored_offset": 802396, "last_action_source_offset": 802761, "rebuild_from_us": 1796298172371046, "restart": true}
+{"t": 1796298510.3420336, "test": "triggers", "event": "trigger_rebuilt", "partition": 3, "replayed": 221058, "seconds": 2.26, "users": 15039}

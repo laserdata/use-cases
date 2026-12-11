@@ -1,0 +1,199 @@
+{
+  "method": "Counts public issues, questions and comments about the three problems this blog tests,\nin other open-source streaming projects. Same method as research_notes/github_pain_mining.md:\nGitHub issue search (title+body+comments keyword hits, issues only), the Stack Exchange API, and\nHacker News comments via the Algolia API. Counts are keyword hits, so treat them as upper bounds.\n\nWrites research/issue_counts.json. Run: python3 research/mine_issues.py  (needs `gh` signed in)\n",
+  "github": {
+    "tail_latency": {
+      "per_repo": {
+        "confluentinc/librdkafka": 50,
+        "confluentinc/confluent-kafka-go": 10,
+        "confluentinc/confluent-kafka-python": 6,
+        "IBM/sarama": 8,
+        "segmentio/kafka-go": 6,
+        "tulios/kafkajs": 8,
+        "strimzi/strimzi-kafka-operator": 5,
+        "redpanda-data/redpanda": 39,
+        "apache/pulsar": 44,
+        "nats-io/nats-server": 22,
+        "confluentinc/confluent-kafka-javascript": 3,
+        "apache/flink": 0
+      },
+      "total": 201
+    },
+    "lost_or_duplicate": {
+      "per_repo": {
+        "confluentinc/librdkafka": 64,
+        "confluentinc/confluent-kafka-go": 13,
+        "confluentinc/confluent-kafka-python": 23,
+        "IBM/sarama": 21,
+        "segmentio/kafka-go": 23,
+        "tulios/kafkajs": 14,
+        "strimzi/strimzi-kafka-operator": 10,
+        "redpanda-data/redpanda": 4,
+        "apache/pulsar": 111,
+        "nats-io/nats-server": 153,
+        "confluentinc/confluent-kafka-javascript": 3,
+        "apache/flink": 0
+      },
+      "total": 439
+    },
+    "replay_history": {
+      "per_repo": {
+        "confluentinc/librdkafka": 54,
+        "confluentinc/confluent-kafka-go": 23,
+        "confluentinc/confluent-kafka-python": 26,
+        "IBM/sarama": 9,
+        "segmentio/kafka-go": 12,
+        "tulios/kafkajs": 15,
+        "strimzi/strimzi-kafka-operator": 3,
+        "redpanda-data/redpanda": 22,
+        "apache/pulsar": 101,
+        "nats-io/nats-server": 15,
+        "confluentinc/confluent-kafka-javascript": 5,
+        "apache/flink": 0
+      },
+      "total": 285
+    }
+  },
+  "stackoverflow": {
+    "tail_latency": 207,
+    "lost_or_duplicate": 470,
+    "replay_history": 287
+  },
+  "hackernews": {
+    "tail_latency": 167,
+    "lost_or_duplicate": 432,
+    "replay_history": 798
+  },
+  "queries": {
+    "tail_latency": {
+      "github": "repo:<repo> is:issue \"latency spike\" OR \"high latency\" OR \"p99\" OR \"tail latency\" OR \"end-to-end latency\" OR \"latency increase\"",
+      "stackoverflow": {
+        "phrases": [
+          "latency spike",
+          "high latency",
+          "p99 latency",
+          "end-to-end latency",
+          "latency increase"
+        ],
+        "tags": [
+          "apache-kafka",
+          "kafka-consumer-api",
+          "apache-pulsar",
+          "redpanda",
+          "nats.io",
+          "apache-flink",
+          "confluent-kafka-python"
+        ]
+      },
+      "hackernews": [
+        "kafka latency spike",
+        "kafka p99 latency",
+        "kafka tail latency",
+        "pulsar latency",
+        "redpanda latency",
+        "streaming tail latency"
+      ],
+      "github_repos": [
+        "confluentinc/librdkafka",
+        "confluentinc/confluent-kafka-go",
+        "confluentinc/confluent-kafka-python",
+        "IBM/sarama",
+        "segmentio/kafka-go",
+        "tulios/kafkajs",
+        "strimzi/strimzi-kafka-operator",
+        "redpanda-data/redpanda",
+        "apache/pulsar",
+        "nats-io/nats-server",
+        "confluentinc/confluent-kafka-javascript",
+        "apache/flink"
+      ]
+    },
+    "lost_or_duplicate": {
+      "github": "repo:<repo> is:issue \"duplicate messages\" OR \"duplicated messages\" OR \"message loss\" OR \"lost messages\" OR \"messages lost\"",
+      "stackoverflow": {
+        "phrases": [
+          "duplicate messages",
+          "message loss",
+          "lost messages",
+          "messages lost",
+          "duplicated messages"
+        ],
+        "tags": [
+          "apache-kafka",
+          "kafka-consumer-api",
+          "apache-pulsar",
+          "redpanda",
+          "nats.io",
+          "apache-flink",
+          "confluent-kafka-python"
+        ]
+      },
+      "hackernews": [
+        "kafka duplicate messages",
+        "kafka message loss",
+        "kafka lost messages",
+        "kafka exactly once"
+      ],
+      "github_repos": [
+        "confluentinc/librdkafka",
+        "confluentinc/confluent-kafka-go",
+        "confluentinc/confluent-kafka-python",
+        "IBM/sarama",
+        "segmentio/kafka-go",
+        "tulios/kafkajs",
+        "strimzi/strimzi-kafka-operator",
+        "redpanda-data/redpanda",
+        "apache/pulsar",
+        "nats-io/nats-server",
+        "confluentinc/confluent-kafka-javascript",
+        "apache/flink"
+      ]
+    },
+    "replay_history": {
+      "github": "repo:<repo> is:issue \"offsetsForTimes\" OR \"seek to timestamp\" OR \"offsets for times\" OR \"replay messages\" OR \"reprocess\" OR \"rewind\"",
+      "stackoverflow": {
+        "phrases": [
+          "offsetsForTimes",
+          "seek timestamp",
+          "replay messages",
+          "reprocess messages",
+          "rewind offset"
+        ],
+        "tags": [
+          "apache-kafka",
+          "kafka-consumer-api",
+          "apache-pulsar",
+          "redpanda",
+          "nats.io",
+          "apache-flink",
+          "confluent-kafka-python"
+        ]
+      },
+      "hackernews": [
+        "kafka replay",
+        "kafka reprocess",
+        "kafka retention replay",
+        "replay events kafka"
+      ],
+      "github_repos": [
+        "confluentinc/librdkafka",
+        "confluentinc/confluent-kafka-go",
+        "confluentinc/confluent-kafka-python",
+        "IBM/sarama",
+        "segmentio/kafka-go",
+        "tulios/kafkajs",
+        "strimzi/strimzi-kafka-operator",
+        "redpanda-data/redpanda",
+        "apache/pulsar",
+        "nats-io/nats-server",
+        "confluentinc/confluent-kafka-javascript",
+        "apache/flink"
+      ]
+    }
+  },
+  "totals": {
+    "github_issues": 925,
+    "stackoverflow_questions": 964,
+    "hackernews_comments": 1397
+  },
+  "pulled": "2026-12-02"
+}

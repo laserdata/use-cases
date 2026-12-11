@@ -1,0 +1,23 @@
+80c  configuring kerberos in librdkafka using gnu library  https://github.com/confluentinc/librdkafka/issues/1007
+75c  sasl authentication failure error using librdkafka library  https://github.com/confluentinc/librdkafka/issues/1015
+60c  producer message queue persistance on disk  https://github.com/confluentinc/librdkafka/issues/31
+49c  Windows Kafka Performance issue   https://github.com/confluentinc/librdkafka/issues/1067
+94c  Catastrophic frequent random subscription freezes, especially on high-traffic topics.  https://github.com/apache/pulsar/issues/6054
+18c  [BUG] Producer with name xxx is already connect to topic  https://github.com/apache/pulsar/issues/13342
+14c  [Bug] Topic unloading during Compaction leads to messages loss and messages redelivery loop  https://github.com/apache/pulsar/issues/21074
+6c  PIP 194 : Pulsar client: seek command add epoch  https://github.com/apache/pulsar/issues/16757
+38c  panic: sync: negative WaitGroup counter  https://github.com/IBM/sarama/issues/449
+21c  AsyncProducer produces messages in out-of-order when retries happen  https://github.com/IBM/sarama/issues/2619
+21c  Does sarama retry the messages if leadership for a partition changes.   https://github.com/IBM/sarama/issues/229
+16c  Sarama completely hangs(doesn't send) somewhere when a broker goes down in case of using DNS url  https://github.com/IBM/sarama/issues/661
+51c  nats str backup fails with "backup timed out after receiving no data for a long period" just after a few seconds [v2.10.11]  https://github.com/nats-io/nats-server/issues/5122
+50c  jetstream could not pull message after nats-server restart  https://github.com/nats-io/nats-server/issues/2397
+20c  JetStream first sequence mismatch error keeps occuring for every restart/deployment  https://github.com/nats-io/nats-server/issues/3516
+18c  NATS missing messages when used with for loop in the CLI but gets all when used with count  https://github.com/nats-io/nats-server/issues/5665
+
+# Candidate supporting reports (comments-sorted search, checked by hand)
+librdkafka #31 (2013, 60 comments) "producer message queue persistance on disk": "Persisting the producer message queue on disk would allow longer broker unavailability times."
+librdkafka #410 (2015, 16 comments) "one or more broker down, messages lost": records not sent and time out while brokers are down.
+librdkafka #1476 (2017, 20 comments) "Producer sends message to kafka after Local_MsgTimedOut error": network to all brokers cut, send reported as timed out, then delivered after the network returned with no delivery report (late duplicate).
+sarama #2619 (2023, 21 comments) "AsyncProducer produces messages in out-of-order when retries happen".
+sarama #661 (16 comments) "Sarama completely hangs (doesn't send) somewhere when a broker goes down".

@@ -1,0 +1,250 @@
+{
+  "run": "2026-12-03T10:30:41Z",
+  "systems": [
+    "kafka",
+    "pulsar",
+    "nats",
+    "redpanda",
+    "kinesis"
+  ],
+  "themes": {
+    "fanout": {
+      "unique_comments": 106,
+      "per_query": {
+        "kafka \"fan out\"": 36,
+        "kafka \"fan-out\"": 36,
+        "kafka \"fanout\"": 21,
+        "kafka \"many consumer groups\"": 2,
+        "kafka \"many consumers\"": 12,
+        "kafka \"many subscribers\"": 0,
+        "kafka \"consumer groups\" slow": 2,
+        "kafka \"broadcast to\"": 2,
+        "pulsar \"fan out\"": 0,
+        "pulsar \"fan-out\"": 0,
+        "pulsar \"fanout\"": 3,
+        "pulsar \"many consumer groups\"": 0,
+        "pulsar \"many consumers\"": 3,
+        "pulsar \"many subscribers\"": 0,
+        "pulsar \"consumer groups\" slow": 0,
+        "pulsar \"broadcast to\"": 0,
+        "nats \"fan out\"": 5,
+        "nats \"fan-out\"": 5,
+        "nats \"fanout\"": 5,
+        "nats \"many consumer groups\"": 0,
+        "nats \"many consumers\"": 5,
+        "nats \"many subscribers\"": 0,
+        "nats \"consumer groups\" slow": 0,
+        "nats \"broadcast to\"": 3,
+        "redpanda \"fan out\"": 2,
+        "redpanda \"fan-out\"": 2,
+        "redpanda \"fanout\"": 4,
+        "redpanda \"many consumer groups\"": 0,
+        "redpanda \"many consumers\"": 0,
+        "redpanda \"many subscribers\"": 0,
+        "redpanda \"consumer groups\" slow": 0,
+        "redpanda \"broadcast to\"": 0,
+        "kinesis \"fan out\"": 16,
+        "kinesis \"fan-out\"": 16,
+        "kinesis \"fanout\"": 6,
+        "kinesis \"many consumer groups\"": 0,
+        "kinesis \"many consumers\"": 5,
+        "kinesis \"many subscribers\"": 0,
+        "kinesis \"consumer groups\" slow": 0,
+        "kinesis \"broadcast to\"": 0
+      },
+      "sample": [
+        {
+          "id": "46110167",
+          "url": "https://news.ycombinator.com/item?id=46110167"
+        },
+        {
+          "id": "28429956",
+          "url": "https://news.ycombinator.com/item?id=28429956"
+        },
+        {
+          "id": "30393986",
+          "url": "https://news.ycombinator.com/item?id=30393986"
+        },
+        {
+          "id": "46629714",
+          "url": "https://news.ycombinator.com/item?id=46629714"
+        },
+        {
+          "id": "47821834",
+          "url": "https://news.ycombinator.com/item?id=47821834"
+        },
+        {
+          "id": "35165178",
+          "url": "https://news.ycombinator.com/item?id=35165178"
+        },
+        {
+          "id": "9799401",
+          "url": "https://news.ycombinator.com/item?id=9799401"
+        },
+        {
+          "id": "47820059",
+          "url": "https://news.ycombinator.com/item?id=47820059"
+        }
+      ]
+    },
+    "tail_latency_spike": {
+      "unique_comments": 36,
+      "per_query": {
+        "kafka \"latency spike\"": 1,
+        "kafka \"latency spikes\"": 4,
+        "kafka \"lag spike\"": 0,
+        "kafka \"slow consumer\"": 5,
+        "kafka \"slow consumers\"": 5,
+        "kafka \"tail latency\"": 8,
+        "kafka \"p99 latency\"": 6,
+        "kafka \"consumer lag\" spike": 0,
+        "pulsar \"latency spike\"": 0,
+        "pulsar \"latency spikes\"": 0,
+        "pulsar \"lag spike\"": 0,
+        "pulsar \"slow consumer\"": 0,
+        "pulsar \"slow consumers\"": 1,
+        "pulsar \"tail latency\"": 0,
+        "pulsar \"p99 latency\"": 1,
+        "pulsar \"consumer lag\" spike": 0,
+        "nats \"latency spike\"": 1,
+        "nats \"latency spikes\"": 6,
+        "nats \"lag spike\"": 0,
+        "nats \"slow consumer\"": 0,
+        "nats \"slow consumers\"": 4,
+        "nats \"tail latency\"": 1,
+        "nats \"p99 latency\"": 1,
+        "nats \"consumer lag\" spike": 0,
+        "redpanda \"latency spike\"": 0,
+        "redpanda \"latency spikes\"": 0,
+        "redpanda \"lag spike\"": 0,
+        "redpanda \"slow consumer\"": 0,
+        "redpanda \"slow consumers\"": 0,
+        "redpanda \"tail latency\"": 2,
+        "redpanda \"p99 latency\"": 0,
+        "redpanda \"consumer lag\" spike": 0,
+        "kinesis \"latency spike\"": 0,
+        "kinesis \"latency spikes\"": 0,
+        "kinesis \"lag spike\"": 0,
+        "kinesis \"slow consumer\"": 0,
+        "kinesis \"slow consumers\"": 0,
+        "kinesis \"tail latency\"": 0,
+        "kinesis \"p99 latency\"": 0,
+        "kinesis \"consumer lag\" spike": 0
+      },
+      "sample": [
+        {
+          "id": "23209558",
+          "url": "https://news.ycombinator.com/item?id=23209558"
+        },
+        {
+          "id": "45114137",
+          "url": "https://news.ycombinator.com/item?id=45114137"
+        },
+        {
+          "id": "32137291",
+          "url": "https://news.ycombinator.com/item?id=32137291"
+        },
+        {
+          "id": "25116563",
+          "url": "https://news.ycombinator.com/item?id=25116563"
+        },
+        {
+          "id": "10135016",
+          "url": "https://news.ycombinator.com/item?id=10135016"
+        },
+        {
+          "id": "10014449",
+          "url": "https://news.ycombinator.com/item?id=10014449"
+        },
+        {
+          "id": "27484418",
+          "url": "https://news.ycombinator.com/item?id=27484418"
+        },
+        {
+          "id": "24707454",
+          "url": "https://news.ycombinator.com/item?id=24707454"
+        }
+      ]
+    },
+    "reconnect": {
+      "unique_comments": 9,
+      "per_query": {
+        "kafka \"reconnect storm\"": 0,
+        "kafka \"thundering herd\"": 4,
+        "kafka \"rebalance storm\"": 0,
+        "kafka \"rebalancing storm\"": 0,
+        "kafka reconnect \"lost messages\"": 0,
+        "kafka reconnect duplicate messages": 0,
+        "kafka \"out of order\" reconnect": 2,
+        "kafka \"stop the world\" rebalance": 2,
+        "pulsar \"reconnect storm\"": 0,
+        "pulsar \"thundering herd\"": 0,
+        "pulsar \"rebalance storm\"": 0,
+        "pulsar \"rebalancing storm\"": 0,
+        "pulsar reconnect \"lost messages\"": 0,
+        "pulsar reconnect duplicate messages": 0,
+        "pulsar \"out of order\" reconnect": 0,
+        "pulsar \"stop the world\" rebalance": 0,
+        "nats \"reconnect storm\"": 0,
+        "nats \"thundering herd\"": 0,
+        "nats \"rebalance storm\"": 0,
+        "nats \"rebalancing storm\"": 0,
+        "nats reconnect \"lost messages\"": 0,
+        "nats reconnect duplicate messages": 1,
+        "nats \"out of order\" reconnect": 0,
+        "nats \"stop the world\" rebalance": 0,
+        "redpanda \"reconnect storm\"": 0,
+        "redpanda \"thundering herd\"": 0,
+        "redpanda \"rebalance storm\"": 0,
+        "redpanda \"rebalancing storm\"": 0,
+        "redpanda reconnect \"lost messages\"": 0,
+        "redpanda reconnect duplicate messages": 0,
+        "redpanda \"out of order\" reconnect": 0,
+        "redpanda \"stop the world\" rebalance": 0,
+        "kinesis \"reconnect storm\"": 0,
+        "kinesis \"thundering herd\"": 0,
+        "kinesis \"rebalance storm\"": 0,
+        "kinesis \"rebalancing storm\"": 0,
+        "kinesis reconnect \"lost messages\"": 0,
+        "kinesis reconnect duplicate messages": 0,
+        "kinesis \"out of order\" reconnect": 0,
+        "kinesis \"stop the world\" rebalance": 0
+      },
+      "sample": [
+        {
+          "id": "39231769",
+          "url": "https://news.ycombinator.com/item?id=39231769"
+        },
+        {
+          "id": "38942493",
+          "url": "https://news.ycombinator.com/item?id=38942493"
+        },
+        {
+          "id": "23221992",
+          "url": "https://news.ycombinator.com/item?id=23221992"
+        },
+        {
+          "id": "11587820",
+          "url": "https://news.ycombinator.com/item?id=11587820"
+        },
+        {
+          "id": "50338923",
+          "url": "https://news.ycombinator.com/item?id=50338923"
+        },
+        {
+          "id": "49535124",
+          "url": "https://news.ycombinator.com/item?id=49535124"
+        },
+        {
+          "id": "28913613",
+          "url": "https://news.ycombinator.com/item?id=28913613"
+        },
+        {
+          "id": "22698748",
+          "url": "https://news.ycombinator.com/item?id=22698748"
+        }
+      ]
+    }
+  },
+  "total_unique": 150
+}

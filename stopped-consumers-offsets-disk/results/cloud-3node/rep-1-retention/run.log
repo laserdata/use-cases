@@ -1,0 +1,274 @@
+{
+  "cluster_region": "us-central1.gcp",
+  "laser_sdk": "0.9.1",
+  "python": "3.12.3",
+  "client_cores": 8, "client_zone": "us-central1-a", "client_machine": "n2-standard-8",
+  "test": "retention", "scale": 1, "rate": 2000, "partitions": 2,
+  "before_s": 600, "stopped_s": 7200, "after_s": 3600,
+  "expiry_ms": 600000, "max_topic_bytes": 2147483648,
+  "started": "2026-12-02T13:43:11Z"
+}
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/opt/fp/kit/footprint/stopped.py", line 93, in produce
+    await asyncio.sleep(ahead)
+  File "/usr/lib/python3.12/asyncio/tasks.py", line 665, in sleep
+    return await future
+           ^^^^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/fp/kit/footprint/stopped.py", line 269, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/opt/fp/kit/footprint/stopped.py", line 265, in main
+    return asyncio.run(globals()[args.step]())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/runners.py", line 194, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/runners.py", line 123, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+status 1

@@ -1,0 +1,20 @@
+{"t": 1796205612.992572, "test": "outbox-steady", "event": "phase", "phase": "writing"}
+{"t": 1796207101.652653, "test": "writer", "event": "writer_done", "worker": 14, "committed": 433303, "rolled_back": 4197}
+{"t": 1796207103.8889055, "test": "writer", "event": "writer_done", "worker": 2, "committed": 432598, "rolled_back": 4902}
+{"t": 1796207104.1368194, "test": "writer", "event": "writer_done", "worker": 7, "committed": 433301, "rolled_back": 4199}
+{"t": 1796207104.5619705, "test": "writer", "event": "writer_done", "worker": 8, "committed": 433299, "rolled_back": 4201}
+{"t": 1796207105.170775, "test": "writer", "event": "writer_done", "worker": 12, "committed": 433298, "rolled_back": 4202}
+{"t": 1796207105.3531795, "test": "writer", "event": "writer_done", "worker": 6, "committed": 433297, "rolled_back": 4203}
+{"t": 1796207105.9662168, "test": "writer", "event": "writer_done", "worker": 1, "committed": 432603, "rolled_back": 4897}
+{"t": 1796207106.2196677, "test": "writer", "event": "writer_done", "worker": 5, "committed": 433302, "rolled_back": 4198}
+{"t": 1796207106.2943366, "test": "writer", "event": "writer_done", "worker": 4, "committed": 433304, "rolled_back": 4196}
+{"t": 1796207106.8020406, "test": "writer", "event": "writer_done", "worker": 13, "committed": 433300, "rolled_back": 4200}
+{"t": 1796207107.0260055, "test": "writer", "event": "writer_done", "worker": 10, "committed": 433302, "rolled_back": 4198}
+{"t": 1796207107.0278614, "test": "writer", "event": "writer_done", "worker": 3, "committed": 432596, "rolled_back": 4904}
+{"t": 1796207107.288632, "test": "writer", "event": "writer_done", "worker": 15, "committed": 433299, "rolled_back": 4201}
+{"t": 1796207107.34026, "test": "writer", "event": "writer_done", "worker": 0, "committed": 432602, "rolled_back": 4898}
+{"t": 1796207107.4662492, "test": "writer", "event": "writer_done", "worker": 9, "committed": 433299, "rolled_back": 4201}
+{"t": 1796207109.1818967, "test": "writer", "event": "writer_done", "worker": 11, "committed": 433303, "rolled_back": 4197}
+{"t": 1796207109.6548429, "test": "outbox-steady", "event": "phase", "phase": "draining"}
+{"t": 1796207109.6551354, "test": "outbox-steady", "event": "writers_done", "relay_kills": 0, "writer_kills": 0, "network_drops": 0, "network_drop_seconds": 0.0}
+{"t": 1796207142.182461, "test": "outbox-steady", "event": "outbox_drained", "pending": 0}

@@ -1,0 +1,36 @@
+{
+  "cluster": "LaserData Cloud, cluster mode, 3 nodes", "cluster_region": "us-central1.gcp",
+  "laser_sdk": "0.9.1",
+  "python": "3.12.3",
+  "client_host_cpu": "Architecture:                            x86_64", "client_cores": 32,
+  "client_zone": "us-central1-a",
+  "client_machine": "n2-standard-32",
+  "dirty_background_bytes": "33554432",
+  "test": "burst", "scale": 1, "rate": 3000, "burst_x": 2,
+  "schedule": "0:3000,300:6000,360:3000", "partitions": 4, "producers": 4,
+  "workers": 4, "readers": 4, "max_wait_ms": 1000, "min_count": 1, "replay_rate": 6000, "linger_ms": 20, "max_batch": 100, "commit_ms": 5000,
+  "started": "2026-12-02T13:09:36Z"
+}
+created fraud-features: payments and decisions, 4 partitions, retention 7 days
+{'index': 3, 'partitions': [3], 'sent': 590368, 'acked': 590368, 'failed': [], 'seconds': 720.0, 'backpressure_s': 0.0, 'max_schedule_lag_ms': 0.0, 'send_ack_ms': {'p50': 1.76, 'p99': 2.64, 'p999': 3.9, 'max': 65.84}, 'batches': 32269, 'mean_batch': 18.3}
+{'index': 2, 'partitions': [2], 'sent': 590368, 'acked': 590368, 'failed': [], 'seconds': 720.0, 'backpressure_s': 0.0, 'max_schedule_lag_ms': 0.1, 'send_ack_ms': {'p50': 1.77, 'p99': 2.36, 'p999': 2.98, 'max': 227.32}, 'batches': 32268, 'mean_batch': 18.3}
+{'index': 0, 'partitions': [0], 'sent': 590369, 'acked': 590369, 'failed': [], 'seconds': 720.0, 'backpressure_s': 0.0, 'max_schedule_lag_ms': 0.0, 'send_ack_ms': {'p50': 1.78, 'p99': 2.61, 'p999': 4.01, 'max': 66.59}, 'batches': 32271, 'mean_batch': 18.29}
+{'index': 1, 'partitions': [1], 'sent': 590369, 'acked': 590369, 'failed': [], 'seconds': 720.0, 'backpressure_s': 0.0, 'max_schedule_lag_ms': 0.3, 'send_ack_ms': {'p50': 1.78, 'p99': 2.6, 'p999': 3.89, 'max': 52.51}, 'batches': 32275, 'mean_batch': 18.29}
+{'index': 2, 'partitions': [2], 'payments': 590368, 'errors': {}, 'decision_send_failed': 0, 'cards': 328819}
+{'index': 0, 'partitions': [0], 'payments': 590369, 'errors': {}, 'decision_send_failed': 0, 'cards': 328960}
+{'index': 1, 'partitions': [1], 'payments': 590369, 'errors': {}, 'decision_send_failed': 0, 'cards': 328644}
+{'index': 3, 'partitions': [3], 'payments': 590368, 'errors': {}, 'decision_send_failed': 0, 'cards': 328793}
+{'index': 3, 'partitions': [3], 'decisions': 590368, 'declined': 12055, 'duplicates': 0, 'out_of_range': 0, 'errors': {}, 'drain_payments': 5370, 'drain_past_limit': 3580, 'drain_approved_past_limit': 0, 'drain_stale_counts': 0}
+{'index': 0, 'partitions': [0], 'decisions': 590369, 'declined': 12190, 'duplicates': 0, 'out_of_range': 0, 'errors': {}, 'drain_payments': 5370, 'drain_past_limit': 3580, 'drain_approved_past_limit': 0, 'drain_stale_counts': 0}
+{'index': 1, 'partitions': [1], 'decisions': 590369, 'declined': 12111, 'duplicates': 0, 'out_of_range': 0, 'errors': {}, 'drain_payments': 5370, 'drain_past_limit': 3580, 'drain_approved_past_limit': 0, 'drain_stale_counts': 0}
+{'index': 2, 'partitions': [2], 'decisions': 590368, 'declined': 12023, 'duplicates': 0, 'out_of_range': 0, 'errors': {}, 'drain_payments': 5370, 'drain_past_limit': 3580, 'drain_approved_past_limit': 0, 'drain_stale_counts': 0}
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+{'rate_limit': 6000.0, 'started_s': 421.0, 'read': 2361474, 'history_records': 1455616, 'catch_up_seconds': 243.8, 'history_records_per_s': 5970, 'duplicates': 0, 'errors': {}}
+{"payments_sent": 2361474, "decisions": 2361474, "missing_decisions": 0, "duplicate_decisions": 0, "send_failed": 0, "aborted": null, "checks": {"every_payment_acknowledged": true, "every_payment_one_decision": true, "drained_cards_declined_past_limit": true, "replay_read_every_payment_once": true}, "pass": true}
+  warmup       end-to-end {'n': 181633, 'p50': 36.38, 'p99': 47.12, 'p999': 140.77, 'max': 255.3}
+  steady       end-to-end {'n': 727201, 'p50': 36.38, 'p99': 47.12, 'p999': 96.45, 'max': 254.9}
+  burst        end-to-end {'n': 361759, 'p50': 39.0, 'p99': 49.52, 'p999': 150.93, 'max': 255.09}
+  after-burst  end-to-end {'n': 181839, 'p50': 37.11, 'p99': 47.59, 'p999': 52.57, 'max': 253.0}
+  replay       end-to-end {'n': 909042, 'p50': 36.74, 'p99': 47.59, 'p999': 135.28, 'max': 254.41}
+status 0

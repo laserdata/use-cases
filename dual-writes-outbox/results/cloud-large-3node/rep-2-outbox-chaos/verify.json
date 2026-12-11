@@ -1,0 +1,60 @@
+{
+  "orders_attempted": 7000000,
+  "orders_committed": 6930006,
+  "orders_rolled_back": 69994,
+  "outbox_rows": 6930006,
+  "outbox_distinct_orders": 6930006,
+  "outbox_without_order": 0,
+  "outbox_pending": 0,
+  "events_distinct": 6930006,
+  "events_received": 6930981,
+  "missing": 0,
+  "phantom": 0,
+  "duplicates": 975,
+  "out_of_range": 0,
+  "stored_in_topic": 6930006,
+  "batches": 228871,
+  "offset_gaps": 0,
+  "offset_overlaps": 0,
+  "publish_delay_ms": {
+    "p50": 3551.919,
+    "p90": 67393.21049999999,
+    "p99": 142176.58774999998,
+    "max": 158726.371
+  },
+  "end_to_end_delay_ms": {
+    "p50": 356580,
+    "p90": 461590,
+    "p99": 482840,
+    "max": 488512.0
+  },
+  "relay_kills": 39,
+  "relay_aborts_after_send": 120,
+  "relay_starts": 146,
+  "writer_kills": 16,
+  "network_drops": 6,
+  "network_drop_seconds": 136.6134763776283,
+  "open_batches_resent": 931,
+  "resent_already_stored": 645,
+  "producer_refusals": 0,
+  "relay_send_retries": 26,
+  "consumer_errors": {
+    "init TransportError: Operation 288 has an unknown outcome": 1,
+    "init TransportError: Operation 483 has an unknown outcome": 1,
+    "init TransportError: Operation 566 has an unknown outcome": 1
+  },
+  "writer_resumes": 16,
+  "repeats_after_consumer_rebuild": 975,
+  "repeats_other": 0,
+  "checks": {
+    "every committed order has exactly one outbox row": true,
+    "no committed order without an event": true,
+    "no event for a rolled-back order": true,
+    "every order processed exactly once (repeats skipped by order id)": true,
+    "topic stores exactly one message per committed order": true,
+    "acknowledged batches tile each partition's offsets": true,
+    "outbox fully published": true,
+    "no producer refusal": true
+  },
+  "pass": true
+}

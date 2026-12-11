@@ -1,0 +1,222 @@
+{
+  "github": {
+    "trigger_latency": {
+      "per_repo": {
+        "confluentinc/librdkafka": 94,
+        "confluentinc/confluent-kafka-go": 30,
+        "confluentinc/confluent-kafka-python": 30,
+        "IBM/sarama": 35,
+        "segmentio/kafka-go": 25,
+        "tulios/kafkajs": 30,
+        "confluentinc/confluent-kafka-javascript": 4,
+        "strimzi/strimzi-kafka-operator": 24,
+        "redpanda-data/redpanda": 37,
+        "apache/pulsar": 32,
+        "nats-io/nats-server": 23,
+        "faust-streaming/faust": 3,
+        "quixio/quix-streams": 2,
+        "bytewax/bytewax": 1
+      },
+      "total": 370
+    },
+    "duplicate_or_missing": {
+      "per_repo": {
+        "confluentinc/librdkafka": 65,
+        "confluentinc/confluent-kafka-go": 13,
+        "confluentinc/confluent-kafka-python": 23,
+        "IBM/sarama": 22,
+        "segmentio/kafka-go": 21,
+        "tulios/kafkajs": 18,
+        "confluentinc/confluent-kafka-javascript": 3,
+        "strimzi/strimzi-kafka-operator": 10,
+        "redpanda-data/redpanda": 5,
+        "apache/pulsar": 113,
+        "nats-io/nats-server": 152,
+        "faust-streaming/faust": 7,
+        "quixio/quix-streams": 0,
+        "bytewax/bytewax": 1
+      },
+      "total": 453
+    },
+    "state_after_restart": {
+      "per_repo": {
+        "confluentinc/librdkafka": 16,
+        "confluentinc/confluent-kafka-go": 3,
+        "confluentinc/confluent-kafka-python": 5,
+        "IBM/sarama": 6,
+        "segmentio/kafka-go": 2,
+        "tulios/kafkajs": 3,
+        "confluentinc/confluent-kafka-javascript": 1,
+        "strimzi/strimzi-kafka-operator": 30,
+        "redpanda-data/redpanda": 31,
+        "apache/pulsar": 67,
+        "nats-io/nats-server": 54,
+        "faust-streaming/faust": 15,
+        "quixio/quix-streams": 13,
+        "bytewax/bytewax": 12
+      },
+      "total": 258
+    }
+  },
+  "stackoverflow": {},
+  "hackernews": {
+    "trigger_latency": 630,
+    "duplicate_or_missing": 434,
+    "state_after_restart": 428
+  },
+  "queries": {
+    "trigger_latency": {
+      "github": "repo:<repo> is:issue \"consumer lag\" OR \"latency spike\" OR \"high latency\" OR \"end-to-end latency\" OR \"tail latency\"",
+      "github_repos": [
+        "confluentinc/librdkafka",
+        "confluentinc/confluent-kafka-go",
+        "confluentinc/confluent-kafka-python",
+        "IBM/sarama",
+        "segmentio/kafka-go",
+        "tulios/kafkajs",
+        "confluentinc/confluent-kafka-javascript",
+        "strimzi/strimzi-kafka-operator",
+        "redpanda-data/redpanda",
+        "apache/pulsar",
+        "nats-io/nats-server",
+        "faust-streaming/faust",
+        "quixio/quix-streams",
+        "bytewax/bytewax"
+      ],
+      "stackoverflow": {
+        "phrases": [
+          "consumer lag",
+          "latency spike",
+          "high latency",
+          "end-to-end latency",
+          "p99 latency"
+        ],
+        "tags": [
+          "apache-kafka",
+          "kafka-consumer-api",
+          "apache-kafka-streams",
+          "apache-pulsar",
+          "redpanda",
+          "nats.io",
+          "apache-flink",
+          "confluent-kafka-python",
+          "faust"
+        ]
+      },
+      "hackernews": [
+        "kafka consumer lag",
+        "kafka latency spike",
+        "kafka p99 latency",
+        "streaming tail latency",
+        "pulsar latency",
+        "real-time triggers latency"
+      ]
+    },
+    "duplicate_or_missing": {
+      "github": "repo:<repo> is:issue \"duplicate messages\" OR \"processed twice\" OR \"consumed twice\" OR \"message loss\" OR \"lost messages\"",
+      "github_repos": [
+        "confluentinc/librdkafka",
+        "confluentinc/confluent-kafka-go",
+        "confluentinc/confluent-kafka-python",
+        "IBM/sarama",
+        "segmentio/kafka-go",
+        "tulios/kafkajs",
+        "confluentinc/confluent-kafka-javascript",
+        "strimzi/strimzi-kafka-operator",
+        "redpanda-data/redpanda",
+        "apache/pulsar",
+        "nats-io/nats-server",
+        "faust-streaming/faust",
+        "quixio/quix-streams",
+        "bytewax/bytewax"
+      ],
+      "stackoverflow": {
+        "phrases": [
+          "duplicate messages",
+          "processed twice",
+          "consumed twice",
+          "message loss",
+          "lost messages",
+          "messages lost"
+        ],
+        "tags": [
+          "apache-kafka",
+          "kafka-consumer-api",
+          "apache-kafka-streams",
+          "apache-pulsar",
+          "redpanda",
+          "nats.io",
+          "apache-flink",
+          "confluent-kafka-python",
+          "faust"
+        ]
+      },
+      "hackernews": [
+        "kafka duplicate messages",
+        "kafka message loss",
+        "kafka processed twice",
+        "kafka exactly once",
+        "duplicate push notifications"
+      ]
+    },
+    "state_after_restart": {
+      "github": "repo:<repo> is:issue \"state store\" OR \"restore state\" OR \"state restoration\" OR \"rebuild state\" OR \"state recovery\"",
+      "github_repos": [
+        "confluentinc/librdkafka",
+        "confluentinc/confluent-kafka-go",
+        "confluentinc/confluent-kafka-python",
+        "IBM/sarama",
+        "segmentio/kafka-go",
+        "tulios/kafkajs",
+        "confluentinc/confluent-kafka-javascript",
+        "strimzi/strimzi-kafka-operator",
+        "redpanda-data/redpanda",
+        "apache/pulsar",
+        "nats-io/nats-server",
+        "faust-streaming/faust",
+        "quixio/quix-streams",
+        "bytewax/bytewax"
+      ],
+      "stackoverflow": {
+        "phrases": [
+          "state store restore",
+          "restore state",
+          "rebuild state",
+          "state recovery",
+          "state lost restart"
+        ],
+        "tags": [
+          "apache-kafka",
+          "kafka-consumer-api",
+          "apache-kafka-streams",
+          "apache-pulsar",
+          "redpanda",
+          "nats.io",
+          "apache-flink",
+          "confluent-kafka-python",
+          "faust"
+        ]
+      },
+      "hackernews": [
+        "kafka streams state store",
+        "flink state restore",
+        "streaming state rebuild",
+        "kafka streams restore",
+        "stream processing state recovery"
+      ]
+    }
+  },
+  "method": "Counts public issues, questions and comments about the three problems this blog tests, in other\nopen-source streaming and stream-processing projects. Same method as research_notes/github_pain_mining.md\n(and fraud-feature-streams/analysis/mine_issues.py): GitHub issue search (title+body+comments keyword\nhits, issues only; GitHub search allows at most five terms joined by OR, so each theme has five), the Stack Exchange API, and Hacker News comments via the Algolia API. Counts are\nkeyword hits, so treat them as upper bounds and as relative signal.\n\nProblems (an event-triggered action service: app events in, per-user state, push/offer/segment out):\n  1 trigger_latency        events reach the service late: consumer lag, latency spikes, end-to-end delay\n  2 duplicate_or_missing   actions fired twice or never: records re-read after a restart or rebalance,\n                           duplicated or lost records\n  3 state_after_restart    per-key state lost or slow to rebuild when the service restarts\n\nWrites analysis/issue_counts.json. Run: python3 analysis/mine_issues.py  (needs `gh` signed in)\n",
+  "stackoverflow_errors": {
+    "trigger_latency": 45,
+    "duplicate_or_missing": 54,
+    "state_after_restart": 45
+  },
+  "totals": {
+    "github_issues": 1081,
+    "stackoverflow_questions": 0,
+    "hackernews_comments": 1492
+  },
+  "pulled": "2026-12-03",
+  "stackoverflow_note": "Stack Exchange API throttled this IP on 2026-12-03 (HTTP 400); rerun python3 analysis/mine_issues.py stackoverflow"
+}

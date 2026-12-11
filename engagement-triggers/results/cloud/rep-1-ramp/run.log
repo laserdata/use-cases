@@ -1,0 +1,33 @@
+{
+  "cluster": "LaserData Cloud, cluster mode, 3 nodes", "cluster_region": "us-central1.gcp",
+  "laser_sdk": "0.9.1",
+  "python": "3.12.3",
+  "client_host_cpu": "Architecture:                            x86_64", "client_cores": 16,
+  "client_zone": "us-central1-a",
+  "client_machine": "n2-standard-16",
+  "test": "ramp", "scale": 1, "rate": 4000, "burst_x": 3, "burst_at": 360, "burst_for": 120,
+  "schedule": "0:2000,120:4000,240:8000,360:12000,480:16000", "kills": "", "restart_delay_s": 5,
+  "partitions": 6, "producers": 3, "readers": 2, "users": 1000000, "sessions": 6000,
+  "linger_ms": 50, "max_batch": 100, "commit_ms": 1000, "max_wait_ms": 1000,
+  "budget_ms": 1000, "window_s": 300, "retention_h": 24,
+  "started": "2026-12-03T10:34:22Z"
+}
+created engagement: app-events and actions, 6 partitions, retention 24 h
+{'index': 2, 'partitions': [2, 5], 'sent': 1679998, 'acked': 1679998, 'failed': 0, 'kinds': {'session_start': 114585, 'view': 1222035, 'cart': 265036, 'purchase': 78342}, 'seconds': 600.0, 'backpressure_s': 0.0, 'max_schedule_lag_ms': 1.8, 'send_ack_ms': {'p50': 1.5, 'p99': 2.51, 'p999': 2.95, 'max': 8.84}, 'batches': 24245, 'batches_per_s': 40.4, 'mean_batch': 69.29}
+{'index': 0, 'partitions': [0, 3], 'sent': 1679995, 'acked': 1679995, 'failed': 0, 'kinds': {'session_start': 114799, 'view': 1221980, 'cart': 265391, 'purchase': 77825}, 'seconds': 600.0, 'backpressure_s': 0.0, 'max_schedule_lag_ms': 0.0, 'send_ack_ms': {'p50': 1.4, 'p99': 2.36, 'p999': 2.78, 'max': 208.7}, 'batches': 24244, 'batches_per_s': 40.4, 'mean_batch': 69.3}
+{'index': 1, 'partitions': [1, 4], 'sent': 1679997, 'acked': 1679997, 'failed': 0, 'kinds': {'session_start': 114784, 'view': 1220760, 'cart': 266053, 'purchase': 78400}, 'seconds': 600.1, 'backpressure_s': 0.0, 'max_schedule_lag_ms': 0.0, 'send_ack_ms': {'p50': 1.47, 'p99': 2.39, 'p999': 2.81, 'max': 5.79}, 'batches': 24246, 'batches_per_s': 40.4, 'mean_batch': 69.29}
+{'partition': 5, 'started_ns': 1796294064360118456, 'restart': False, 'stored_offset_at_start': -1, 'last_action_source_offset_at_start': -1, 'events': 837493, 'replayed': 0, 'fired': 68872, 'suppressed': 0, 'actions_sent': 68872, 'action_send_failed': 0, 'action_batches': 10507, 'errors': {}, 'rebuild_seconds': 0.0, 'stored_offset_at_end': 837492, 'users_in_state': 39261}
+{'partition': 2, 'started_ns': 1796294064393400519, 'restart': False, 'stored_offset_at_start': -1, 'last_action_source_offset_at_start': -1, 'events': 842505, 'replayed': 0, 'fired': 69505, 'suppressed': 0, 'actions_sent': 69505, 'action_send_failed': 0, 'action_batches': 10506, 'errors': {}, 'rebuild_seconds': 0.0, 'stored_offset_at_end': 842504, 'users_in_state': 39424}
+{'partition': 0, 'started_ns': 1796294064360980070, 'restart': False, 'stored_offset_at_start': -1, 'last_action_source_offset_at_start': -1, 'events': 836848, 'replayed': 0, 'fired': 68849, 'suppressed': 0, 'actions_sent': 68849, 'action_send_failed': 0, 'action_batches': 10524, 'errors': {}, 'rebuild_seconds': 0.0, 'stored_offset_at_end': 836847, 'users_in_state': 39369}
+{'partition': 3, 'started_ns': 1796294064393427357, 'restart': False, 'stored_offset_at_start': -1, 'last_action_source_offset_at_start': -1, 'events': 843147, 'replayed': 0, 'fired': 69667, 'suppressed': 0, 'actions_sent': 69667, 'action_send_failed': 0, 'action_batches': 10501, 'errors': {}, 'rebuild_seconds': 0.0, 'stored_offset_at_end': 843146, 'users_in_state': 39891}
+{'partition': 4, 'started_ns': 1796294064360152291, 'restart': False, 'stored_offset_at_start': -1, 'last_action_source_offset_at_start': -1, 'events': 840375, 'replayed': 0, 'fired': 69098, 'suppressed': 0, 'actions_sent': 69098, 'action_send_failed': 0, 'action_batches': 10478, 'errors': {}, 'rebuild_seconds': 0.0, 'stored_offset_at_end': 840374, 'users_in_state': 39514}
+{'partition': 1, 'started_ns': 1796294064359405663, 'restart': False, 'stored_offset_at_start': -1, 'last_action_source_offset_at_start': -1, 'events': 839622, 'replayed': 0, 'fired': 69151, 'suppressed': 0, 'actions_sent': 69151, 'action_send_failed': 0, 'action_batches': 10510, 'errors': {}, 'rebuild_seconds': 0.0, 'stored_offset_at_end': 839621, 'users_in_state': 39358}
+{'index': 1, 'partitions': [1, 3, 5], 'actions': 207690, 'duplicates': 0, 'duplicate_examples': [], 'out_of_range': 0, 'by_rule': {'segment': 11731, 'offer': 164500, 'push': 31459}, 'errors': {}}
+{'index': 0, 'partitions': [0, 2, 4], 'actions': 207452, 'duplicates': 0, 'duplicate_examples': [], 'out_of_range': 0, 'by_rule': {'offer': 164610, 'segment': 11860, 'push': 30982}, 'errors': {}}
+{"events_sent": 5039990, "expected_actions": 415142, "actions_received": 415142, "missing_actions": 0, "spurious_actions": 0, "wrong_rule": 0, "duplicate_actions": 0, "aborted": null, "checks": {"every_event_acknowledged": true, "actions_match_ground_truth": true, "no_action_repeated": true, "p99_within_budget_every_phase": true, "every_restart_back_in_budget": true}, "pass": true}
+  rate-2000    end-to-end {'n': 21780, 'p50': 80.63, 'p99': 105.49, 'p999': 120.05, 'max': 298.38}
+  rate-4000    end-to-end {'n': 39494, 'p50': 80.63, 'p99': 105.49, 'p999': 106.54, 'max': 108.61}
+  rate-8000    end-to-end {'n': 78511, 'p50': 81.44, 'p99': 105.49, 'p999': 106.54, 'max': 114.29}
+  rate-12000   end-to-end {'n': 118178, 'p50': 100.37, 'p99': 146.49, 'p999': 153.96, 'max': 292.77}
+  rate-16000   end-to-end {'n': 157179, 'p50': 99.37, 'p99': 138.0, 'p999': 145.04, 'max': 170.04}
+status 0

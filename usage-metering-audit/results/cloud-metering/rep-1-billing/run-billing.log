@@ -1,0 +1,115 @@
+{
+  "cluster": "LaserData Cloud, cluster mode, 3 nodes", "cluster_region": "us-central1.gcp",
+  "laser_sdk": "0.9.1",
+  "python": "3.12.3",
+  "client_host_cpu": "Intel(R) Xeon(R) CPU @ 2.80GHz", "client_cores": 8, "client_memory_mib": 32088,
+  "client_zone": "us-central1-a",
+  "client_machine": "n2-standard-8",
+  "test": "billing", "scale": 1, "rate": 2000, "run_seconds": 3600, "resend_rate": 0.02,
+  "meter_kills": 5, "emitter_kills": 1, "cuts": 2, "cut_seconds": 10,
+  "partitions": 12, "tenants": 1000, "delay_rates": "1000,2000,5000",
+  "started": "2026-12-02T10:01:01Z"
+}
+{
+  "events_expected": 7200000,
+  "events_recorded": 7200000,
+  "missing": 0,
+  "out_of_range": 0,
+  "not_in_outbox": 0,
+  "tenants": 1000,
+  "tenant_minutes": 61000,
+  "units_truth": 7199534681,
+  "units_billed": 7199534681,
+  "tenant_minute_mismatches": 0,
+  "mismatch_examples": [],
+  "tenant_mismatches": 0,
+  "totals_vs_recount_mismatches": 0,
+  "repeats_dropped": 144440,
+  "repeats_reread_after_restart": 0,
+  "repeats_extra_copies_in_log": 144440,
+  "resent_events_on_purpose": 143422,
+  "retried_batches": 0,
+  "emitter_lives": 2,
+  "meter_lives": 6,
+  "send_failures": 0,
+  "meter_rebuilt": 0,
+  "fault_windows": 8,
+  "delivered_ms": {
+    "p50": 42.4,
+    "p99": 9774.5,
+    "max": 18302.4
+  },
+  "recorded_ms": {
+    "p50": 99.1,
+    "p99": 9805.5,
+    "max": 18306.6
+  },
+  "delivered_ms_steady": {
+    "p50": 40.5,
+    "p99": 106.9,
+    "max": 520.5,
+    "events": 6599200
+  },
+  "recorded_ms_steady": {
+    "p50": 97.7,
+    "p99": 191.9,
+    "max": 548.7
+  },
+  "pass": true
+}
+{
+  "mode": "window",
+  "minutes": [
+    20,
+    30
+  ],
+  "records_read": 1468263,
+  "copies_in_scope": 1223949,
+  "events_in_scope": 1200013,
+  "extra_copies_in_log": 23936,
+  "tenant_minutes": 10000,
+  "units": 1201108830,
+  "mismatches_vs_billed": 0,
+  "mismatches_vs_truth": 0,
+  "seconds": 148.63,
+  "records_per_s": 9879
+}
+{
+  "mode": "dispute",
+  "minutes": [
+    30,
+    31
+  ],
+  "records_read": 13021,
+  "copies_in_scope": 3927,
+  "events_in_scope": 3882,
+  "extra_copies_in_log": 45,
+  "tenant_minutes": 1,
+  "units": 3899630,
+  "mismatches_vs_billed": 0,
+  "mismatches_vs_truth": 0,
+  "seconds": 1.47,
+  "records_per_s": 8855,
+  "tenant": 0,
+  "partition": 0,
+  "offsets": [
+    395094,
+    408114
+  ]
+}
+{
+  "mode": "full",
+  "minutes": "all",
+  "records_read": 7344440,
+  "copies_in_scope": 7344440,
+  "events_in_scope": 7200000,
+  "extra_copies_in_log": 144440,
+  "tenant_minutes": 61000,
+  "units": 7199534681,
+  "mismatches_vs_billed": 0,
+  "mismatches_vs_truth": 0,
+  "seconds": 778.68,
+  "records_per_s": 9432,
+  "missing_events": 0
+}
+status 0

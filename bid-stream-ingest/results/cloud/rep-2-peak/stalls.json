@@ -1,0 +1,164 @@
+{
+  "late_replies": 9121,
+  "episodes": 15,
+  "longest_episode_s": 0.828,
+  "max_round_trip_ms": 286.0,
+  "gap_between_episodes_s": {
+    "min": 7.2,
+    "max": 181.1
+  },
+  "episodes_mostly_to_bidder": 10,
+  "episodes_mostly_to_exchange": 5,
+  "list": [
+    {
+      "first_s": 20.114,
+      "last_s": 20.149,
+      "replies": 49,
+      "max_ms": 114.8,
+      "hop": [
+        49,
+        0
+      ]
+    },
+    {
+      "first_s": 66.295,
+      "last_s": 66.531,
+      "replies": 682,
+      "max_ms": 272.1,
+      "hop": [
+        0,
+        682
+      ]
+    },
+    {
+      "first_s": 173.266,
+      "last_s": 173.498,
+      "replies": 677,
+      "max_ms": 272.2,
+      "hop": [
+        0,
+        677
+      ]
+    },
+    {
+      "first_s": 233.91,
+      "last_s": 234.143,
+      "replies": 675,
+      "max_ms": 272.1,
+      "hop": [
+        0,
+        675
+      ]
+    },
+    {
+      "first_s": 274.956,
+      "last_s": 275.159,
+      "replies": 199,
+      "max_ms": 281.2,
+      "hop": [
+        199,
+        0
+      ]
+    },
+    {
+      "first_s": 282.393,
+      "last_s": 282.592,
+      "replies": 195,
+      "max_ms": 268.5,
+      "hop": [
+        195,
+        0
+      ]
+    },
+    {
+      "first_s": 317.267,
+      "last_s": 317.464,
+      "replies": 194,
+      "max_ms": 269.4,
+      "hop": [
+        194,
+        0
+      ]
+    },
+    {
+      "first_s": 328.973,
+      "last_s": 329.171,
+      "replies": 188,
+      "max_ms": 276.0,
+      "hop": [
+        188,
+        0
+      ]
+    },
+    {
+      "first_s": 338.731,
+      "last_s": 338.927,
+      "replies": 194,
+      "max_ms": 270.4,
+      "hop": [
+        194,
+        0
+      ]
+    },
+    {
+      "first_s": 353.218,
+      "last_s": 353.412,
+      "replies": 190,
+      "max_ms": 275.6,
+      "hop": [
+        190,
+        0
+      ]
+    },
+    {
+      "first_s": 383.741,
+      "last_s": 383.931,
+      "replies": 187,
+      "max_ms": 268.0,
+      "hop": [
+        187,
+        0
+      ]
+    },
+    {
+      "first_s": 440.751,
+      "last_s": 441.308,
+      "replies": 1596,
+      "max_ms": 286.0,
+      "hop": [
+        1385,
+        211
+      ]
+    },
+    {
+      "first_s": 457.632,
+      "last_s": 458.459,
+      "replies": 3880,
+      "max_ms": 281.6,
+      "hop": [
+        912,
+        2968
+      ]
+    },
+    {
+      "first_s": 600.909,
+      "last_s": 600.945,
+      "replies": 29,
+      "max_ms": 111.7,
+      "hop": [
+        0,
+        29
+      ]
+    },
+    {
+      "first_s": 782.001,
+      "last_s": 782.189,
+      "replies": 186,
+      "max_ms": 270.0,
+      "hop": [
+        186,
+        0
+      ]
+    }
+  ]
+}

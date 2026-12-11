@@ -1,0 +1,5 @@
+kit/run.sh: line 66:  9528 Killed                  "$PY" "$HERE/dispatch/$@"
+dispatch-3 exited, restarting in 2s
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+{"index": 3, "life": 2, "life_start_ns": 1796297748103898911, "partitions": [3], "applied": 525882, "rebuild_applied": 34038, "rebuild_seconds": 2.07, "drivers_at_head": 6250, "stored_at_start": {"3": 1911616}, "window_gap": {}, "duplicates": 0, "reread": 818, "out_of_range": 0, "order_violations": 0, "gaps": 0, "order_examples": [], "drivers": 6250, "errors": {}, "rides": 8360, "unmatched": 20}

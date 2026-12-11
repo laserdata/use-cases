@@ -1,0 +1,18 @@
+{
+  "partition": 0,
+  "started_ns": 1796296979077791831,
+  "restart": true,
+  "stored_offset_at_start": 636954,
+  "last_action_source_offset_at_start": 637518,
+  "events": 319013,
+  "replayed": 341549,
+  "fired": 26029,
+  "suppressed": 38,
+  "actions_sent": 26029,
+  "action_send_failed": 0,
+  "action_batches": 8149,
+  "errors": {},
+  "rebuild_seconds": 3.43,
+  "stored_offset_at_end": 955967,
+  "users_in_state": 14501
+}

@@ -1,0 +1,99 @@
+{
+  "cluster": "LaserData Cloud", "cluster_region": "us-central1.gcp",
+  "laser_sdk_python": "0.11.0",
+  "relay": "outbox-relay (Laser SDK 0.11.0 for Rust)",
+  "postgres": "16.15 (Ubuntu 16.15-0ubuntu0.24.04.1)",
+  "client_cores": 8,
+  "client_zone": "us-central1-a",
+  "client_machine": "n2-standard-8",
+  "test": "outbox-chaos", "scale": 1, "orders": 7000000, "rate": 5000, "writers": 16,
+  "partitions": 12, "batch": 100, "rollback_pct": 1.0,
+  "started": "2026-12-02T10:30:37Z"
+}
+created outbox-test/orders with 12 partitions, persisted durability
+The link to replica 0 closed.
+The link to replica 2 closed.
+A keepalive ping failed: Disconnected
+A keepalive ping failed: Disconnected
+A keepalive ping failed: Disconnected
+The link to replica 1 closed.
+The link to replica 2 closed.
+The link to replica 1 closed.
+A keepalive ping failed: Disconnected
+A keepalive ping failed: Disconnected
+The link to replica 0 closed.
+The link to replica 2 closed.
+The session ended (Unauthenticated). Replica 0 signs in again.
+The link to replica 1 closed.
+A keepalive ping failed: Disconnected
+A keepalive ping failed: Disconnected
+A keepalive ping failed: Disconnected
+No reply to request 441 from <ip>:8090 before its deadline.
+No reply to request 442 from <ip>:8090 before its deadline.
+No reply to request 443 from <ip>:8090 before its deadline.
+A keepalive ping failed: Disconnected
+A keepalive ping failed: Disconnected
+A keepalive ping failed: Disconnected
+The link to replica 2 closed.
+The link to replica 0 closed.
+The link to replica 1 closed.
+The session ended (Unauthenticated). Replica 2 signs in again.
+The link to replica 1 closed.
+A keepalive ping failed: Disconnected
+The link to replica 1 closed.
+A keepalive ping failed: Disconnected
+{
+ "orders_attempted": 7000000,
+ "orders_committed": 6930006,
+ "orders_rolled_back": 69994,
+ "outbox_rows": 6930006,
+ "outbox_distinct_orders": 6930006,
+ "outbox_without_order": 0,
+ "outbox_pending": 0,
+ "events_distinct": 6930006,
+ "events_received": 6930981,
+ "missing": 0,
+ "phantom": 0,
+ "duplicates": 975,
+ "out_of_range": 0,
+ "stored_in_topic": 6930006,
+ "batches": 231779,
+ "offset_gaps": 0,
+ "offset_overlaps": 0,
+ "publish_delay_ms": {
+  "p50": 3620.978,
+  "p90": 88750.59950000001,
+  "p99": 181423.40510000003,
+  "max": 191864.83
+ },
+ "end_to_end_delay_ms": {
+  "p50": 327880,
+  "p90": 437770,
+  "p99": 459830,
+  "max": 467053.4
+ },
+ "relay_kills": 35,
+ "relay_aborts_after_send": 108,
+ "relay_starts": 137,
+ "writer_kills": 14,
+ "network_drops": 7,
+ "network_drop_seconds": 118.56910700792804,
+ "open_batches_resent": 863,
+ "resent_already_stored": 619,
+ "producer_refusals": 0,
+ "relay_send_retries": 52,
+ "consumer_errors": {},
+ "writer_resumes": 14,
+ "checks": {
+  "every committed order has exactly one outbox row": true,
+  "no committed order without an event": true,
+  "no event for a rolled-back order": true,
+  "no duplicate event received": false,
+  "topic stores exactly one message per committed order": true,
+  "acknowledged batches tile each partition's offsets": true,
+  "outbox fully published": true,
+  "no producer refusal": true
+ },
+ "pass": false
+}
+status 1

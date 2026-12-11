@@ -1,0 +1,279 @@
+{
+  "run": "2026-12-02T09:37:42Z",
+  "repos": [
+    "confluentinc/librdkafka",
+    "confluentinc/confluent-kafka-go",
+    "confluentinc/confluent-kafka-python",
+    "IBM/sarama",
+    "segmentio/kafka-go",
+    "tulios/kafkajs",
+    "strimzi/strimzi-kafka-operator",
+    "redpanda-data/redpanda",
+    "apache/pulsar",
+    "nats-io/nats-server"
+  ],
+  "themes": {
+    "duplicates": {
+      "queries": [
+        "duplicate in:title",
+        "duplicated in:title",
+        "twice in:title",
+        "redelivered in:title",
+        "redelivery in:title",
+        "idempotent in:title",
+        "idempotence in:title"
+      ],
+      "per_repo": {
+        "confluentinc/librdkafka": 31,
+        "confluentinc/confluent-kafka-go": 6,
+        "confluentinc/confluent-kafka-python": 8,
+        "IBM/sarama": 10,
+        "segmentio/kafka-go": 4,
+        "tulios/kafkajs": 11,
+        "strimzi/strimzi-kafka-operator": 16,
+        "redpanda-data/redpanda": 64,
+        "apache/pulsar": 107,
+        "nats-io/nats-server": 49
+      },
+      "unique_issues": 306,
+      "top_by_engagement": [
+        {
+          "url": "https://github.com/nats-io/nats-server/issues/3191",
+          "title": "Duplicates message received while consuming with leafnode connection",
+          "comments": 28,
+          "reactions": 0,
+          "created": "2022-06-14"
+        },
+        {
+          "url": "https://github.com/redpanda-data/redpanda/issues/17505",
+          "title": "[DUPLICATE] CI Failure (Failed to run job on flink for workload) in `FlinkBasicTests.test_basic_workload`",
+          "comments": 24,
+          "reactions": 0,
+          "created": "2024-03-29"
+        },
+        {
+          "url": "https://github.com/apache/pulsar/issues/4055",
+          "title": "could not determine kind of name for C.pulsar_configure_set_negative_ack_redelivery_delay_ms",
+          "comments": 18,
+          "reactions": 2,
+          "created": "2019-04-16"
+        },
+        {
+          "url": "https://github.com/apache/pulsar/issues/18239",
+          "title": "RedeliveryCount is 0 on redelivery",
+          "comments": 10,
+          "reactions": 9,
+          "created": "2020-11-26"
+        },
+        {
+          "url": "https://github.com/redpanda-data/redpanda/issues/4366",
+          "title": "UNKNOWN_SERVER_ERROR to idempotent producer (Failure in `OffsetForLeaderEpochTest.test_offset_for_leader_epoch`)",
+          "comments": 18,
+          "reactions": 0,
+          "created": "2022-04-21"
+        },
+        {
+          "url": "https://github.com/apache/pulsar/issues/20099",
+          "title": "[Bug]  Delayed message delivery receive duplicate messages when unload topic",
+          "comments": 17,
+          "reactions": 0,
+          "created": "2023-04-14"
+        },
+        {
+          "url": "https://github.com/tulios/kafkajs/issues/353",
+          "title": "Idempotent with async messages",
+          "comments": 16,
+          "reactions": 0,
+          "created": "2019-04-29"
+        },
+        {
+          "url": "https://github.com/confluentinc/librdkafka/issues/3584",
+          "title": "Fatal error \"out of order sequence number\" makes idempotent producer not functional anymore",
+          "comments": 1,
+          "reactions": 14,
+          "created": "2021-10-19"
+        },
+        {
+          "url": "https://github.com/strimzi/strimzi-kafka-operator/issues/6578",
+          "title": "Strimzi duplicate topics",
+          "comments": 15,
+          "reactions": 0,
+          "created": "2022-03-28"
+        },
+        {
+          "url": "https://github.com/apache/pulsar/issues/5843",
+          "title": "Duplicate flags when running bin/pulsar bookie",
+          "comments": 15,
+          "reactions": 0,
+          "created": "2019-12-12"
+        },
+        {
+          "url": "https://github.com/apache/pulsar/issues/19744",
+          "title": "PIP-255: Support for Idempotent Commit and Abort.",
+          "comments": 13,
+          "reactions": 2,
+          "created": "2023-03-08"
+        },
+        {
+          "url": "https://github.com/nats-io/nats-server/issues/6538",
+          "title": "Jetstream Interest Policy losing unacked messages after max redelivery when viewing messages [v2.10.25]",
+          "comments": 15,
+          "reactions": 0,
+          "created": "2025-02-21"
+        },
+        {
+          "url": "https://github.com/apache/pulsar/issues/21074",
+          "title": "[Bug] Topic unloading during Compaction leads to messages loss and messages redelivery loop",
+          "comments": 14,
+          "reactions": 0,
+          "created": "2023-08-27"
+        },
+        {
+          "url": "https://github.com/IBM/sarama/issues/1878",
+          "title": "syncProducer hangs forever when Idempotent is enabled",
+          "comments": 7,
+          "reactions": 6,
+          "created": "2021-01-27"
+        },
+        {
+          "url": "https://github.com/strimzi/strimzi-kafka-operator/issues/6773",
+          "title": "Topic operator will create KafkaTopic twice in K8s",
+          "comments": 13,
+          "reactions": 0,
+          "created": "2022-05-06"
+        }
+      ]
+    },
+    "replay": {
+      "queries": [
+        "replay in:title",
+        "seek in:title",
+        "timestamp offset in:title",
+        "offsetsForTimes in:title",
+        "reprocess in:title",
+        "rewind in:title"
+      ],
+      "per_repo": {
+        "confluentinc/librdkafka": 26,
+        "confluentinc/confluent-kafka-go": 12,
+        "confluentinc/confluent-kafka-python": 13,
+        "IBM/sarama": 5,
+        "segmentio/kafka-go": 3,
+        "tulios/kafkajs": 9,
+        "strimzi/strimzi-kafka-operator": 0,
+        "redpanda-data/redpanda": 24,
+        "apache/pulsar": 43,
+        "nats-io/nats-server": 4
+      },
+      "unique_issues": 139,
+      "top_by_engagement": [
+        {
+          "url": "https://github.com/apache/pulsar/issues/23845",
+          "title": "[Bug] Key_Shared subscription doesn't always deliver messages from the replay queue after a consumer disconnects and leaves a backlog unless new messages are produced",
+          "comments": 26,
+          "reactions": 1,
+          "created": "2025-01-13"
+        },
+        {
+          "url": "https://github.com/confluentinc/confluent-kafka-python/issues/373",
+          "title": "seek - needs poll",
+          "comments": 17,
+          "reactions": 4,
+          "created": "2018-05-15"
+        },
+        {
+          "url": "https://github.com/tulios/kafkajs/issues/395",
+          "title": "Consumer.seek commits an offset, causing possible data and metadata loss",
+          "comments": 16,
+          "reactions": 2,
+          "created": "2019-06-14"
+        },
+        {
+          "url": "https://github.com/nats-io/nats-server/issues/5072",
+          "title": "Replaying messages on a topic  stream with a lot of message is very slow if they are at the end of the stream",
+          "comments": 18,
+          "reactions": 0,
+          "created": "2024-02-13"
+        },
+        {
+          "url": "https://github.com/apache/pulsar/issues/6556",
+          "title": "java-client:2.4.0 consumer seek by time no use, still consume from earliest message",
+          "comments": 12,
+          "reactions": 0,
+          "created": "2020-03-19"
+        },
+        {
+          "url": "https://github.com/apache/pulsar/issues/6847",
+          "title": "Reader skips over large block of messages after calling `seek`",
+          "comments": 11,
+          "reactions": 0,
+          "created": "2020-04-29"
+        },
+        {
+          "url": "https://github.com/confluentinc/librdkafka/issues/3528",
+          "title": "offsetsForTimes failed with Local: All broker connections are down",
+          "comments": 10,
+          "reactions": 0,
+          "created": "2021-09-03"
+        },
+        {
+          "url": "https://github.com/confluentinc/confluent-kafka-python/issues/164",
+          "title": "Expose seek functionality",
+          "comments": 10,
+          "reactions": 0,
+          "created": "2017-03-29"
+        },
+        {
+          "url": "https://github.com/redpanda-data/redpanda/issues/16612",
+          "title": "Incorrect seek() handling in 23.1.20",
+          "comments": 10,
+          "reactions": 0,
+          "created": "2024-02-14"
+        },
+        {
+          "url": "https://github.com/apache/pulsar/issues/10488",
+          "title": "Add ability to seek from current position in Reader interface",
+          "comments": 8,
+          "reactions": 2,
+          "created": "2021-05-05"
+        },
+        {
+          "url": "https://github.com/confluentinc/librdkafka/issues/1917",
+          "title": "offsetsForTimes  returns ERROR('Local: Timed out')",
+          "comments": 9,
+          "reactions": 0,
+          "created": "2018-08-03"
+        },
+        {
+          "url": "https://github.com/confluentinc/confluent-kafka-python/issues/1443",
+          "title": "Use seek to manually manage offset, consumer lose some messages",
+          "comments": 9,
+          "reactions": 0,
+          "created": "2022-10-11"
+        },
+        {
+          "url": "https://github.com/apache/pulsar/issues/19671",
+          "title": "[Bug] Java Client's Seek Logic Not Threadsafe",
+          "comments": 9,
+          "reactions": 0,
+          "created": "2023-03-01"
+        },
+        {
+          "url": "https://github.com/apache/pulsar/issues/12234",
+          "title": "[PIP 101] Add seek by index feature for consumer ",
+          "comments": 8,
+          "reactions": 1,
+          "created": "2021-09-29"
+        },
+        {
+          "url": "https://github.com/confluentinc/confluent-kafka-go/issues/888",
+          "title": "Consumer.Seek or Consumer.Assign having issues",
+          "comments": 8,
+          "reactions": 0,
+          "created": "2022-11-03"
+        }
+      ]
+    }
+  },
+  "total_unique_issues": 442
+}

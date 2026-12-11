@@ -1,0 +1,21 @@
+{"t": 1796210653.644844, "test": "billing", "event": "meter_start", "recorded": 0}
+{"t": 1796210656.6368232, "test": "billing", "event": "chaos_plan", "plan": [[600, "meter"], [650, "cut"], [1200, "meter"], [1800, "meter"], [1950, "emitter"], [2400, "meter"], [2450, "cut"], [3000, "meter"]]}
+{"t": 1796210656.6382337, "test": "billing", "event": "emitter_start", "start_seq": 0, "restarted": false}
+{"t": 1796211256.6375985, "test": "billing", "event": "meter_killed", "pid": 17236}
+{"t": 1796211261.7504516, "test": "billing", "event": "meter_start", "recorded": 1197429}
+{"t": 1796211306.807924, "test": "billing", "event": "network_cut", "addresses": 4, "seconds": 10.0}
+{"t": 1796211317.014115, "test": "billing", "event": "network_restored"}
+{"t": 1796211856.6372674, "test": "billing", "event": "meter_killed", "pid": 18534}
+{"t": 1796211861.776812, "test": "billing", "event": "meter_start", "recorded": 2397545}
+{"t": 1796212456.6372554, "test": "billing", "event": "meter_killed", "pid": 19701}
+{"t": 1796212461.795671, "test": "billing", "event": "meter_start", "recorded": 3597510}
+{"t": 1796212606.637441, "test": "billing", "event": "emitter_killed", "pid": 17250}
+{"t": 1796212608.7778673, "test": "billing", "event": "emitter_start", "start_seq": 3896000, "restarted": true}
+{"t": 1796213056.6373558, "test": "billing", "event": "meter_killed", "pid": 21328}
+{"t": 1796213061.82142, "test": "billing", "event": "meter_start", "recorded": 4790081}
+{"t": 1796213106.8205514, "test": "billing", "event": "network_cut", "addresses": 4, "seconds": 10.0}
+{"t": 1796213117.0380824, "test": "billing", "event": "network_restored"}
+{"t": 1796213656.6373944, "test": "billing", "event": "meter_killed", "pid": 22835}
+{"t": 1796213661.8607643, "test": "billing", "event": "meter_start", "recorded": 5990248}
+{"t": 1796214261.5393393, "test": "billing", "event": "emitter_done", "pid": 21792, "start_seq": 3896000, "restarted": true, "sends": 198240, "send_failures": 0, "retried_batches": 0, "resent_batches": 3905, "resent_events": 65316, "max_behind_schedule_s": 13.25, "seconds": 1652.0, "achieved_rate": 2000, "send_p50_ms": 1.26, "send_p99_ms": 2.03, "events_total": 7200000, "rate": 2000, "planned_seconds": 3600, "resend_rate": 0.02, "partitions": 12, "tenants": 1000, "retention_ms": 604800000}
+{"t": 1796214261.6505356, "test": "billing", "event": "meter_done", "recorded": 7200000}

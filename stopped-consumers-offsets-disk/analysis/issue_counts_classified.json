@@ -1,0 +1,30 @@
+{
+  "method": "GitHub keyword hits from issue_counts.py, deduplicated by URL across themes, then a seeded random sample (seed 20261203) hand-classified against the three problems in the post; the relevant share is scaled to the deduplicated total and rounded down to the nearest 10.",
+  "keyword_hits": 463,
+  "deduplicated": 457,
+  "sampled": 150,
+  "relevant_in_sample": 33,
+  "relevant_share": 0.22,
+  "estimated_relevant": 100,
+  "by_theme_in_sample": {
+    "position_lost": {
+      "sampled": 54,
+      "relevant": 13
+    },
+    "unread_deleted": {
+      "sampled": 14,
+      "relevant": 4
+    },
+    "disk_full": {
+      "sampled": 83,
+      "relevant": 17
+    }
+  },
+  "relevant_by_problem_in_sample": {
+    "position_lost": 14,
+    "unread_deleted": 3,
+    "disk_full": 16
+  },
+  "stackoverflow": "not used: the Stack Exchange API throttled this IP during the pull",
+  "hackernews": "not used: 55 unique comments across overlapping searches is low volume"
+}

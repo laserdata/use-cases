@@ -1,0 +1,2 @@
+kit/run.sh: line 64: 11271 Killed                  "$PY" "$HERE/views/$@"
+{'view': 'pricing', 'topic': 'catalog', 'partition': 0, 'incarnation': 1, 'rebuild': 'timestamp', 'final': True, 'writer': 0, 'restart_s': 845.29, 'caught_up_s': 27.33, 'rebuild_read_s': 25.98, 'cursor_records': 1298622, 'seek_offset': 0, 'history': 1272266, 'applied': 1612797, 'older': 0, 'gaps': 0, 'unique': 1612797, 'duplicates': 0, 'out_of_range': 0, 'errors': {}}

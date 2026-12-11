@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1280" viewBox="0 0 900 640" role="img" aria-label="Results of all four tests. 1: p99 at most 49.5 ms through a 2x burst against a 100 ms budget. 2: backfill read stored payments at 5,968 per second while live p99 stayed at most 47.6 ms. 3: p99 inside the budget up to 8,000 payments per second. 4: server CPU median 11.1% of one core per node. 4,722,948 payments, 0 missing, 0 repeated.">
+<rect width="900" height="640" fill="#0A1722"/>
+<text x="28" y="34" style="font:600 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;letter-spacing:.06em;fill:#93A0B6">FRAUD DECISIONS ON LASERDATA CLOUD · ALL FOUR TESTS</text>
+<rect x="28" y="52" width="416" height="246" rx="10" fill="#0F1E2B" stroke="#24344A"/>
+<text x="46.0" y="76.0" text-anchor="start" style="font:600 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6;letter-spacing:.06em">1 · 2X PAYMENT BURST</text>
+<text x="46.0" y="108.0" text-anchor="start" style="font:700 26px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8CC63F">p99 ≤ 49.5 ms</text>
+<text x="46.0" y="128.0" text-anchor="start" style="font:500 12px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">end to end, 3,000 → 6,000 payments/s</text>
+<line x1="80" x2="426" y1="262" y2="262" stroke="#24344A"/>
+<text x="74.0" y="265.0" text-anchor="end" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">0</text>
+<line x1="80" x2="426" y1="177.2" y2="177.2" stroke="#E6EBF3" stroke-dasharray="4 3"/>
+<text x="74.0" y="180.2" text-anchor="end" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">100</text>
+<text x="84.0" y="172.2" text-anchor="start" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">100 ms budget (p99)</text>
+<rect x="107.7" y="222.0" width="26.0" height="40.0" rx="2" fill="#8CC63F"/>
+<text x="120.7" y="218.0" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#8CC63F">47.1</text>
+<rect x="141.7" y="222.0" width="26.0" height="40.0" rx="2" fill="#C6E79A"/>
+<text x="154.7" y="218.0" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#C6E79A">47.1</text>
+<text x="137.7" y="276.0" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">before</text>
+<rect x="223.0" y="220.4" width="26.0" height="41.6" rx="2" fill="#8CC63F"/>
+<text x="236.0" y="216.4" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#8CC63F">49.0</text>
+<rect x="257.0" y="220.0" width="26.0" height="42.0" rx="2" fill="#C6E79A"/>
+<text x="270.0" y="216.0" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#C6E79A">49.5</text>
+<text x="253.0" y="276.0" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">burst</text>
+<rect x="338.3" y="222.0" width="26.0" height="40.0" rx="2" fill="#8CC63F"/>
+<text x="351.3" y="218.0" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#8CC63F">47.1</text>
+<rect x="372.3" y="221.6" width="26.0" height="40.4" rx="2" fill="#C6E79A"/>
+<text x="385.3" y="217.6" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#C6E79A">47.6</text>
+<text x="368.3" y="276.0" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">after</text>
+<rect x="314" y="68" width="10" height="10" rx="2" fill="#8CC63F"/>
+<text x="328.0" y="77.0" text-anchor="start" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">run 1</text>
+<rect x="370" y="68" width="10" height="10" rx="2" fill="#C6E79A"/>
+<text x="384.0" y="77.0" text-anchor="start" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">run 2</text>
+<rect x="456" y="52" width="416" height="246" rx="10" fill="#0F1E2B" stroke="#24344A"/>
+<text x="474.0" y="76.0" text-anchor="start" style="font:600 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6;letter-spacing:.06em">2 · BACKFILL OF STORED PAYMENTS</text>
+<text x="474.0" y="108.0" text-anchor="start" style="font:700 26px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8CC63F">5,968/s read back</text>
+<text x="474.0" y="128.0" text-anchor="start" style="font:500 12px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">live p99 ≤ 47.6 ms while it ran; 0 missing, 0 repeated</text>
+<line x1="508" x2="854" y1="262" y2="262" stroke="#24344A"/>
+<text x="502.0" y="265.0" text-anchor="end" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">0</text>
+<line x1="508" x2="854" y1="177.2" y2="177.2" stroke="#E6EBF3" stroke-dasharray="4 3"/>
+<text x="502.0" y="180.2" text-anchor="end" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">100</text>
+<text x="512.0" y="172.2" text-anchor="start" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">100 ms budget (p99)</text>
+<rect x="564.5" y="222.0" width="26.0" height="40.0" rx="2" fill="#8CC63F"/>
+<text x="577.5" y="218.0" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#8CC63F">47.1</text>
+<rect x="598.5" y="222.0" width="26.0" height="40.0" rx="2" fill="#C6E79A"/>
+<text x="611.5" y="218.0" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#C6E79A">47.1</text>
+<text x="594.5" y="276.0" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">live p99 before</text>
+<rect x="737.5" y="222.0" width="26.0" height="40.0" rx="2" fill="#8CC63F"/>
+<text x="750.5" y="218.0" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#8CC63F">47.1</text>
+<rect x="771.5" y="221.6" width="26.0" height="40.4" rx="2" fill="#C6E79A"/>
+<text x="784.5" y="217.6" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#C6E79A">47.6</text>
+<text x="767.5" y="276.0" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">live p99 during</text>
+<rect x="742" y="68" width="10" height="10" rx="2" fill="#8CC63F"/>
+<text x="756.0" y="77.0" text-anchor="start" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">run 1</text>
+<rect x="798" y="68" width="10" height="10" rx="2" fill="#C6E79A"/>
+<text x="812.0" y="77.0" text-anchor="start" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">run 2</text>
+<rect x="28" y="310" width="416" height="246" rx="10" fill="#0F1E2B" stroke="#24344A"/>
+<text x="46.0" y="334.0" text-anchor="start" style="font:600 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6;letter-spacing:.06em">3 · RAMP, 5 PAYMENT RATES</text>
+<text x="46.0" y="366.0" text-anchor="start" style="font:700 26px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8CC63F">8,000/s</text>
+<text x="46.0" y="386.0" text-anchor="start" style="font:500 12px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">highest rate with p99 inside the budget</text>
+<line x1="80" x2="426" y1="520" y2="520" stroke="#24344A"/>
+<text x="74.0" y="523.0" text-anchor="end" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">0</text>
+<line x1="80" x2="426" y1="451.4" y2="451.4" stroke="#E6EBF3" stroke-dasharray="4 3"/>
+<text x="74.0" y="454.4" text-anchor="end" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">100</text>
+<text x="84.0" y="446.4" text-anchor="start" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">100 ms budget (p99)</text>
+<rect x="101.6" y="488.0" width="26.0" height="32.0" rx="2" fill="#8CC63F"/>
+<text x="114.6" y="484.0" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#8CC63F">46.6</text>
+<text x="114.6" y="534.0" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">2k/s</text>
+<rect x="170.8" y="486.7" width="26.0" height="33.3" rx="2" fill="#8CC63F"/>
+<text x="183.8" y="482.7" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#8CC63F">48.5</text>
+<text x="183.8" y="534.0" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">5k/s</text>
+<rect x="240.0" y="486.7" width="26.0" height="33.3" rx="2" fill="#8CC63F"/>
+<text x="253.0" y="482.7" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#8CC63F">48.5</text>
+<text x="253.0" y="534.0" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">8k/s</text>
+<rect x="309.2" y="446.9" width="26.0" height="73.1" rx="2" fill="#F6B94A"/>
+<text x="322.2" y="442.9" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#F6B94A">106.5</text>
+<text x="322.2" y="534.0" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">11k/s</text>
+<rect x="378.4" y="431.7" width="26.0" height="88.3" rx="2" fill="#F6B94A"/>
+<text x="391.4" y="427.7" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#F6B94A">128.7</text>
+<text x="391.4" y="534.0" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">14k/s</text>
+<rect x="456" y="310" width="416" height="246" rx="10" fill="#0F1E2B" stroke="#24344A"/>
+<text x="474.0" y="334.0" text-anchor="start" style="font:600 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6;letter-spacing:.06em">4 · LASERDATA CLOUD SERVER, 3 NODES</text>
+<text x="474.0" y="366.0" text-anchor="start" style="font:700 26px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8CC63F">11.1% CPU</text>
+<text x="474.0" y="386.0" text-anchor="start" style="font:500 12px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">median per node, of one core; 0 under-replicated</text>
+<line x1="508" x2="854" y1="414" y2="414" stroke="#24344A" stroke-dasharray="2 3"/>
+<text x="512.0" y="409.0" text-anchor="start" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">100% = one full core</text>
+<line x1="508" x2="854" y1="520" y2="520" stroke="#24344A"/>
+<text x="502.0" y="523.0" text-anchor="end" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">0</text>
+<rect x="535.7" y="508.2" width="26.0" height="11.8" rx="2" fill="#8CC63F"/>
+<text x="548.7" y="504.2" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#8CC63F">11.1%</text>
+<rect x="569.7" y="508.2" width="26.0" height="11.8" rx="2" fill="#C6E79A"/>
+<text x="582.7" y="504.2" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#C6E79A">11.1%</text>
+<text x="565.7" y="534.0" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">median</text>
+<rect x="651.0" y="504.0" width="26.0" height="16.0" rx="2" fill="#8CC63F"/>
+<text x="664.0" y="500.0" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#8CC63F">15.1%</text>
+<rect x="685.0" y="504.0" width="26.0" height="16.0" rx="2" fill="#C6E79A"/>
+<text x="698.0" y="500.0" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#C6E79A">15.1%</text>
+<text x="681.0" y="534.0" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">max in burst</text>
+<rect x="766.3" y="501.6" width="26.0" height="18.4" rx="2" fill="#8CC63F"/>
+<text x="779.3" y="497.6" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#8CC63F">17.4%</text>
+<rect x="800.3" y="502.0" width="26.0" height="18.0" rx="2" fill="#C6E79A"/>
+<text x="813.3" y="498.0" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#C6E79A">17.0%</text>
+<text x="796.3" y="534.0" text-anchor="middle" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">max in backfill</text>
+<rect x="742" y="326" width="10" height="10" rx="2" fill="#8CC63F"/>
+<text x="756.0" y="335.0" text-anchor="start" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">run 1</text>
+<rect x="798" y="326" width="10" height="10" rx="2" fill="#C6E79A"/>
+<text x="812.0" y="335.0" text-anchor="start" style="font:400 9px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">run 2</text>
+<rect x="28" y="568" width="844" height="54" rx="10" fill="#0F1E2B" stroke="#24344A"/>
+<text x="46.0" y="602.0" text-anchor="start" style="font:700 20px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8CC63F">4,722,948 payments</text>
+<text x="278.0" y="601.0" text-anchor="start" style="font:500 13px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">one decision each across both runs: 0 missing, 0 repeated</text>
+</svg>

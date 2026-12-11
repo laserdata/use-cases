@@ -1,0 +1,14 @@
+{"t": 1796468993.44553, "test": "views", "event": "setup", "stream": "commerce", "partitions": {"catalog": 2, "orders": 1}, "retention_ms": 259200000.0}
+{"t": 1796469008.006141, "test": "views", "event": "writer_start", "index": 2, "topic": "orders", "partition": 0}
+{"t": 1796469008.0061414, "test": "views", "event": "writer_start", "index": 1, "topic": "catalog", "partition": 1}
+{"t": 1796469008.0138612, "test": "views", "event": "writer_start", "index": 0, "topic": "catalog", "partition": 0}
+{"t": 1796469608.1645913, "test": "views", "event": "view_killed", "view": "storefront", "mode": "offset", "processes": 2, "at_s": 600.16}
+{"t": 1796469613.26734, "test": "views", "event": "view_restarted", "view": "storefront", "partition": 0, "incarnation": 1, "mode": "offset"}
+{"t": 1796469613.2682695, "test": "views", "event": "view_restarted", "view": "storefront", "partition": 1, "incarnation": 1, "mode": "offset"}
+{"t": 1796469635.0891156, "test": "views", "event": "view_caught_up", "view": "storefront", "partition": 1, "incarnation": 1, "seconds": 21.82, "history": 1041851, "mode": "offset"}
+{"t": 1796469635.8678796, "test": "views", "event": "view_caught_up", "view": "storefront", "partition": 0, "incarnation": 1, "seconds": 22.6, "history": 1041841, "mode": "offset"}
+{"t": 1796469848.1934643, "test": "views", "event": "view_killed", "view": "pricing", "mode": "timestamp", "processes": 2, "at_s": 840.19}
+{"t": 1796469853.2940636, "test": "views", "event": "view_restarted", "view": "pricing", "partition": 0, "incarnation": 1, "mode": "timestamp"}
+{"t": 1796469853.298067, "test": "views", "event": "view_restarted", "view": "pricing", "partition": 1, "incarnation": 1, "mode": "timestamp"}
+{"t": 1796469880.3676069, "test": "views", "event": "view_caught_up", "view": "pricing", "partition": 1, "incarnation": 1, "seconds": 27.07, "history": 1272280, "mode": "timestamp"}
+{"t": 1796469880.621036, "test": "views", "event": "view_caught_up", "view": "pricing", "partition": 0, "incarnation": 1, "seconds": 27.33, "history": 1272266, "mode": "timestamp"}

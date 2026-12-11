@@ -1,0 +1,1042 @@
+url,repo,number,title,themes
+https://github.com/IBM/sarama/issues/1034,IBM/sarama,1034,I produced 65536 messaged but got only hundred of them consumed,trigger_latency
+https://github.com/IBM/sarama/issues/1134,IBM/sarama,1134,HighWatermark method of PartitionConsumer is not consistent???,state_after_restart
+https://github.com/IBM/sarama/issues/1158,IBM/sarama,1158,Allow the Consumer to disable auto-commit offsets,trigger_latency
+https://github.com/IBM/sarama/issues/1194,IBM/sarama,1194,GetBlock returns nil when trying to get offsets,trigger_latency
+https://github.com/IBM/sarama/issues/1263,IBM/sarama,1263,How to do the LAG check and get Consumer group owner client id and hosts?,trigger_latency
+https://github.com/IBM/sarama/issues/131,IBM/sarama,131,Why not SendMessageBatch?,duplicate_or_missing
+https://github.com/IBM/sarama/issues/1356,IBM/sarama,1356,documentation for offsetresponse ,trigger_latency
+https://github.com/IBM/sarama/issues/1384,IBM/sarama,1384,How to start consuming from the latest offset after client restart ?,duplicate_or_missing;state_after_restart
+https://github.com/IBM/sarama/issues/1390,IBM/sarama,1390,"The version of API is not supported , and how can I monitor consumer lag ",trigger_latency
+https://github.com/IBM/sarama/issues/141,IBM/sarama,141,kafka: Dropped 5739 messages,duplicate_or_missing
+https://github.com/IBM/sarama/issues/1473,IBM/sarama,1473,dead state upon closed dead subscription,trigger_latency
+https://github.com/IBM/sarama/issues/1482,IBM/sarama,1482,how to improve consumer fetch throughput?,trigger_latency
+https://github.com/IBM/sarama/issues/1486,IBM/sarama,1486,Question: Messages from consumer group,duplicate_or_missing
+https://github.com/IBM/sarama/issues/1500,IBM/sarama,1500,Multiple consumers in consumer group get claim for the same partition,trigger_latency
+https://github.com/IBM/sarama/issues/1516,IBM/sarama,1516,"why example consumergroup  can not work correctly ?  only one client can consume message, other client can not work",trigger_latency
+https://github.com/IBM/sarama/issues/1548,IBM/sarama,1548,Method for read one message time at specific offset,trigger_latency
+https://github.com/IBM/sarama/issues/1570,IBM/sarama,1570,commit offset manually when using consumer group ,duplicate_or_missing
+https://github.com/IBM/sarama/issues/1608,IBM/sarama,1608,Rebalancing issues with slow consumers,duplicate_or_missing
+https://github.com/IBM/sarama/issues/1671,IBM/sarama,1671,Why CURRENT-OFFSET NOT change when AutoCommit disabled?,trigger_latency
+https://github.com/IBM/sarama/issues/1673,IBM/sarama,1673,Question: producers not blancing over newly added partitions,duplicate_or_missing
+https://github.com/IBM/sarama/issues/1674,IBM/sarama,1674,How to obtain consumer groups detail messages by sarama,trigger_latency
+https://github.com/IBM/sarama/issues/1732,IBM/sarama,1732,Sarama roadmap,state_after_restart
+https://github.com/IBM/sarama/issues/1734,IBM/sarama,1734,Kafka consumer not reset offset when CURRENT-OFFSET greater than LOG-END-OFFSET,trigger_latency
+https://github.com/IBM/sarama/issues/1739,IBM/sarama,1739,Messages for newly added partitions lost for a consumer group until proper re-balance occurs,duplicate_or_missing
+https://github.com/IBM/sarama/issues/1745,IBM/sarama,1745,Behavior : Messages marked for deletion ,duplicate_or_missing
+https://github.com/IBM/sarama/issues/1783,IBM/sarama,1783,kafka的broker没有保存消费组的偏移量,trigger_latency
+https://github.com/IBM/sarama/issues/1799,IBM/sarama,1799,Sarama can't be used with DSA keys for SSL,trigger_latency
+https://github.com/IBM/sarama/issues/1893,IBM/sarama,1893,MarkOffset then exiting with AutoCommit false still commits offset,state_after_restart;trigger_latency
+https://github.com/IBM/sarama/issues/1987,IBM/sarama,1987,Message loss with consumer group: both manual and auto-commit appears to commit un-consumed messages,duplicate_or_missing
+https://github.com/IBM/sarama/issues/2071,IBM/sarama,2071,regression: enabling rackawareness causes severe throughput drops,trigger_latency
+https://github.com/IBM/sarama/issues/2103,IBM/sarama,2103,Lower Performance Compared to Java Client,trigger_latency
+https://github.com/IBM/sarama/issues/2118,IBM/sarama,2118,Unable to commit offset during rebalancing but messages are consumed and processed,duplicate_or_missing;trigger_latency
+https://github.com/IBM/sarama/issues/213,IBM/sarama,213,Problem with producing messages to topic with unavailable partitions,duplicate_or_missing
+https://github.com/IBM/sarama/issues/2135,IBM/sarama,2135,"Why is there three partitions and one consumer under the distribution strategy of the balancestrategyrange of the consumergroup? At this time, the consumer is always assigned the same partition",trigger_latency
+https://github.com/IBM/sarama/issues/2235,IBM/sarama,2235,Request to add more Consumer Metrics ,trigger_latency
+https://github.com/IBM/sarama/issues/2239,IBM/sarama,2239,Seeing broken pipe and EOF errors,duplicate_or_missing
+https://github.com/IBM/sarama/issues/2383,IBM/sarama,2383,Ability for a consumer of ConsumerGroup to commit offset (when auto_commit=false) for the respective partition,duplicate_or_missing
+https://github.com/IBM/sarama/issues/2621,IBM/sarama,2621,Consumer stops consuming messages and lag increases,duplicate_or_missing;trigger_latency
+https://github.com/IBM/sarama/issues/2682,IBM/sarama,2682,Consumer stops consuming messages and lag increase,trigger_latency
+https://github.com/IBM/sarama/issues/2855,IBM/sarama,2855,Consumers in a consumer group stuck for 4 days after ErrOffsetOutOfRange error,trigger_latency
+https://github.com/IBM/sarama/issues/2902,IBM/sarama,2902,Enabling idempotency still allows producing same message,duplicate_or_missing
+https://github.com/IBM/sarama/issues/2907,IBM/sarama,2907,High CPU usage in `newBrokerProducer.func2` ,state_after_restart
+https://github.com/IBM/sarama/issues/2982,IBM/sarama,2982,Consumer group doesn't fetch correctly,trigger_latency
+https://github.com/IBM/sarama/issues/3028,IBM/sarama,3028,"Consumer Group: ""kafka server: Request exceeded the user-specified time limit in the request.""",trigger_latency
+https://github.com/IBM/sarama/issues/3037,IBM/sarama,3037,Sarama TLS not working: `client has run out of available brokers to talk to: 3 errors occurred:\n\t* unexpected EOF`,trigger_latency
+https://github.com/IBM/sarama/issues/3061,IBM/sarama,3061,Data loss when connection idle beyond 10 minutes using async producer in Sarama 1.30.1,duplicate_or_missing
+https://github.com/IBM/sarama/issues/3151,IBM/sarama,3151,[Question] Parallelism in consumer group,trigger_latency
+https://github.com/IBM/sarama/issues/3172,IBM/sarama,3172,Add Heartbeat loop to keep connection to each broker active preventing high latency on reconnection.,trigger_latency
+https://github.com/IBM/sarama/issues/3261,IBM/sarama,3261,"All partitions of a topic execute ""retring message"" and ""refreshmatedata"" when their broker is closed",trigger_latency
+https://github.com/IBM/sarama/issues/3434,IBM/sarama,3434,Goroutine leak causing high memory utilisation in Sarama consumer for Warpstream cluster,trigger_latency
+https://github.com/IBM/sarama/issues/3843,IBM/sarama,3843,Idempotent producer's retry waits for Net.ReadTimeout when its metadata refresh picks an unresponsive broker,duplicate_or_missing
+https://github.com/IBM/sarama/issues/560,IBM/sarama,560,Memory leak sometimes when restarting kafka partitions,duplicate_or_missing
+https://github.com/IBM/sarama/issues/631,IBM/sarama,631,Low Level Consumer Question,state_after_restart
+https://github.com/IBM/sarama/issues/674,IBM/sarama,674,Support synchronous sending for batches of messages,duplicate_or_missing
+https://github.com/IBM/sarama/issues/70,IBM/sarama,70,a little help?,duplicate_or_missing
+https://github.com/IBM/sarama/issues/705,IBM/sarama,705,sarama committed offsets don't match java consumer offsets,trigger_latency
+https://github.com/IBM/sarama/issues/864,IBM/sarama,864,Exactly once semantics with sarama producer,duplicate_or_missing
+https://github.com/IBM/sarama/issues/87,IBM/sarama,87,setting MaxBufferTime=MaxBufferedBytes=0 produces ConfigurationError,trigger_latency
+https://github.com/IBM/sarama/issues/914,IBM/sarama,914,Assistance in Consumer Group/Lag Reporting,trigger_latency
+https://github.com/apache/pulsar/issues/10153,apache/pulsar,10153,[Go functions] Very high (abnormal) average process latency,trigger_latency
+https://github.com/apache/pulsar/issues/10293,apache/pulsar,10293,[Functions] Unable to create/update functions and Admin operations often fail,trigger_latency
+https://github.com/apache/pulsar/issues/10406,apache/pulsar,10406,Message loss in non-persistent geo-replication at high sending throughput,duplicate_or_missing;trigger_latency
+https://github.com/apache/pulsar/issues/10509,apache/pulsar,10509,Pulsar IO Sink errors aren't bubbled up properly for Async Functions,duplicate_or_missing
+https://github.com/apache/pulsar/issues/11470,apache/pulsar,11470,Caused by: org.apache.distributedlog.exceptions.BKTransmitException: Failed to open ledger handle for log segment,state_after_restart
+https://github.com/apache/pulsar/issues/11742,apache/pulsar,11742,Enhancement message deduplication,duplicate_or_missing
+https://github.com/apache/pulsar/issues/11768,apache/pulsar,11768,Failed to restart pulsar standalone,state_after_restart
+https://github.com/apache/pulsar/issues/11825,apache/pulsar,11825,Consumer may receive duplicated message after seek if AcknowledgmentAtBatchIndexLevelEnabled,duplicate_or_missing
+https://github.com/apache/pulsar/issues/12075,apache/pulsar,12075,Topic subscription backlog can't be cleared,duplicate_or_missing
+https://github.com/apache/pulsar/issues/12221,apache/pulsar,12221,"SomeTimes messages may be lost, those message has be add to ledger but were invisible for all consumers",duplicate_or_missing
+https://github.com/apache/pulsar/issues/12356,apache/pulsar,12356,PIP-104: Add new consumer type: TableView,state_after_restart
+https://github.com/apache/pulsar/issues/12601,apache/pulsar,12601,"Geo Replica with one producer and two ""Shared"" Consumers",duplicate_or_missing
+https://github.com/apache/pulsar/issues/12693,apache/pulsar,12693,pulsar-flink connector在broker故障后，checkpoint无法提交，且之后在flink任务批量重启后，流量突增又导致Bookie 内存溢出并批量挂掉,state_after_restart;trigger_latency
+https://github.com/apache/pulsar/issues/12822,apache/pulsar,12822,Add remove-clusters command for namespace in pulsar-admin,state_after_restart
+https://github.com/apache/pulsar/issues/12921,apache/pulsar,12921,Send To Topic Timeout,trigger_latency
+https://github.com/apache/pulsar/issues/13052,apache/pulsar,13052,[Doc] add docs for configuring rack,state_after_restart
+https://github.com/apache/pulsar/issues/13224,apache/pulsar,13224,Broker Java heap space OOM,trigger_latency
+https://github.com/apache/pulsar/issues/13238,apache/pulsar,13238,Should introduce deleting state for ledger deletion,state_after_restart
+https://github.com/apache/pulsar/issues/13302,apache/pulsar,13302,PIP-117: Change Pulsar standalone defaults,state_after_restart
+https://github.com/apache/pulsar/issues/13315,apache/pulsar,13315,PIP-121: Pulsar cluster level auto failover on client side,trigger_latency
+https://github.com/apache/pulsar/issues/13342,apache/pulsar,13342,[BUG] Producer with name xxx is already connect to topic,duplicate_or_missing
+https://github.com/apache/pulsar/issues/13408,apache/pulsar,13408,PIP-124: Create init subscription before sending message to DLQ,duplicate_or_missing
+https://github.com/apache/pulsar/issues/13490,apache/pulsar,13490,PIP-137: Pulsar Client Shared  State API,state_after_restart
+https://github.com/apache/pulsar/issues/13559,apache/pulsar,13559,Offload compacted ledger into tiered storage,state_after_restart
+https://github.com/apache/pulsar/issues/13633,apache/pulsar,13633,[PIP 133] Pulsar Functions Add API For Accessing Other Function States,state_after_restart
+https://github.com/apache/pulsar/issues/13925,apache/pulsar,13925,[Help Wanted] Can not estimate *lag* correctly using Admin REST API,trigger_latency
+https://github.com/apache/pulsar/issues/13965,apache/pulsar,13965,Flakiness issues with subscriptionKeySharedUseConsistentHashing=true / PIP-119 in CPP tests,duplicate_or_missing
+https://github.com/apache/pulsar/issues/14223,apache/pulsar,14223,sometimes msgbacklog size is not correct when restart,duplicate_or_missing
+https://github.com/apache/pulsar/issues/14438,apache/pulsar,14438,sometimes  internalDeleteTopicForcefully  will block forever,state_after_restart
+https://github.com/apache/pulsar/issues/14598,apache/pulsar,14598,PartitionedProducerImpl flushAsync always fail,state_after_restart
+https://github.com/apache/pulsar/issues/14779,apache/pulsar,14779,"BadVersionException , unable to consume topic, failing to reconnect",duplicate_or_missing
+https://github.com/apache/pulsar/issues/14982,apache/pulsar,14982,acknowledgmentAtBatchIndexLevelEnabled will still receive duplicate messages when unload topic,duplicate_or_missing
+https://github.com/apache/pulsar/issues/150,apache/pulsar,150,We're seeing thousands of duplicated messages when we stop a Broker,duplicate_or_missing
+https://github.com/apache/pulsar/issues/15171,apache/pulsar,15171,delay message deliver lost messages,duplicate_or_missing
+https://github.com/apache/pulsar/issues/15258,apache/pulsar,15258,Pulsar Bookie dies unexpectedly,state_after_restart
+https://github.com/apache/pulsar/issues/15370,apache/pulsar,15370,[PIP-160] Make transactions work more efficiently by aggregation operation for transaction log and pending ack store,state_after_restart
+https://github.com/apache/pulsar/issues/15445,apache/pulsar,15445,CPU usage 100% when use Key_Shared,trigger_latency
+https://github.com/apache/pulsar/issues/15536,apache/pulsar,15536,Exception: Failed to build bookie server should include more end user applicable information for problem diagnosis.,state_after_restart
+https://github.com/apache/pulsar/issues/15792,apache/pulsar,15792,[performance] Intermittent Pub Latency Spikes,trigger_latency
+https://github.com/apache/pulsar/issues/15913,apache/pulsar,15913,Flaky-test: GeoReplicationTest.testTopicReplication,duplicate_or_missing
+https://github.com/apache/pulsar/issues/16153,apache/pulsar,16153,"PIP-180: Shadow Topic, an alternative way to support readonly topic ownership.",trigger_latency
+https://github.com/apache/pulsar/issues/16193,apache/pulsar,16193,Function State differs between Java SDK and Rest API,state_after_restart
+https://github.com/apache/pulsar/issues/16551,apache/pulsar,16551,PIP-188: Cluster migration or Blue-Green cluster deployment support in Pulsar,duplicate_or_missing;state_after_restart
+https://github.com/apache/pulsar/issues/16691,apache/pulsar,16691,PIP-192: New Pulsar Broker Load Balancer,state_after_restart
+https://github.com/apache/pulsar/issues/16802,apache/pulsar,16802,Repeated messages of shared dispatcher,duplicate_or_missing
+https://github.com/apache/pulsar/issues/17028,apache/pulsar,17028,Flaky-test: DelayedDeliveryTest.testDelayedDeliveryWithMultipleConcurrentReadEntries,duplicate_or_missing
+https://github.com/apache/pulsar/issues/17222,apache/pulsar,17222,Make the autoSkipNonRecoverableData can work for compacted topic,state_after_restart
+https://github.com/apache/pulsar/issues/17812,apache/pulsar,17812,[Bug][broker] cursor recover to earliest by mistake,duplicate_or_missing
+https://github.com/apache/pulsar/issues/180,apache/pulsar,180,Consumer not persisting Cursor,state_after_restart
+https://github.com/apache/pulsar/issues/18038,apache/pulsar,18038,[drafting]PIP-213: Add per-thread CPU usage metrics ,trigger_latency
+https://github.com/apache/pulsar/issues/18894,apache/pulsar,18894,[Bug] msgInCounter and msgOutCounter don't match,duplicate_or_missing
+https://github.com/apache/pulsar/issues/19210,apache/pulsar,19210,[Bug] BacklogQuota not being enforced when it should be,trigger_latency
+https://github.com/apache/pulsar/issues/19224,apache/pulsar,19224,PIP-241: TopicEventListener / topic events for the BrokerService,state_after_restart
+https://github.com/apache/pulsar/issues/19449,apache/pulsar,19449,[Bug] [Broker] restart broker and transactional consumers report errors continuously.,duplicate_or_missing
+https://github.com/apache/pulsar/issues/19457,apache/pulsar,19457,[Bug] Excessive logs regarding possible duplicate objects when using Producer in a concurrent way,duplicate_or_missing
+https://github.com/apache/pulsar/issues/19509,apache/pulsar,19509,[Bug] A large number of non-persistent messages are lost,duplicate_or_missing
+https://github.com/apache/pulsar/issues/19551,apache/pulsar,19551,[enhancement]Avoid consuming duplicated messages in geo-replication with ReplicateSubscriptionState enabled,duplicate_or_missing
+https://github.com/apache/pulsar/issues/19568,apache/pulsar,19568,[Bug] DeadLock risk of producer when resend messages in exception.,duplicate_or_missing
+https://github.com/apache/pulsar/issues/19579,apache/pulsar,19579,Protocol Handlers: close() should be an async operation,trigger_latency
+https://github.com/apache/pulsar/issues/19629,apache/pulsar,19629,[Bug] Throw exception though transaction committed successfully.,duplicate_or_missing
+https://github.com/apache/pulsar/issues/19729,apache/pulsar,19729,[Bug] DLQ topic no just-in-time subscription in topic stats subscriptions map,duplicate_or_missing
+https://github.com/apache/pulsar/issues/19780,apache/pulsar,19780,[feat] [perf] Support for transaction consistence test with PerformanceProducer.,duplicate_or_missing
+https://github.com/apache/pulsar/issues/19864,apache/pulsar,19864,PIP-260: Client consumer filter received messages,duplicate_or_missing
+https://github.com/apache/pulsar/issues/19966,apache/pulsar,19966,[Draft] PIP-262: A limitation for the max size of ack records to persistent,duplicate_or_missing
+https://github.com/apache/pulsar/issues/20099,apache/pulsar,20099,[Bug]  Delayed message delivery receive duplicate messages when unload topic,duplicate_or_missing;state_after_restart
+https://github.com/apache/pulsar/issues/20291,apache/pulsar,20291,PIP-251 Enhancing Transaction Buffer Stats and Introducing TransactionBufferInternalStats API,state_after_restart
+https://github.com/apache/pulsar/issues/20968,apache/pulsar,20968,[Bug] Brokers restart during read/writes causes data loss,duplicate_or_missing
+https://github.com/apache/pulsar/issues/21009,apache/pulsar,21009,[Bug] Pulsar Consumer receives same message more than once in SHARED subscription,duplicate_or_missing
+https://github.com/apache/pulsar/issues/21074,apache/pulsar,21074,[Bug] Topic unloading during Compaction leads to messages loss and messages redelivery loop,duplicate_or_missing
+https://github.com/apache/pulsar/issues/21556,apache/pulsar,21556,Flaky-test: ExtensibleLoadManagerImplTest.testGetMetrics,state_after_restart
+https://github.com/apache/pulsar/issues/2210,apache/pulsar,2210,PulsarSpout to use consumer.redeliverUnacknowledgedMessages() ?,duplicate_or_missing
+https://github.com/apache/pulsar/issues/22208,apache/pulsar,22208,[Bug] Messages lost if a multi-topics consumer does not receive all messages after seek,duplicate_or_missing
+https://github.com/apache/pulsar/issues/22529,apache/pulsar,22529,Consumer able to receive message which is not matching the regex pattern ,duplicate_or_missing
+https://github.com/apache/pulsar/issues/22709,apache/pulsar,22709,[Bug] Acknowledgements lost on bookies and brokers restart resulting in messages not being delivered,duplicate_or_missing
+https://github.com/apache/pulsar/issues/22716,apache/pulsar,22716,[Bug] Delayed Message cursor lost after topic unload,duplicate_or_missing
+https://github.com/apache/pulsar/issues/22795,apache/pulsar,22795,Duplicate message created using partitioned topic with flink,duplicate_or_missing
+https://github.com/apache/pulsar/issues/22866,apache/pulsar,22866,High GC pause cases high publish latency,trigger_latency
+https://github.com/apache/pulsar/issues/23056,apache/pulsar,23056,[Bug] Bundle unload can cause shared consumer receive duplicate messages,duplicate_or_missing
+https://github.com/apache/pulsar/issues/23063,apache/pulsar,23063,[BUG] Custom Java Sink Connector: Logging statement in 'close' method not executed on deletion or stop,duplicate_or_missing
+https://github.com/apache/pulsar/issues/23200,apache/pulsar,23200,[Bug] Key_Shared subscription could deliver messages late and nonContiguousDeletedMessagesRange could exceed managedLedgerMaxUnackedRangesToPersist,duplicate_or_missing;trigger_latency
+https://github.com/apache/pulsar/issues/23250,apache/pulsar,23250,"[Bug] Broker seeing high latency, high CPU and high GC Pauses",trigger_latency
+https://github.com/apache/pulsar/issues/23307,apache/pulsar,23307,[Bug] Message ordering isn't retained in Key_Shared AUTO_SPLIT mode in a rolling restart type of test scenario,duplicate_or_missing
+https://github.com/apache/pulsar/issues/23403,apache/pulsar,23403,Feature Request: Add option for isolated connections for Pulsar consumers and producers,trigger_latency
+https://github.com/apache/pulsar/issues/23436,apache/pulsar,23436,[Bug] Consumer receives duplicate messages even after acknowledging them.,duplicate_or_missing
+https://github.com/apache/pulsar/issues/23879,apache/pulsar,23879,"[Bug] pulsar-perf outputs values in nanos with values saying ""ms""",trigger_latency
+https://github.com/apache/pulsar/issues/23991,apache/pulsar,23991,Past Acknowledged messages are redelivered,duplicate_or_missing
+https://github.com/apache/pulsar/issues/24322,apache/pulsar,24322,[Bug] Duplicate metrics with same timestamp cause Prometheus ingestion errors,duplicate_or_missing
+https://github.com/apache/pulsar/issues/24335,apache/pulsar,24335,[Bug] Pulsar standalone cannot start after upgrade to 3.0.12 from 2.10.6,state_after_restart
+https://github.com/apache/pulsar/issues/24367,apache/pulsar,24367,[Bug] Synchronization using geo's namespace-level replicas Message lost,duplicate_or_missing
+https://github.com/apache/pulsar/issues/24380,apache/pulsar,24380,[Bug] Inconsistent markDeletePosition replication for geo-replicated shared subscriptions with delayed messages,duplicate_or_missing
+https://github.com/apache/pulsar/issues/24483,apache/pulsar,24483,[Bug] Message expiration affects connected consumer,duplicate_or_missing
+https://github.com/apache/pulsar/issues/24487,apache/pulsar,24487,[Bug]Bookie Auto-Crash During macOS Sleep When Running Pulsar via Docker,state_after_restart
+https://github.com/apache/pulsar/issues/24490,apache/pulsar,24490,[Bug] Perf regression: ~15% latency increase in e2e tests with shared subscriptions in Pulsar 4.0.x,trigger_latency
+https://github.com/apache/pulsar/issues/24584,apache/pulsar,24584,Suggest removing ZooKeeper and streamlining the architecture,trigger_latency
+https://github.com/apache/pulsar/issues/24600,apache/pulsar,24600,[Enhancement] Future optimization and defect fixing of the delayed message module,duplicate_or_missing
+https://github.com/apache/pulsar/issues/24926,apache/pulsar,24926,[Bug] Pulsar dispatchers don't consider Netty channel backpressure consistently and can lead to OOM or consumer stuck issues,trigger_latency
+https://github.com/apache/pulsar/issues/25041,apache/pulsar,25041,[Bug] update partition process is not reasonable since branch-3.0,duplicate_or_missing
+https://github.com/apache/pulsar/issues/25107,apache/pulsar,25107,[Bug] Transaction abort may cause duplicate message consumption,duplicate_or_missing
+https://github.com/apache/pulsar/issues/25145,apache/pulsar,25145,[Bug] Java consumer occasionally missing one message of a batched entry,duplicate_or_missing
+https://github.com/apache/pulsar/issues/25204,apache/pulsar,25204,[Bug] MultiTopicsConsumer still received message with older ConsumerEpoch after redeliverUnacknowledgeMessages(),duplicate_or_missing
+https://github.com/apache/pulsar/issues/25291,apache/pulsar,25291,[Bug] Consumer might not be able to consume messages after failover to a new cluster,duplicate_or_missing
+https://github.com/apache/pulsar/issues/25294,apache/pulsar,25294,[Bug] topic unavailable because topic policy cache loading reader is stuck,duplicate_or_missing
+https://github.com/apache/pulsar/issues/25540,apache/pulsar,25540,Add WARN log when cursor ack holes exceed managedLedgerMaxUnackedRangesToPersist,duplicate_or_missing
+https://github.com/apache/pulsar/issues/25617,apache/pulsar,25617,[Bug] NoSuchElementException in InMemoryDelayedDeliveryTracker.nextDeliveryTime broke message dispatching until broker was restarted,duplicate_or_missing
+https://github.com/apache/pulsar/issues/25861,apache/pulsar,25861,[Bug] Geo-replication V2 dedup watermark can be lost after target topic reload,duplicate_or_missing;state_after_restart
+https://github.com/apache/pulsar/issues/25881,apache/pulsar,25881,"[feature] Native support for AI agent ecosystem (MCP, agent runtime, agent communication)",state_after_restart
+https://github.com/apache/pulsar/issues/25954,apache/pulsar,25954,[Bug] Broker may accept duplicate messages after dedup recovery race,duplicate_or_missing;state_after_restart
+https://github.com/apache/pulsar/issues/25985,apache/pulsar,25985,[Bug] Cursor cannot persist individual deleted message state when using `managedLedgerPersistIndividualAckAsLongArray=true` and backlog is larger than 30M entries,state_after_restart
+https://github.com/apache/pulsar/issues/25997,apache/pulsar,25997,"[Bug][client] Regression in #25929: broker-assigned redirect URL is permanently pinned by ConnectionHandler, breaking lookup fallback on reconnect",state_after_restart
+https://github.com/apache/pulsar/issues/26027,apache/pulsar,26027,[improve][broker] Speed up PendingAcksMap ack tracking with primitive storage and 50%+ lower memory,trigger_latency
+https://github.com/apache/pulsar/issues/26074,apache/pulsar,26074,Silent message loss / permanently stuck backlog when producing into an empty head ledger that was fenced+CLOSED by BookKeeper auto-recovery,duplicate_or_missing
+https://github.com/apache/pulsar/issues/26113,apache/pulsar,26113,[Bug] Geo-replication can silently drop a message when a head-of-queue send failure rewinds the cursor after later pipelined messages already persisted,duplicate_or_missing
+https://github.com/apache/pulsar/issues/26125,apache/pulsar,26125,[bug][client] Consumer sends already-acknowledged messages to DLQ on final redelivery round,duplicate_or_missing
+https://github.com/apache/pulsar/issues/26457,apache/pulsar,26457,[Bug] Timed-out topic load future remains cached and prevents retry,state_after_restart
+https://github.com/apache/pulsar/issues/26475,apache/pulsar,26475,[Bug] Persisted batch ACK indexes are not restored from MetadataStore,state_after_restart
+https://github.com/apache/pulsar/issues/26498,apache/pulsar,26498,[Bug] Partial batch ACKs are not scheduled for persistence when individual-delete ranges are empty,duplicate_or_missing;state_after_restart
+https://github.com/apache/pulsar/issues/26582,apache/pulsar,26582,[Bug] initialize-transaction-coordinator-metadata hangs indefinitely on ZK ConnectionLoss due to non-daemon executor thread leak in ZKMetadataStore constructor,state_after_restart;trigger_latency
+https://github.com/apache/pulsar/issues/26688,apache/pulsar,26688,"[Bug] in chunk message consumer, pendingChunkedMessageCount is not synced with count of entries present in chunkedMessagesMap",duplicate_or_missing
+https://github.com/apache/pulsar/issues/26860,apache/pulsar,26860,"[Bug][meta] SessionReestablished is lost when recreating ZKMetadataStore's persistent watch fails, so the broker never revalidates its locks",duplicate_or_missing;state_after_restart
+https://github.com/apache/pulsar/issues/26865,apache/pulsar,26865,[Bug] A broker without its metadata session holds its producers after another broker has taken over and fenced its topics,duplicate_or_missing
+https://github.com/apache/pulsar/issues/26924,apache/pulsar,26924,Preserve non-durable cursor ownership during deferred cleanup,state_after_restart
+https://github.com/apache/pulsar/issues/27016,apache/pulsar,27016,[Bug][client] Multi-topic consumer with a message listener loses flow permits when redelivery clears its incoming queue,duplicate_or_missing
+https://github.com/apache/pulsar/issues/27047,apache/pulsar,27047,[Bug] Unloading a topic while a cursor switches to a new cursor ledger loses the cursor's acks,duplicate_or_missing
+https://github.com/apache/pulsar/issues/27071,apache/pulsar,27071,[Bug][client] Pooled buffers leak when duplicate batch messages are filtered,duplicate_or_missing
+https://github.com/apache/pulsar/issues/27075,apache/pulsar,27075,[Bug] Java client can omit a batch-index ACK when acknowledgment races with flush,duplicate_or_missing
+https://github.com/apache/pulsar/issues/27088,apache/pulsar,27088,[Bug] LongBitmap range contains returns true for a missing value across a container boundary,duplicate_or_missing
+https://github.com/apache/pulsar/issues/27089,apache/pulsar,27089,[Bug] LongBitmap.previousAbsentValue throws AssertionError when the sentinel aliases MAX_UINT32,duplicate_or_missing
+https://github.com/apache/pulsar/issues/27668,apache/pulsar,27668,[Bug] Individual ACKs racing with a durable cursor reset can overwrite its checkpoint or lose their callback,state_after_restart
+https://github.com/apache/pulsar/issues/27710,apache/pulsar,27710,[improve][broker] Leftover per-segment cursors from a failed scalable-topic deleteSubscription keep sealed segments from being garbage collected,duplicate_or_missing
+https://github.com/apache/pulsar/issues/27714,apache/pulsar,27714,[improve][client] Remove a batch from the unacked-message tracker when discarding its corrupted tail acks the whole entry,duplicate_or_missing
+https://github.com/apache/pulsar/issues/27793,apache/pulsar,27793,"[Bug][broker] A time-based deduplication snapshot can cover an entry whose sequence id is not recorded, so a resent message is not detected after recovery",duplicate_or_missing
+https://github.com/apache/pulsar/issues/27828,apache/pulsar,27828,[Bug][ml] Acked entry replays after close when cursor-ledger verification read fails,state_after_restart
+https://github.com/apache/pulsar/issues/27831,apache/pulsar,27831,[Bug] Client logs ERROR for ServiceNotReady lookup responses that a graceful broker rollout routinely produces,duplicate_or_missing
+https://github.com/apache/pulsar/issues/2962,apache/pulsar,2962,Geo Replication and consumer failover,duplicate_or_missing
+https://github.com/apache/pulsar/issues/2964,apache/pulsar,2964,Allow subscriber to access cursor admin-api ,state_after_restart
+https://github.com/apache/pulsar/issues/308,apache/pulsar,308,Problems when ZK Leader shuts down,duplicate_or_missing
+https://github.com/apache/pulsar/issues/3208,apache/pulsar,3208,Is state shared by function instances?,state_after_restart
+https://github.com/apache/pulsar/issues/3213,apache/pulsar,3213,document co-run zookeeper and bookie on same machine,trigger_latency
+https://github.com/apache/pulsar/issues/324,apache/pulsar,324,high publish latency of Pulsar on HDD,trigger_latency
+https://github.com/apache/pulsar/issues/3279,apache/pulsar,3279,Error while recovering ledger when send messages by producer,state_after_restart
+https://github.com/apache/pulsar/issues/3280,apache/pulsar,3280,[Feature Request] Control the network bandwidth of the broker,trigger_latency
+https://github.com/apache/pulsar/issues/3388,apache/pulsar,3388,[Go Client] - Add ability to send an atomic batch,duplicate_or_missing
+https://github.com/apache/pulsar/issues/342,apache/pulsar,342,Broker change dynamic configuration based on ZK latency to reduce zk-load,trigger_latency
+https://github.com/apache/pulsar/issues/3425,apache/pulsar,3425,Possible message loss when peer-cluster names changed into replication-clusters,duplicate_or_missing
+https://github.com/apache/pulsar/issues/3985,apache/pulsar,3985,Publish rate limiting for topic,trigger_latency
+https://github.com/apache/pulsar/issues/4221,apache/pulsar,4221,State change feed  ,state_after_restart
+https://github.com/apache/pulsar/issues/4501,apache/pulsar,4501,Pulsar functions should be able to return none and multiple values,state_after_restart
+https://github.com/apache/pulsar/issues/4593,apache/pulsar,4593,"[Start Standalone Error] In the case of wifi connection, /bin/pulsar standalone is not working properly",state_after_restart
+https://github.com/apache/pulsar/issues/4599,apache/pulsar,4599,Errors with empty ledgers,state_after_restart
+https://github.com/apache/pulsar/issues/4940,apache/pulsar,4940,Serialization and Deserialization for MultiMessageIdImpl,state_after_restart
+https://github.com/apache/pulsar/issues/5128,apache/pulsar,5128,Bookie : provide option to skip adding entry to journal ,trigger_latency
+https://github.com/apache/pulsar/issues/5138,apache/pulsar,5138,[Go Function API] Ability to store state,state_after_restart
+https://github.com/apache/pulsar/issues/5157,apache/pulsar,5157,[docs] How does --processing-guarantees affect source connectors?,duplicate_or_missing
+https://github.com/apache/pulsar/issues/5218,apache/pulsar,5218,Enabling Deduplication may drop messages,duplicate_or_missing
+https://github.com/apache/pulsar/issues/5235,apache/pulsar,5235,lost message when not ack in partitioned topics in go client,duplicate_or_missing
+https://github.com/apache/pulsar/issues/5274,apache/pulsar,5274,geo replicated subscribers,duplicate_or_missing
+https://github.com/apache/pulsar/issues/5311,apache/pulsar,5311,Mysterious random errorless failures of functions and sinks - only resolved by restarting brokers,state_after_restart
+https://github.com/apache/pulsar/issues/5373,apache/pulsar,5373,Pulsar Standalone is shutdown before complete starting,state_after_restart
+https://github.com/apache/pulsar/issues/5537,apache/pulsar,5537,Reader method to locate message ID by event time,state_after_restart
+https://github.com/apache/pulsar/issues/5539,apache/pulsar,5539,Bulk admin operations for function state,state_after_restart
+https://github.com/apache/pulsar/issues/5543,apache/pulsar,5543,"Is this normal？The ""msgBacklog"" is ""-2"".",duplicate_or_missing
+https://github.com/apache/pulsar/issues/58,apache/pulsar,58,Possible Message Loss,duplicate_or_missing
+https://github.com/apache/pulsar/issues/5813,apache/pulsar,5813,version 2.4.2 doesn't support bookkeeper 4.10.0？pulsar can NOT startup successfully based on BK 4.10.0,state_after_restart
+https://github.com/apache/pulsar/issues/5819,apache/pulsar,5819,[discussion] Pulsar release 2.6.0,duplicate_or_missing
+https://github.com/apache/pulsar/issues/5969,apache/pulsar,5969,Acked messages unexpectedly redelivered when others are negatively acked,duplicate_or_missing
+https://github.com/apache/pulsar/issues/6161,apache/pulsar,6161,Cloning subscriptions,duplicate_or_missing;state_after_restart
+https://github.com/apache/pulsar/issues/6175,apache/pulsar,6175,Strange CPU usage in standalone using Docker,state_after_restart
+https://github.com/apache/pulsar/issues/6215,apache/pulsar,6215,[Python Function] localrun deployment cannot store state ,state_after_restart
+https://github.com/apache/pulsar/issues/6273,apache/pulsar,6273,Deduplication fails when the batch message contains duplicate message and valid message,duplicate_or_missing
+https://github.com/apache/pulsar/issues/6403,apache/pulsar,6403,"when send a delayed message, there is a case pull duplicate messages",duplicate_or_missing
+https://github.com/apache/pulsar/issues/6505,apache/pulsar,6505,Broker fails to load topic and not able to recover data-ledger,state_after_restart
+https://github.com/apache/pulsar/issues/6526,apache/pulsar,6526,Allow topic compaction to discard messages with duplicate key,duplicate_or_missing
+https://github.com/apache/pulsar/issues/6531,apache/pulsar,6531,Add subscriptionPosition as a parameter on function creation,duplicate_or_missing
+https://github.com/apache/pulsar/issues/6693,apache/pulsar,6693,  Active-active and no data loss. Is it possible?,duplicate_or_missing;state_after_restart
+https://github.com/apache/pulsar/issues/6731,apache/pulsar,6731,Failing to acknowledge messages during pulsar reconnection ,duplicate_or_missing
+https://github.com/apache/pulsar/issues/6815,apache/pulsar,6815,Geo repeated consumption,duplicate_or_missing
+https://github.com/apache/pulsar/issues/6932,apache/pulsar,6932,Potential Deadlock in JavaInstanceRunnable class,state_after_restart
+https://github.com/apache/pulsar/issues/6960,apache/pulsar,6960,Duplicated messages are sent to dead letter topic,duplicate_or_missing
+https://github.com/apache/pulsar/issues/7157,apache/pulsar,7157,Messages lost with new topic and regex subscription,duplicate_or_missing
+https://github.com/apache/pulsar/issues/742,apache/pulsar,742,Avoid huge backlog on topic reloading: due to large gap between markDelete-offset and read-position of cursor.,duplicate_or_missing
+https://github.com/apache/pulsar/issues/7460,apache/pulsar,7460,Using 2.6.0 client with 2.5 cluster or older will lead to data loss for batched messages on redelivery,duplicate_or_missing
+https://github.com/apache/pulsar/issues/749,apache/pulsar,749,Message duplication can occur when cursor is reset,duplicate_or_missing
+https://github.com/apache/pulsar/issues/7538,apache/pulsar,7538,[Question] How to generate sequenceId for commit marker in partition topic,duplicate_or_missing
+https://github.com/apache/pulsar/issues/755,apache/pulsar,755,Possible message loss on redelivery,duplicate_or_missing
+https://github.com/apache/pulsar/issues/7554,apache/pulsar,7554,Messages that have already been acked are redelivered when upgrading Pulsar version,duplicate_or_missing
+https://github.com/apache/pulsar/issues/7626,apache/pulsar,7626,Acknowledging list of messages in Pulsar consumer java client,duplicate_or_missing
+https://github.com/apache/pulsar/issues/7683,apache/pulsar,7683,Batch acknowledge can lead to message being never acknowledged (until consumer restart),duplicate_or_missing
+https://github.com/apache/pulsar/issues/7982,apache/pulsar,7982,Call to create state table blocks inside the JavaInstanceRunnable class,state_after_restart
+https://github.com/apache/pulsar/issues/8040,apache/pulsar,8040,Unable to use state store in LocalRunner,state_after_restart
+https://github.com/apache/pulsar/issues/8184,apache/pulsar,8184,Backlog Quota exceeded - didn't auto-resolve,state_after_restart
+https://github.com/apache/pulsar/issues/8237,apache/pulsar,8237,Support taking de-duplication snapshots based on time,duplicate_or_missing
+https://github.com/apache/pulsar/issues/8752,apache/pulsar,8752,Can't deploy Stateful Pulsar Functions,state_after_restart
+https://github.com/apache/pulsar/issues/8846,apache/pulsar,8846,[Pulsar Client Cpp] memory leak when receive async,duplicate_or_missing
+https://github.com/apache/pulsar/issues/9007,apache/pulsar,9007,How to resolve BK Error while recovering ledger,state_after_restart
+https://github.com/apache/pulsar/issues/9015,apache/pulsar,9015, set-retention is error,trigger_latency
+https://github.com/apache/pulsar/issues/9078,apache/pulsar,9078,pulsar stat : how to get consumer total lag ?,trigger_latency
+https://github.com/apache/pulsar/issues/9288,apache/pulsar,9288,Consumer getting stuck when Qw bookies down though publisher continued to write to other available bookies,duplicate_or_missing
+https://github.com/apache/pulsar/issues/9317,apache/pulsar,9317,pulsar c++ topic compaction with message key does not seem to work,state_after_restart
+https://github.com/apache/pulsar/issues/946,apache/pulsar,946,Message duplication on PartitionedConsumer redelivery,duplicate_or_missing
+https://github.com/apache/pulsar/issues/9796,apache/pulsar,9796,Segment fault occur while test the example of asyn producer using c++,duplicate_or_missing
+https://github.com/apache/pulsar/issues/981,apache/pulsar,981,Cannot connect to a topic because of ManagedLedgerException,state_after_restart
+https://github.com/bytewax/bytewax/issues/104,bytewax/bytewax,104,Stateful input sources,state_after_restart
+https://github.com/bytewax/bytewax/issues/138,bytewax/bytewax,138,Scheduled awake times should be part of recovery state,state_after_restart
+https://github.com/bytewax/bytewax/issues/170,bytewax/bytewax,170,[FEATURE] Apache Pulsar Connector,state_after_restart
+https://github.com/bytewax/bytewax/issues/177,bytewax/bytewax,177,[FEATURE] Support stream/table joins,state_after_restart
+https://github.com/bytewax/bytewax/issues/181,bytewax/bytewax,181,Recovery state will be incorrect if any worker crashes during the initial epoch,state_after_restart
+https://github.com/bytewax/bytewax/issues/215,bytewax/bytewax,215,Include `additional_properties` option for KafkaRecoveryConfig ,state_after_restart
+https://github.com/bytewax/bytewax/issues/229,bytewax/bytewax,229,Enable at-least-once delivery for ACK-based input sources via GC callback,state_after_restart
+https://github.com/bytewax/bytewax/issues/284,bytewax/bytewax,284,[FEATURE] non time-based windows / epochs,state_after_restart
+https://github.com/bytewax/bytewax/issues/379,bytewax/bytewax,379,Provide worker count and worker index in list_parts of FixedPartitionedSource,state_after_restart
+https://github.com/bytewax/bytewax/issues/427,bytewax/bytewax,427,Inconsistent SessionWindow output,state_after_restart
+https://github.com/bytewax/bytewax/issues/522,bytewax/bytewax,522,[KafkaSink] Producer Crashing due to buffer full,duplicate_or_missing
+https://github.com/bytewax/bytewax/issues/560,bytewax/bytewax,560,State of the project?,state_after_restart;trigger_latency
+https://github.com/bytewax/bytewax/issues/86,bytewax/bytewax,86,Multi-worker stateful dataflow crash recovery,state_after_restart
+https://github.com/confluentinc/confluent-kafka-go/issues/1000,confluentinc/confluent-kafka-go,1000,consumer_lag diverges from committed offset on Broker,trigger_latency
+https://github.com/confluentinc/confluent-kafka-go/issues/102,confluentinc/confluent-kafka-go,102,Channel producer appears to have a very high latency,trigger_latency
+https://github.com/confluentinc/confluent-kafka-go/issues/1138,confluentinc/confluent-kafka-go,1138,admin.AlterConsumerGroupOffsets not working for existing consumer group with multiple topics,trigger_latency
+https://github.com/confluentinc/confluent-kafka-go/issues/1179,confluentinc/confluent-kafka-go,1179,Automatic offset commit led to the loss of some messages,duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-go/issues/1252,confluentinc/confluent-kafka-go,1252,Duplicate messages consumed during rebalancing,duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-go/issues/1260,confluentinc/confluent-kafka-go,1260,Segmentation violation Error with confluent kafka GO sdk v2,trigger_latency
+https://github.com/confluentinc/confluent-kafka-go/issues/1310,confluentinc/confluent-kafka-go,1310,[Knowledge gathering question] Best practices to set up Producer clients for multiple topics,trigger_latency
+https://github.com/confluentinc/confluent-kafka-go/issues/1319,confluentinc/confluent-kafka-go,1319,[Question] The best way to efficiently produce messages while ensuring their order,duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-go/issues/1350,confluentinc/confluent-kafka-go,1350,Frequent broker disconnection [DUPLICATED],trigger_latency
+https://github.com/confluentinc/confluent-kafka-go/issues/1351,confluentinc/confluent-kafka-go,1351,Frequent consumer disconnection with broker,trigger_latency
+https://github.com/confluentinc/confluent-kafka-go/issues/1391,confluentinc/confluent-kafka-go,1391,Feature Request: Expose Consumer Partition Lag Metrics (Similar to Java `KafkaConsumer.partitionLag`),trigger_latency
+https://github.com/confluentinc/confluent-kafka-go/issues/1454,confluentinc/confluent-kafka-go,1454,Question: Parallel polling and multiple consumers with confluent-kafka-go v2,trigger_latency
+https://github.com/confluentinc/confluent-kafka-go/issues/169,confluentinc/confluent-kafka-go,169,Kafka consumer lags always,trigger_latency
+https://github.com/confluentinc/confluent-kafka-go/issues/186,confluentinc/confluent-kafka-go,186,Consumer options `external.internal.topics` breaks consumer.SubscribeTopics(),trigger_latency
+https://github.com/confluentinc/confluent-kafka-go/issues/201,confluentinc/confluent-kafka-go,201,"How to get the ""lag"" of a consumer in its current group?",trigger_latency
+https://github.com/confluentinc/confluent-kafka-go/issues/203,confluentinc/confluent-kafka-go,203,Crash on message retry enqueue,trigger_latency
+https://github.com/confluentinc/confluent-kafka-go/issues/209,confluentinc/confluent-kafka-go,209,Partition offset rewinds during rebalances,trigger_latency
+https://github.com/confluentinc/confluent-kafka-go/issues/214,confluentinc/confluent-kafka-go,214,General performance figures and optimisations,trigger_latency
+https://github.com/confluentinc/confluent-kafka-go/issues/233,confluentinc/confluent-kafka-go,233,not remove lag in topic,trigger_latency
+https://github.com/confluentinc/confluent-kafka-go/issues/235,confluentinc/confluent-kafka-go,235,Kafka producer unexpected behaviour,duplicate_or_missing;trigger_latency
+https://github.com/confluentinc/confluent-kafka-go/issues/238,confluentinc/confluent-kafka-go,238,Idempotent Producer support,duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-go/issues/252,confluentinc/confluent-kafka-go,252,Get last produced message from Kafka,trigger_latency
+https://github.com/confluentinc/confluent-kafka-go/issues/256,confluentinc/confluent-kafka-go,256,Consumer Channels Breaks At-Least-Once Semantics,duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-go/issues/264,confluentinc/confluent-kafka-go,264,Moving offset without commit,trigger_latency
+https://github.com/confluentinc/confluent-kafka-go/issues/269,confluentinc/confluent-kafka-go,269,Message duplicated,duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-go/issues/359,confluentinc/confluent-kafka-go,359,Auto offset reset policy not working,trigger_latency
+https://github.com/confluentinc/confluent-kafka-go/issues/37,confluentinc/confluent-kafka-go,37,Always getting -1001 for topicPartition offset value,trigger_latency
+https://github.com/confluentinc/confluent-kafka-go/issues/377,confluentinc/confluent-kafka-go,377,Producer stops publishing messages after a few hours,duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-go/issues/381,confluentinc/confluent-kafka-go,381,lose messages when consumer reconnect,duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-go/issues/500,confluentinc/confluent-kafka-go,500,"""fetch.min.bytes"" not respected",trigger_latency
+https://github.com/confluentinc/confluent-kafka-go/issues/511,confluentinc/confluent-kafka-go,511,Programmatically Resetting Offset Not Committing,trigger_latency
+https://github.com/confluentinc/confluent-kafka-go/issues/512,confluentinc/confluent-kafka-go,512,Kafka stream,state_after_restart
+https://github.com/confluentinc/confluent-kafka-go/issues/575,confluentinc/confluent-kafka-go,575,Memory leak? Or doing something wrong?,trigger_latency
+https://github.com/confluentinc/confluent-kafka-go/issues/602,confluentinc/confluent-kafka-go,602,How to get the lag for a given topic and partition without consuming the partition?,trigger_latency
+https://github.com/confluentinc/confluent-kafka-go/issues/623,confluentinc/confluent-kafka-go,623,Kafka client not able to consume after OffsetFetchRequest times out,state_after_restart
+https://github.com/confluentinc/confluent-kafka-go/issues/667,confluentinc/confluent-kafka-go,667,Question: Delivery reports guarantees after a fatal error (clarification needs),duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-go/issues/690,confluentinc/confluent-kafka-go,690,How can I get the current lag of a consumer,trigger_latency
+https://github.com/confluentinc/confluent-kafka-go/issues/748,confluentinc/confluent-kafka-go,748,offset reset (at offset 1111) to BEGINNING: fetch failed due to requested offset not available on the broker: Broker: Offset out of range,trigger_latency
+https://github.com/confluentinc/confluent-kafka-go/issues/830,confluentinc/confluent-kafka-go,830,Local: Fatal error - For Messages Sent From Idempotent  Producer,duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-go/issues/886,confluentinc/confluent-kafka-go,886,rebalanceCb example [enhancement],state_after_restart
+https://github.com/confluentinc/confluent-kafka-go/issues/888,confluentinc/confluent-kafka-go,888,Consumer.Seek or Consumer.Assign having issues,duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-go/issues/899,confluentinc/confluent-kafka-go,899,Committing Offsets in consumption,trigger_latency
+https://github.com/confluentinc/confluent-kafka-go/issues/921,confluentinc/confluent-kafka-go,921,acked data loss when brokers are unstable,duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-go/issues/977,confluentinc/confluent-kafka-go,977,the LAG of consumer group  periodic fluctuations of rise and fall ?,trigger_latency
+https://github.com/confluentinc/confluent-kafka-go/issues/995,confluentinc/confluent-kafka-go,995,Need api info to get a lag of a topic,trigger_latency
+https://github.com/confluentinc/confluent-kafka-javascript/issues/195,confluentinc/confluent-kafka-javascript,195,🔥 Critical Performance Issue: partitionsConsumedConcurrently > 1 Causes CPU Overload Without Consumer Lag,trigger_latency
+https://github.com/confluentinc/confluent-kafka-javascript/issues/208,confluentinc/confluent-kafka-javascript,208,"Incompatibility between KafkaJS and Confluent ""round robin"" partition assigment",duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-javascript/issues/262,confluentinc/confluent-kafka-javascript,262,`KafkaConsumer.consume()` Timeout Not Respected,trigger_latency
+https://github.com/confluentinc/confluent-kafka-javascript/issues/476,confluentinc/confluent-kafka-javascript,476,Consumer silently stops consuming — race conditions in #nonEmpty and #fetchInProgress signals,trigger_latency
+https://github.com/confluentinc/confluent-kafka-javascript/issues/489,confluentinc/confluent-kafka-javascript,489,"Typescript: `FetchOffsetsPartition.error` runtime/type mismatch — populated as `null`, declared as `LibrdKafkaError | undefined`",trigger_latency
+https://github.com/confluentinc/confluent-kafka-javascript/issues/497,confluentinc/confluent-kafka-javascript,497,eachBatch: fatal/unrecoverable consumer errors (e.g. ERR__STATE) are swallowed — consumer wedges silently with no crash event or run() rejection,state_after_restart
+https://github.com/confluentinc/confluent-kafka-javascript/issues/517,confluentinc/confluent-kafka-javascript,517,KafkaJS compat: pause() on an eachBatch consumer permanently loses prefetched messages (consumption wedges),duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-javascript/issues/528,confluentinc/confluent-kafka-javascript,528,"eachBatch: cache expiration discards already-fetched, undelivered records and skips the position rewind → silent message loss",duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-python/issues/102,confluentinc/confluent-kafka-python,102,"produce() raises KafkaError{code=_UNKNOWN_TOPIC,val=-188,str=""Unable to produce message: Local: Unknown topic""}",duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-python/issues/104,confluentinc/confluent-kafka-python,104,We've experiencied a few messages lost,duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-python/issues/1045,confluentinc/confluent-kafka-python,1045,How can i get the subscription relationship between consumer groups and topics? ,trigger_latency
+https://github.com/confluentinc/confluent-kafka-python/issues/1069,confluentinc/confluent-kafka-python,1069,"Consumer starts from the wrong offset, going back in time",trigger_latency
+https://github.com/confluentinc/confluent-kafka-python/issues/1102,confluentinc/confluent-kafka-python,1102,(Benchmark) High throughput but high latency,trigger_latency
+https://github.com/confluentinc/confluent-kafka-python/issues/118,confluentinc/confluent-kafka-python,118,KafkaConsumer and current positions,duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-python/issues/1188,confluentinc/confluent-kafka-python,1188,"How can I assure if the client fails, the produced messages are not lost?",duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-python/issues/1196,confluentinc/confluent-kafka-python,1196,Lost of acknowledgement of messages,duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-python/issues/1224,confluentinc/confluent-kafka-python,1224,Producer queue not getting emptied,duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-python/issues/1270,confluentinc/confluent-kafka-python,1270,Use function consume  lost message after call seek,duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-python/issues/1330,confluentinc/confluent-kafka-python,1330,consumer  heartbeat error response in state up,trigger_latency
+https://github.com/confluentinc/confluent-kafka-python/issues/139,confluentinc/confluent-kafka-python,139,confluent-kafka-python resiliency to network errors,duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-python/issues/144,confluentinc/confluent-kafka-python,144,monitor congestion on brokers with stats_cb/position/commited?,trigger_latency
+https://github.com/confluentinc/confluent-kafka-python/issues/1464,confluentinc/confluent-kafka-python,1464,Losing Kafka old messages,duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-python/issues/1477,confluentinc/confluent-kafka-python,1477,Consumer not consuming from all assigned partitions,trigger_latency
+https://github.com/confluentinc/confluent-kafka-python/issues/1568,confluentinc/confluent-kafka-python,1568,Consumer lag increasing issue on `2.1.0` and `2.1.1` versions,state_after_restart;trigger_latency
+https://github.com/confluentinc/confluent-kafka-python/issues/1577,confluentinc/confluent-kafka-python,1577,Consumer offset resets to BEGINNING on SSL errors on 2.1.0 and 2.1.1 versions,trigger_latency
+https://github.com/confluentinc/confluent-kafka-python/issues/159,confluentinc/confluent-kafka-python,159,Do you know if this library is appropriate to use for sending across regions?,duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-python/issues/16,confluentinc/confluent-kafka-python,16,BufferError [Local] Queue full for producer even after changing librdkafka config,duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-python/issues/1719,confluentinc/confluent-kafka-python,1719,Missing log messages when closing the program,duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-python/issues/1793,confluentinc/confluent-kafka-python,1793,When consumer is paused check if it's paused,state_after_restart
+https://github.com/confluentinc/confluent-kafka-python/issues/187,confluentinc/confluent-kafka-python,187,"Topic with 2 partitions, using a single consumer not getting all messages",trigger_latency
+https://github.com/confluentinc/confluent-kafka-python/issues/1936,confluentinc/confluent-kafka-python,1936,"handshake failed with brokers, broker certificate could not be verified,",state_after_restart
+https://github.com/confluentinc/confluent-kafka-python/issues/1947,confluentinc/confluent-kafka-python,1947,list_consumer_group_offsets_request support multiple consumer groups,trigger_latency
+https://github.com/confluentinc/confluent-kafka-python/issues/208,confluentinc/confluent-kafka-python,208,"after Consumer group  is rebalancing, all consumers can't get new msg",trigger_latency
+https://github.com/confluentinc/confluent-kafka-python/issues/2205,confluentinc/confluent-kafka-python,2205,v2.13.0 - Consumer '.consume()' method does not respect the 'num_messages' and 'timeout' parameters,trigger_latency
+https://github.com/confluentinc/confluent-kafka-python/issues/224,confluentinc/confluent-kafka-python,224,Unable to start from beginning of topic using on_assign hook,trigger_latency
+https://github.com/confluentinc/confluent-kafka-python/issues/235,confluentinc/confluent-kafka-python,235,Producer.produce() lost message when the 100001 invoke ,duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-python/issues/269,confluentinc/confluent-kafka-python,269,Lookup consumer lag,trigger_latency
+https://github.com/confluentinc/confluent-kafka-python/issues/278,confluentinc/confluent-kafka-python,278,Lost messages via None returned by Consumer.poll(),duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-python/issues/291,confluentinc/confluent-kafka-python,291,Consumer Keeps Resets to -1001 and difference between topic offset and consumer offset?,trigger_latency
+https://github.com/confluentinc/confluent-kafka-python/issues/311,confluentinc/confluent-kafka-python,311,Producer Kafka errors and exceptions,duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-python/issues/338,confluentinc/confluent-kafka-python,338,consumer can't fetch data due to assign not work,trigger_latency
+https://github.com/confluentinc/confluent-kafka-python/issues/341,confluentinc/confluent-kafka-python,341,Messages loss when full local queue ?,duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-python/issues/395,confluentinc/confluent-kafka-python,395,Process assignment events without consuming messages,trigger_latency
+https://github.com/confluentinc/confluent-kafka-python/issues/416,confluentinc/confluent-kafka-python,416,consumer_lag statistic does not reset after rebalance operation,trigger_latency
+https://github.com/confluentinc/confluent-kafka-python/issues/507,confluentinc/confluent-kafka-python,507,flush() does not work in sync way,duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-python/issues/519,confluentinc/confluent-kafka-python,519,confluent_kafka.avro.error.ClientError: Unable to register schema. Error code:503,state_after_restart
+https://github.com/confluentinc/confluent-kafka-python/issues/526,confluentinc/confluent-kafka-python,526,Publisher keeps retrying even after delivering failure report?,duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-python/issues/532,confluentinc/confluent-kafka-python,532,Broker connection timeout,trigger_latency
+https://github.com/confluentinc/confluent-kafka-python/issues/552,confluentinc/confluent-kafka-python,552,Application maximum poll interval (300000ms) exceeded by 88msApplication maximum poll interval (300000ms) exceeded by 88ms,trigger_latency
+https://github.com/confluentinc/confluent-kafka-python/issues/58,confluentinc/confluent-kafka-python,58,Finalization kills flush,duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-python/issues/651,confluentinc/confluent-kafka-python,651,Can't find end offset / Offset won't committed by producer,state_after_restart
+https://github.com/confluentinc/confluent-kafka-python/issues/654,confluentinc/confluent-kafka-python,654,How to handle fatal errors from idempotent producer,duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-python/issues/665,confluentinc/confluent-kafka-python,665,AvroConsumer consume batch deserialize,duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-python/issues/670,confluentinc/confluent-kafka-python,670,How to capture record-lag-max metric   for consumer?,trigger_latency
+https://github.com/confluentinc/confluent-kafka-python/issues/693,confluentinc/confluent-kafka-python,693,Consumer restart is ignoring previous manual reset offset,duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-python/issues/712,confluentinc/confluent-kafka-python,712,Consumer Stats Data Inconsistent,trigger_latency
+https://github.com/confluentinc/confluent-kafka-python/issues/759,confluentinc/confluent-kafka-python,759,Memory Issue when consumer backlog is high,trigger_latency
+https://github.com/confluentinc/confluent-kafka-python/issues/794,confluentinc/confluent-kafka-python,794,"stats_cb values for Topic->Partitions is always 0, or -1 or -1001. Trying to get consumer_lag",trigger_latency
+https://github.com/confluentinc/confluent-kafka-python/issues/796,confluentinc/confluent-kafka-python,796,Consume continues reading messages when enable.auto.commit=false and manual commits are not done,duplicate_or_missing
+https://github.com/confluentinc/confluent-kafka-python/issues/817,confluentinc/confluent-kafka-python,817,Consumer lag always by one in every partition,trigger_latency
+https://github.com/confluentinc/confluent-kafka-python/issues/823,confluentinc/confluent-kafka-python,823,fetch.max.bytes does not work as advertised,trigger_latency
+https://github.com/confluentinc/confluent-kafka-python/issues/904,confluentinc/confluent-kafka-python,904,Get count of pending messages in kafka topic overall or per each partition,trigger_latency
+https://github.com/confluentinc/confluent-kafka-python/issues/917,confluentinc/confluent-kafka-python,917,Assignement Rebalance,trigger_latency
+https://github.com/confluentinc/confluent-kafka-python/issues/970,confluentinc/confluent-kafka-python,970,Consumer.consume() stops returning messages,trigger_latency
+https://github.com/confluentinc/confluent-kafka-python/issues/996,confluentinc/confluent-kafka-python,996,Producer error_cb didn't triggered by Connection refused,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/1032,confluentinc/librdkafka,1032,"Multiple producers, one producer per topic, each with different reliability, performance",duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/1034,confluentinc/librdkafka,1034,Kafka Producer issue,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/1064,confluentinc/librdkafka,1064,"Messages ""stuck"" in queue for 5 minutes after metadata timing out, and then they are dropped",duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/1067,confluentinc/librdkafka,1067,Windows Kafka Performance issue ,duplicate_or_missing;trigger_latency
+https://github.com/confluentinc/librdkafka/issues/1076,confluentinc/librdkafka,1076,consumer msgs lost when connection down,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/1101,confluentinc/librdkafka,1101,All broker connections are down false positive,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/1112,confluentinc/librdkafka,1112,"consumer_lag uses fetch offset, not app offset - incorrect calculation",trigger_latency
+https://github.com/confluentinc/librdkafka/issues/1122,confluentinc/librdkafka,1122,Question: which message does a replacement consumer pick up from?,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/1128,confluentinc/librdkafka,1128,some messages are lost while shipping large amount of data in one batch to rdkafka in RHOS,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/1131,confluentinc/librdkafka,1131,unable to understand how callback function works in librdkafka,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/1206,confluentinc/librdkafka,1206,Recurring SSL disconnect errors,state_after_restart
+https://github.com/confluentinc/librdkafka/issues/1210,confluentinc/librdkafka,1210,group ID,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/1213,confluentinc/librdkafka,1213,Any possibility if few of the Kafka Produced Messages get lost and does not gets consumed...,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/1217,confluentinc/librdkafka,1217,message seems consume unnormal,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/1237,confluentinc/librdkafka,1237,How to balance the load among partitions?,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/1248,confluentinc/librdkafka,1248,When will there be support for Kafka Streams?,state_after_restart
+https://github.com/confluentinc/librdkafka/issues/1307,confluentinc/librdkafka,1307,Pausing consumption resets offsets,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/1365,confluentinc/librdkafka,1365,Question : what happens if with pending callbacks if RdKafka::Producer is deleted,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/1395,confluentinc/librdkafka,1395,Consumer not consuming multiple partitions at the same speed,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/1397,confluentinc/librdkafka,1397,Producer thread stuck in infinite loop,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/1432,confluentinc/librdkafka,1432,Produced messages get stuck in rkb_retrybufs until `Local: Message timed out`,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/1444,confluentinc/librdkafka,1444,"One broker out of 3 down, producers not able to send message",duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/1487,confluentinc/librdkafka,1487,Messages lost when a broker is down,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/1488,confluentinc/librdkafka,1488,wrong offset when using auto_offset_reset= smallest,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/1549,confluentinc/librdkafka,1549,librdkafka producer main thread send messages to background threads issue when brokers  down ,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/1558,confluentinc/librdkafka,1558,On topic data loss offsets are not committed properly,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/1565,confluentinc/librdkafka,1565,Spikes in RTT of a consumer,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/1599,confluentinc/librdkafka,1599,librdkafka not handling broker-based offsets correctly,state_after_restart
+https://github.com/confluentinc/librdkafka/issues/1607,confluentinc/librdkafka,1607,how legacy consumer to see consume state,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/1613,confluentinc/librdkafka,1613,cpp interface don't support stats_cb interface?,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/1666,confluentinc/librdkafka,1666,Produce queue latency delay in librdkafka,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/1670,confluentinc/librdkafka,1670,How to consume an imbalanced topic ?,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/1679,confluentinc/librdkafka,1679,Difference,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/1695,confluentinc/librdkafka,1695,Messages loss when using compression snappy/gzip,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/1696,confluentinc/librdkafka,1696,"""Bad message format"" error in consumers during rebalance",trigger_latency
+https://github.com/confluentinc/librdkafka/issues/1717,confluentinc/librdkafka,1717,Non uniform wakeups and Transaction Bytes across Brokers and consumer lag build up,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/1729,confluentinc/librdkafka,1729,High Fetch latency for some partitions,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/1817,confluentinc/librdkafka,1817,Question: Consumer group behavior related to session.timeout.ms and offset store API,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/1822,confluentinc/librdkafka,1822,Consumergroup lag statistics ,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/1836,confluentinc/librdkafka,1836,"Does ""queue.buffering.max.ms == 0"" mean that there is no batch?",duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/1856,confluentinc/librdkafka,1856,how to use librdkafka to monitor the length of topic queue?,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/1862,confluentinc/librdkafka,1862,Continuous throughput of messages results in semi-random latency spikes,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/1878,confluentinc/librdkafka,1878,`app_offset` significantly lower than `committed_offset` and stuck,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/1911,confluentinc/librdkafka,1911,Lag is incorrectly calculated in 0.11.5,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/1913,confluentinc/librdkafka,1913,Message stalled in queue when broker (partition leader) die,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/1961,confluentinc/librdkafka,1961,rd_kafka_producev: random message loss under CPU stress,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/1975,confluentinc/librdkafka,1975,Produce Requests Sent Without Headers Before API Version Discovery,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/1985,confluentinc/librdkafka,1985,Messages stuck in producer queue after topic metadata timed out,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/1987,confluentinc/librdkafka,1987,"Transient consumer failures with ""GroupCoordinator response error: Local: Broker transport failure""",state_after_restart
+https://github.com/confluentinc/librdkafka/issues/2004,confluentinc/librdkafka,2004,Message reordering under heavy load of data ,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/201,confluentinc/librdkafka,201,Add auto.commit.interval.messages,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/2039,confluentinc/librdkafka,2039,Some partitions aren't being consumed.,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/204,confluentinc/librdkafka,204,Atomic/transactional batches,state_after_restart
+https://github.com/confluentinc/librdkafka/issues/2060,confluentinc/librdkafka,2060,Lossless consumer group,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/2079,confluentinc/librdkafka,2079,Same partitions assigned to multiple consumers of same consumer group on first rebalance,state_after_restart
+https://github.com/confluentinc/librdkafka/issues/2114,confluentinc/librdkafka,2114,Producer memory issue,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/2147,confluentinc/librdkafka,2147,Producer memory allocation,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/2173,confluentinc/librdkafka,2173,Support for ListConsumerGroupOffsets?,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/2180,confluentinc/librdkafka,2180,Immediate and proper termination,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/2187,confluentinc/librdkafka,2187,Accessing the rockdb state store,state_after_restart
+https://github.com/confluentinc/librdkafka/issues/2205,confluentinc/librdkafka,2205,What happens in Kafka after new consumer connects?,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/227,confluentinc/librdkafka,227,Offset storage bugs,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/231,confluentinc/librdkafka,231,Question/Improvement: connected/connection lost event callback (c++),duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/237,confluentinc/librdkafka,237,Topic binary-chunks partition count changed from 2 to 0,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/238,confluentinc/librdkafka,238,Purge brokers no longer reported in metadata,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/2447,confluentinc/librdkafka,2447,rd_kafka_toppar_enq_msg() lock when produce msg,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/2499,confluentinc/librdkafka,2499,"the ""request.required.acks"" config question",duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/2508,confluentinc/librdkafka,2508,Recovery takes too long after stopping and restarting a broker in a cluster,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/2539,confluentinc/librdkafka,2539,Consumer Lag for transactional message,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/2557,confluentinc/librdkafka,2557,Consumer Message lost when Pause the consumer,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/2579,confluentinc/librdkafka,2579,the program of the Consumer crashed when create topic,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/2609,confluentinc/librdkafka,2609,librdkafka auto offset store potential data loss,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/2610,confluentinc/librdkafka,2610,What does commitSync provides commitAsync,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/2621,confluentinc/librdkafka,2621,consumer batch queue: no auto commit,state_after_restart
+https://github.com/confluentinc/librdkafka/issues/2631,confluentinc/librdkafka,2631,Consumer removed from group but keeps consuming and committing successfully,duplicate_or_missing;trigger_latency
+https://github.com/confluentinc/librdkafka/issues/2733,confluentinc/librdkafka,2733,"""Topic test partition count is zero: should refresh metadata"" with SSL",state_after_restart
+https://github.com/confluentinc/librdkafka/issues/2755,confluentinc/librdkafka,2755,Statistics - Event Hubs - Duplicate partition keys under a single topic,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/2818,confluentinc/librdkafka,2818,"Is there any way to figure out when a message was actually being sent through the network? Besides, how could we get the local queue buffering pressure?",trigger_latency
+https://github.com/confluentinc/librdkafka/issues/2845,confluentinc/librdkafka,2845,"[Question] Understanding ""1 request(s) timed out: disconnect""",duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/2853,confluentinc/librdkafka,2853,Bandwidth respecting queue defaults,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/2855,confluentinc/librdkafka,2855,producer's qps decrease when topic's partitions increase or decrease from default num.partitions,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/2864,confluentinc/librdkafka,2864,FTBFS with GCC 10 / -fno-common,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/287,confluentinc/librdkafka,287,Doubt - Is the produce option in rdkafka_performance singlethreaded?,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/2879,confluentinc/librdkafka,2879,Consumer fetching once a second,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/290,confluentinc/librdkafka,290,Doubt - Kafka benchmarking - backpressure rate,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/2912,confluentinc/librdkafka,2912,Random latency spikes when producing messages,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/2930,confluentinc/librdkafka,2930,Kafka consumer not working. Unable to find stored offset,state_after_restart
+https://github.com/confluentinc/librdkafka/issues/2951,confluentinc/librdkafka,2951,Zstd compression,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/296,confluentinc/librdkafka,296,consumer partition seemingly stuck when offset request fails,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/2963,confluentinc/librdkafka,2963,"rd_refcnt_sub0: Assertion `!*""refcnt sub-zero""' failed - when the subscribed topic is deleted",trigger_latency
+https://github.com/confluentinc/librdkafka/issues/2979,confluentinc/librdkafka,2979,1.4.4: test suite is failing,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/3020,confluentinc/librdkafka,3020,Aborted exactly-once messages are still consumed,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/304,confluentinc/librdkafka,304,High latency when produce message,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/31,confluentinc/librdkafka,31,producer message queue persistance on disk,state_after_restart;trigger_latency
+https://github.com/confluentinc/librdkafka/issues/3110,confluentinc/librdkafka,3110,Producer failing to get partition information,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/3170,confluentinc/librdkafka,3170,Consumers in a CG consuming from multiple topics are assigned all partitions of a topic,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/3183,confluentinc/librdkafka,3183,Pending messages,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/32,confluentinc/librdkafka,32,Support sync interface,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/3226,confluentinc/librdkafka,3226,"Constantly facing ""Timed out LeaveGroupRequest in flight"" Error in kafka consumer",trigger_latency
+https://github.com/confluentinc/librdkafka/issues/3250,confluentinc/librdkafka,3250,Kafka consumer group lag in two partitions after a while,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/3270,confluentinc/librdkafka,3270,Kafka Requests Timeout ,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/3311,confluentinc/librdkafka,3311,Duplicate message from RDKafka,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/3328,confluentinc/librdkafka,3328,Performance issue with producer - low throughput,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/3377,confluentinc/librdkafka,3377,consumer group 'fetch_twitter_group' has no active memmbers,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/3400,confluentinc/librdkafka,3400,Consumer advances consumer group offset too far if topic contains transactions,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/3427,confluentinc/librdkafka,3427,Observing Huge Consumer Lag ,duplicate_or_missing;trigger_latency
+https://github.com/confluentinc/librdkafka/issues/343,confluentinc/librdkafka,343,rdkafka doesn't honor the same broker ID when moved to new host,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/3489,confluentinc/librdkafka,3489,Request: producer flush ignores linger time,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/354,confluentinc/librdkafka,354,consumer query about partition size,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/3549,confluentinc/librdkafka,3549,Chances of getting duplicate messages ,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/358,confluentinc/librdkafka,358,Obtaining the largest offset in a topic,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/3590,confluentinc/librdkafka,3590,"Out of 3 broker's only 1 broker state is showing ""UP""",trigger_latency
+https://github.com/confluentinc/librdkafka/issues/361,confluentinc/librdkafka,361,How to count the 'rttAvg',trigger_latency
+https://github.com/confluentinc/librdkafka/issues/3635,confluentinc/librdkafka,3635,"""Local: Message timed out"" and message loss",duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/3652,confluentinc/librdkafka,3652,lost messages in producer,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/367,confluentinc/librdkafka,367,DeliveryReportCb::dr_cb is not called correctly,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/3710,confluentinc/librdkafka,3710,Invalid Offsets Committed during a rebalance on shutdown,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/372,confluentinc/librdkafka,372,Expose HighwaterMarkOffset to subscribers,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/3790,confluentinc/librdkafka,3790,Unknown reason for recurrence rebalancing for 2 consumers librdkafka 1.8.2 ,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/3803,confluentinc/librdkafka,3803,Producer timeouts during consumer rebalance,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/382,confluentinc/librdkafka,382,Producer not timing out on messages in the queue,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/3827,confluentinc/librdkafka,3827,Quadratic behavior in timer scheduling,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/3917,confluentinc/librdkafka,3917,Consumer Lag for transactional message,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/3929,confluentinc/librdkafka,3929,Multi-Threaded rd_jitter Broken on Windows,state_after_restart
+https://github.com/confluentinc/librdkafka/issues/41,confluentinc/librdkafka,41,What are the tradeoffs/downsides in reducing queue.buffering.max.ms?,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/410,confluentinc/librdkafka,410,"one or more broker down, messages lost.",duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/4146,confluentinc/librdkafka,4146,Producer perf differences with acks=all and different max.in.flight values,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/424,confluentinc/librdkafka,424,rd_kafka_poll,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/4249,confluentinc/librdkafka,4249,Short metadata refresh time triggers a refetch of already fetched message despite no cluster changes,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/428,confluentinc/librdkafka,428,"A question about  ""How to decrease message latency"" ",trigger_latency
+https://github.com/confluentinc/librdkafka/issues/4363,confluentinc/librdkafka,4363,Missing first messages when Producing on Azure with SSL,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/4384,confluentinc/librdkafka,4384,Manual offset incrementation/auto commiting stopped working on Azure eventhub since version 2.1.0,state_after_restart
+https://github.com/confluentinc/librdkafka/issues/4448,confluentinc/librdkafka,4448,Compilation error with clang16,state_after_restart
+https://github.com/confluentinc/librdkafka/issues/4492,confluentinc/librdkafka,4492,Partition stuck and does not receive any message.  fetch_state:validate-epoch-wait,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/4520,confluentinc/librdkafka,4520,Covscan defect finding: LOCK_EVASION,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/4637,confluentinc/librdkafka,4637,Duplicate messages could be received when resuming partitions that weren't paused,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/4686,confluentinc/librdkafka,4686,"Resuming partitions not paused, manually or through incremental subscribe, can cause to restart consuming from a previous offset",duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/495,confluentinc/librdkafka,495,"Producers  prints  ""Metadata request failed: Local: Message timed out"" as the concurrency of producers increases",duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/4953,confluentinc/librdkafka,4953,Sporadic message duplication during leader transition with idempotent producer,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/4996,confluentinc/librdkafka,4996,High Watermark Offset (`hi_offset`) Not Updated for Paused Partitions,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/503,confluentinc/librdkafka,503,API to query logical offset,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/508,confluentinc/librdkafka,508,Can I retrieve messages from the internal producer queue?,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/5140,confluentinc/librdkafka,5140,High-level consumer fetch queue size grows over configured limit,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/528,confluentinc/librdkafka,528,"commitasync triggers assert, one  opaque value remains 0, 1 proposal and a few questions ",state_after_restart
+https://github.com/confluentinc/librdkafka/issues/5284,confluentinc/librdkafka,5284,Intermittent Message Latency in Consumer,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/5301,confluentinc/librdkafka,5301,"librdkafka v2.13.0 Stops Rebootstrap and Clears Brokers on ""0 brokers but topic>0"" MetadataResponse, Causing Permanent Client Disconnection",duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/5378,confluentinc/librdkafka,5378,Bug: Statistics contains invalid or undocumented values,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/5490,confluentinc/librdkafka,5490,Potential deadlock / lock-order inversion between rkb_lock and rktp_lock,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/550,confluentinc/librdkafka,550,Question of RdKafka::Consumer use OFFSET_STORED,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/5504,confluentinc/librdkafka,5504,Data loss consuming legacy (magic v0/v1) message-format topics over flexible Fetch,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/5586,confluentinc/librdkafka,5586,OffsetFetch request-level NOT_COORDINATOR leaves partition in .queried; fetcher never starts and never retries,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/5591,confluentinc/librdkafka,5591,Consumer pause-assign-resume may leave some partitions permanently paused,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/5612,confluentinc/librdkafka,5612,consumer_close() blocks for the whole rebalance when called mid-round,state_after_restart
+https://github.com/confluentinc/librdkafka/issues/563,confluentinc/librdkafka,563,What does 'product failures' mean in the context of rdkafka_performance?,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/657,confluentinc/librdkafka,657,stats not reported when falling behind,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/724,confluentinc/librdkafka,724,core related to broker refcnt and DNS issues,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/730,confluentinc/librdkafka,730,auto.offset.reset=smallest doesn't always work (it does sometimes),trigger_latency
+https://github.com/confluentinc/librdkafka/issues/744,confluentinc/librdkafka,744,Problem implementing a producer,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/751,confluentinc/librdkafka,751,how to read 400 partitions from kafka 0.8.1 cluster,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/768,confluentinc/librdkafka,768,Multiple Subscribe for the same topics,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/787,confluentinc/librdkafka,787,"Starting Learning Kafka , but have few doubts",trigger_latency
+https://github.com/confluentinc/librdkafka/issues/806,confluentinc/librdkafka,806,"throw out error message ""Local: Message timed out",trigger_latency
+https://github.com/confluentinc/librdkafka/issues/807,confluentinc/librdkafka,807,"Consumers indicate RD_KAFKA_RESP_ERR__PARTITION_EOF, meanwhile they suffer big lags and partitions are written continuously",trigger_latency
+https://github.com/confluentinc/librdkafka/issues/831,confluentinc/librdkafka,831,Producer message order,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/853,confluentinc/librdkafka,853,How to minimize the latency involved in kafka messaging  while high load,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/890,confluentinc/librdkafka,890,Ssl and plaintext ,trigger_latency
+https://github.com/confluentinc/librdkafka/issues/91,confluentinc/librdkafka,91,Requried acks not enforced?,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/935,confluentinc/librdkafka,935,Failed to produce message (Error _TIMED_OUT_QUEUE - Local: Timed out in queue) + also memory not releasing ,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/945,confluentinc/librdkafka,945,How to improve the efficiency of manual submit offset ?,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/963,confluentinc/librdkafka,963,destroy producer will be  blocked more than 10 minutes,duplicate_or_missing
+https://github.com/confluentinc/librdkafka/issues/990,confluentinc/librdkafka,990,How to clear message queue?,duplicate_or_missing
+https://github.com/faust-streaming/faust/issues/114,faust-streaming/faust,114,Add support for Aerospike as a state store,state_after_restart
+https://github.com/faust-streaming/faust/issues/118,faust-streaming/faust,118,Tumbling window 'expires' parameter less than 'size' doesn't work,state_after_restart
+https://github.com/faust-streaming/faust/issues/131,faust-streaming/faust,131,Whats the plan ?,duplicate_or_missing
+https://github.com/faust-streaming/faust/issues/155,faust-streaming/faust,155,Off by one error fetching changelog,state_after_restart
+https://github.com/faust-streaming/faust/issues/158,faust-streaming/faust,158,The persisted offset for changelog topic partition is higher than the last offset in that topic (highwater),state_after_restart
+https://github.com/faust-streaming/faust/issues/170,faust-streaming/faust,170,'ThrowableQueue' object has no attribute 'put_nowait_enhanced',state_after_restart
+https://github.com/faust-streaming/faust/issues/176,faust-streaming/faust,176,Table restore error when the server has compacted the changelog-topic by segment time,state_after_restart
+https://github.com/faust-streaming/faust/issues/177,faust-streaming/faust,177,Producer is sending messages outside a transaction. (Exactly Once Semantic),duplicate_or_missing
+https://github.com/faust-streaming/faust/issues/193,faust-streaming/faust,193,Windows lost during/after a worker dies or is re-balanced,state_after_restart
+https://github.com/faust-streaming/faust/issues/207,faust-streaming/faust,207,"AeroSpike state storage doesn't recover from stored data, replays changelogs instead",state_after_restart
+https://github.com/faust-streaming/faust/issues/283,faust-streaming/faust,283,GlobalTable not working when using multiple instances,state_after_restart
+https://github.com/faust-streaming/faust/issues/284,faust-streaming/faust,284,Question: Restoring Kafka Stream Table after restarting service,state_after_restart
+https://github.com/faust-streaming/faust/issues/323,faust-streaming/faust,323,"Crash and duplicated events on rebalance with processing_guarantee=""exactly_once""",duplicate_or_missing
+https://github.com/faust-streaming/faust/issues/385,faust-streaming/faust,385,Window expiration doesn't work with RockDB after recovery,state_after_restart
+https://github.com/faust-streaming/faust/issues/432,faust-streaming/faust,432,Still fetching changelog topics for recovery,state_after_restart
+https://github.com/faust-streaming/faust/issues/48,faust-streaming/faust,48,"New-offset is off between 0.2.0 and 0.3.0, resulting in reprocessing last record (or many records) on worker restart",duplicate_or_missing
+https://github.com/faust-streaming/faust/issues/502,faust-streaming/faust,502,Kafka messages were processed twice after rebalancing,duplicate_or_missing
+https://github.com/faust-streaming/faust/issues/517,faust-streaming/faust,517,Duplicate messages despite exactly_once configuration,duplicate_or_missing
+https://github.com/faust-streaming/faust/issues/536,faust-streaming/faust,536,Synchronous Sending,duplicate_or_missing
+https://github.com/faust-streaming/faust/issues/556,faust-streaming/faust,556,Tables don't accept value_serializer kw,state_after_restart
+https://github.com/faust-streaming/faust/issues/60,faust-streaming/faust,60,Problems with offset commits with filter/group_by pattern,trigger_latency
+https://github.com/faust-streaming/faust/issues/605,faust-streaming/faust,605,Events getting skipped,trigger_latency
+https://github.com/faust-streaming/faust/issues/651,faust-streaming/faust,651,Faust with auto.offset.reset=latest gets stuck in Recovery when Kafka deletes changelog segments during recovery,state_after_restart
+https://github.com/faust-streaming/faust/issues/86,faust-streaming/faust,86,Silent Failure / OOM on startup with large topic/partition lag,trigger_latency
+https://github.com/faust-streaming/faust/issues/98,faust-streaming/faust,98,Allow multiple workers to share rocksdb data dir,state_after_restart
+https://github.com/nats-io/nats-server/issues/1134,nats-io/nats-server,1134,"  In high concurrency, data will be lost ?",duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/1288,nats-io/nats-server,1288,NATS compared to Azure ServiceBus,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/1520,nats-io/nats-server,1520,Will sending a message too fast cause the message to be lost?,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/1585,nats-io/nats-server,1585,Duplication of messages with redundant leaf-node connections,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/1597,nats-io/nats-server,1597,NATS v1.4 outage due to Slow consumer issue,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/1700,nats-io/nats-server,1700,JetStream - stream info reports `state.first_seq` as the next sequence to be assigned rather than the first available,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/172,nats-io/nats-server,172,will gnatsd clear invalid subcriptions?,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/1758,nats-io/nats-server,1758,Active-passive queue group,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/1872,nats-io/nats-server,1872,"Combining accounts, clustering and leafnodes results in message duplication",duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2043,nats-io/nats-server,2043,Message Group / Sequential Convoy pattern,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2044,nats-io/nats-server,2044,$JS.API.CONSUMER.MSG.NEXT does not adhere to Nats request/reply semantics,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2068,nats-io/nats-server,2068,"When the messages cached in the stream are empty, kill -9 nats-server and start again, and firstSeq and firstSeq become 0",duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2097,nats-io/nats-server,2097,the messeges  are deleted  after rm consumer on InterestPolicy stream,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2150,nats-io/nats-server,2150,NATS server doesn't properly handle subscribe sometimes.,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2161,nats-io/nats-server,2161,# can't get jetstream response from leafnode ,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/217,nats-io/nats-server,217,"drop rates very high, lots of messages lost",duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2170,nats-io/nats-server,2170,Resource usage issues after upgrading Jetstream cluster to 2.2.2,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/22,nats-io/nats-server,22,"Published messages are sent to consumers twice, once, or zero times when sent through certain members",duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/220,nats-io/nats-server,220,how to do flow control,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2205,nats-io/nats-server,2205,"When the leaf node is a cluster, stream create request responses (and others) do not seem to return.",duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2213,nats-io/nats-server,2213,single server JS does show direct consumer when it shouldn't (clustered JS does not do that),duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2242,nats-io/nats-server,2242,expected sequence does not match store when using Nats-Msg-Id header,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2243,nats-io/nats-server,2243,Messages not deleted from `WorkQueuePolicy` stream when replicas > 1 ,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2271,nats-io/nats-server,2271,JetStream lost messages,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2314,nats-io/nats-server,2314,discard policy of new need to support max messages per subject.,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2332,nats-io/nats-server,2332,PeerInfo Lag contains exceptionally large uint64 value,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2356,nats-io/nats-server,2356,Suggest repair actions for JetStream cluster consumer NO quorum issue,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2380,nats-io/nats-server,2380,Slow message expiration on startup with lots of messages and active filtered consumer with wildcard,state_after_restart
+https://github.com/nats-io/nats-server/issues/2384,nats-io/nats-server,2384,Jetstream: transactional batch publish messages,trigger_latency
+https://github.com/nats-io/nats-server/issues/2405,nats-io/nats-server,2405,lost message,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/244,nats-io/nats-server,244,will c.pa.sid change when deliverMsg?,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2488,nats-io/nats-server,2488,Consumers stops receiving messages,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2489,nats-io/nats-server,2489,Messages not delivered to JetStream subscriptions with queue groups in 2.4.0 unless there is also a subscription with no queue group,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2498,nats-io/nats-server,2498,Embedding NATS server with MQTT  enable,state_after_restart
+https://github.com/nats-io/nats-server/issues/2548,nats-io/nats-server,2548,In memory storage memory leak,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2599,nats-io/nats-server,2599,JetStream resource limits exceeded for server,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2605,nats-io/nats-server,2605,Mirror stream cross accounts not fully synced,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2611,nats-io/nats-server,2611,JS: `num_pending` with `last_per_subject` doesn't report the correct number of messages the consumer has,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2642,nats-io/nats-server,2642,JetStream Cluster becomes inconsistent: catchup for stream stalled,trigger_latency
+https://github.com/nats-io/nats-server/issues/2658,nats-io/nats-server,2658,Stream Info response received for duplicate Stream create,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2694,nats-io/nats-server,2694,Duplicate messages due to overlapping leafnode connections,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2706,nats-io/nats-server,2706,Stream state with large interior deletes slow,duplicate_or_missing;state_after_restart
+https://github.com/nats-io/nats-server/issues/2732,nats-io/nats-server,2732,Consumer stopped working after errPartialCache (nats-server oom-killed),duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2737,nats-io/nats-server,2737,"When re-deploy nats-jetstream have problem `NO quorum, stalled.`",duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2742,nats-io/nats-server,2742,"JetStream `Consumer assignment not cleaned up, retrying`, degraded cluster performance",duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2746,nats-io/nats-server,2746,Provide a more granular API for stream management (resolve concurrent updates),duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2773,nats-io/nats-server,2773,Push consumer with queue group not working,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2774,nats-io/nats-server,2774,Feature request: A mechanism for a custom routing logic to split messages between subjects,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2792,nats-io/nats-server,2792,"JetStream does not survive after ""stale NFS file handle"" error",duplicate_or_missing;state_after_restart
+https://github.com/nats-io/nats-server/issues/2845,nats-io/nats-server,2845,NATS cluster won't elect a new leader when streams created with different ReplicaCount setting,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2860,nats-io/nats-server,2860,scatter-gather pattern,state_after_restart
+https://github.com/nats-io/nats-server/issues/2872,nats-io/nats-server,2872,Error flushing: writev | Slow Consumer (Write Deadline) | Stale Connection | no metadata leader,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2873,nats-io/nats-server,2873,Interest policy: nats server won't delete acked messages if consumers are not keeping up,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/2912,nats-io/nats-server,2912,Jetstream can't restore after a network breakdown,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/3006,nats-io/nats-server,3006,JetStream memory stream potentially duplicates/redelivers messages during restart,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/303,nats-io/nats-server,303,Documentation for client behavior in clustering mode?,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/3082,nats-io/nats-server,3082,Duplicate Server Name Detection,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/3116,nats-io/nats-server,3116,MQTT support should be horizontal scalable,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/3191,nats-io/nats-server,3191,Duplicates message received while consuming with leafnode connection,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/3192,nats-io/nats-server,3192,Outdated replica in nats cluster,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/3207,nats-io/nats-server,3207,Messages getting dropped during network outage when leaf node stream with work queue policy is aggregated on remote stream,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/3272,nats-io/nats-server,3272,Support duplicate handling across server restarts,duplicate_or_missing;state_after_restart
+https://github.com/nats-io/nats-server/issues/3322,nats-io/nats-server,3322,Latency spikes after updating 2.7.4 => 2.8.4,trigger_latency
+https://github.com/nats-io/nats-server/issues/3360,nats-io/nats-server,3360,Resource not found: open /tmp/nats/jetstream/,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/3368,nats-io/nats-server,3368,Message count in nats stream ls VS localhost:8222/jsz monitoring endpoint,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/3402,nats-io/nats-server,3402,kill JetStream leader will lost messages,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/3516,nats-io/nats-server,3516,JetStream first sequence mismatch error keeps occuring for every restart/deployment,duplicate_or_missing;state_after_restart
+https://github.com/nats-io/nats-server/issues/3517,nats-io/nats-server,3517,nats cluster with jetstreams on hardware with slow disk is prone to OOM,trigger_latency
+https://github.com/nats-io/nats-server/issues/3557,nats-io/nats-server,3557,Can the Key-Value Store synchronize info  between the cluster and the leafnode ,state_after_restart
+https://github.com/nats-io/nats-server/issues/3570,nats-io/nats-server,3570,jetstream $MQTT_rmsgs contain duplicate messages,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/3612,nats-io/nats-server,3612,"""Dangling"" messages on stream",duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/3652,nats-io/nats-server,3652,Messages cannot be stored on stream after upgrade to 2.9.7,state_after_restart
+https://github.com/nats-io/nats-server/issues/3758,nats-io/nats-server,3758,Duplicates on Jetstream work queue using push consumers,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/3869,nats-io/nats-server,3869,"R3 file-based interest stream, (some) messages are not being removed",duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/3943,nats-io/nats-server,3943,NATS JetStream sometimes goes into infinite voting,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/3948,nats-io/nats-server,3948,JetStream latency spikes with DiscardOld,trigger_latency
+https://github.com/nats-io/nats-server/issues/4033,nats-io/nats-server,4033,Resetting WAL state errors on workqueues,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/4037,nats-io/nats-server,4037,Bench test on leaf takes down 3-node hub with mirrored stream,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/4109,nats-io/nats-server,4109,Messages are lost between a workqueue stream and a mirror/source of this stream when the connection between them is down,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/4148,nats-io/nats-server,4148,Message lost on pushing to leaf stream with connected hub stream when hub offline,duplicate_or_missing;state_after_restart
+https://github.com/nats-io/nats-server/issues/4247,nats-io/nats-server,4247,DEFECT: nats-server Jetstream WorkQueue with discardNew Policy doesn't return maximum messages per subject exceeded (can result in dataloss on publisher-client-side),duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/4248,nats-io/nats-server,4248,Jetstream streams blocking subscribers,state_after_restart
+https://github.com/nats-io/nats-server/issues/4271,nats-io/nats-server,4271,NATS R≥3 consumer stops working after all nodes are replaced,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/4273,nats-io/nats-server,4273,Allow MaxAckPending per subject,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/4286,nats-io/nats-server,4286,"Consumer error on write store state from check pending: bad pending entry, sequence ",state_after_restart
+https://github.com/nats-io/nats-server/issues/4351,nats-io/nats-server,4351,During rolling update in Kubernetes data in KV store is lost in some nodes,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/439,nats-io/nats-server,439,Initialize subscriptions during server startup in clustered mode,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/4396,nats-io/nats-server,4396,`nats stream cluster peer-remove` puts R1 stream in non-recoverable state,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/4397,nats-io/nats-server,4397,Memory  not freed when traffic stops,state_after_restart
+https://github.com/nats-io/nats-server/issues/4459,nats-io/nats-server,4459,source stream unable to catch up if the source has duplicate msgids,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/4460,nats-io/nats-server,4460,Jetstream: Receiving duplicate message retries,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/4542,nats-io/nats-server,4542,Ensure that no message is lost,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/4543,nats-io/nats-server,4543,New InterestPolicy Variation,state_after_restart
+https://github.com/nats-io/nats-server/issues/457,nats-io/nats-server,457,add QUIC support,duplicate_or_missing;trigger_latency
+https://github.com/nats-io/nats-server/issues/4611,nats-io/nats-server,4611,No Active Interest on JetStream Consumer Despite Connected Subscribers,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/463,nats-io/nats-server,463,gnatsd-server delivers duplicate messages,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/4648,nats-io/nats-server,4648,"JetStream memory leak? [v2.10.2, v2.10.18]",duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/4681,nats-io/nats-server,4681,Partially cut off nats-server in a cluster of three nats-servers,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/4758,nats-io/nats-server,4758,Corrupt consumer can't be removed using natscli,state_after_restart
+https://github.com/nats-io/nats-server/issues/4824,nats-io/nats-server,4824,KV Watch | some keys missing when use KV api to watch a subject pattern due to wrong NumPending from the server,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/4842,nats-io/nats-server,4842,Corrupted Jetstream subjects when regenerating stream index.db,state_after_restart
+https://github.com/nats-io/nats-server/issues/4849,nats-io/nats-server,4849,Offline Messages Lost in NATS as MQTT Broker with clean_session=False,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/4871,nats-io/nats-server,4871,S3 Compatibility for NATS Object Store,trigger_latency
+https://github.com/nats-io/nats-server/issues/4878,nats-io/nats-server,4878,Discard policy does not apply,state_after_restart
+https://github.com/nats-io/nats-server/issues/4914,nats-io/nats-server,4914,JetStream takes >30min to restore Stream upgrading from `2.9.22` to `2.10.7`,state_after_restart
+https://github.com/nats-io/nats-server/issues/4924,nats-io/nats-server,4924,"JetStream is enabled for account, while iniating jetstream cluster with jwt authentication - jetstream not enabled",state_after_restart
+https://github.com/nats-io/nats-server/issues/5120,nats-io/nats-server,5120,Messages are not propagated to leaf stream via cross account mirroring,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/5122,nats-io/nats-server,5122,"nats str backup fails with ""backup timed out after receiving no data for a long period"" just after a few seconds [v2.10.11]",duplicate_or_missing;state_after_restart
+https://github.com/nats-io/nats-server/issues/5142,nats-io/nats-server,5142,Invalidate deduplication window after ack,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/5154,nats-io/nats-server,5154,New subtype of KV bucket for long-live message execution,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/5205,nats-io/nats-server,5205,Nats server pod gets stuck in KV stream catchup after restart,state_after_restart;trigger_latency
+https://github.com/nats-io/nats-server/issues/5349,nats-io/nats-server,5349,Outbound gateway connections stuck waiting on first INFO response,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/5407,nats-io/nats-server,5407,Dynamic append headers for clients messages,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/5412,nats-io/nats-server,5412,"Consumer not receiving messages when power off and restart, consumer's ack floor is ahead of stream's last sequence [v2.10.14]",duplicate_or_missing;state_after_restart
+https://github.com/nats-io/nats-server/issues/5417,nats-io/nats-server,5417,Connection between Leafnode and Core NATS over satellite link fails to get established,trigger_latency
+https://github.com/nats-io/nats-server/issues/5422,nats-io/nats-server,5422,Durable Consumer Does not Consume From Last Message Per Subject,state_after_restart
+https://github.com/nats-io/nats-server/issues/5450,nats-io/nats-server,5450,WorkQueue jetstream messages are not deleted on non-leader nodes when used as mirror source [v2.10.14],duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/5500,nats-io/nats-server,5500,Duplicate Connections + Authorization Failures After Resetting Cluster Connections Leading to Lost Messages Across the Cluster [v2.10.14],duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/5576,nats-io/nats-server,5576,JetStream Stream drift and failure to recover consistency observed in a R3 setup backed by file storage,state_after_restart
+https://github.com/nats-io/nats-server/issues/5612,nats-io/nats-server,5612,work queue stream losing messages,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/5638,nats-io/nats-server,5638,JetStream is discarding messages it likely shouldn't,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/5665,nats-io/nats-server,5665,NATS missing messages when used with for loop in the CLI but gets all when used with count,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/5727,nats-io/nats-server,5727,AckFloor is ahead of the NAK'ed message sequence id [v2.10.17],state_after_restart
+https://github.com/nats-io/nats-server/issues/5739,nats-io/nats-server,5739,k8s: OOM killed when using JetStream WorkQueue on cpu:1 and mem:1GB machines [v2.10.18],duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/582,nats-io/nats-server,582,Consider writing a kubernetes operator for nats as a service.,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/5844,nats-io/nats-server,5844,Consumer Update Delivered Last Sequence Behavior [v2.10.17],duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/5881,nats-io/nats-server,5881,NATS Cluster unstable in Redhat OpenShift with Alpine Image but behaving stable in VM [v2.10.19],duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/5929,nats-io/nats-server,5929,Unrecoverable OOMKill during stream/consumer recovery on startup [v2.10.20],state_after_restart
+https://github.com/nats-io/nats-server/issues/5930,nats-io/nats-server,5930,"Consumer from WorkQueue with MaxMessagesPerSubject:1 seems to be dropping messages [v2.10.20, v2.10.21]",duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/5942,nats-io/nats-server,5942,Publish to the mirrored stream succeeds on the leaf node even if the hub node is down ,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/6004,nats-io/nats-server,6004,k8s: Consistent memory leak through versions 2.10.9 -> 2.10.17 -> 2.10.20.,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/6010,nats-io/nats-server,6010,Constant memory growth with the file backend,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/609,nats-io/nats-server,609,how to close ping timer ,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/6166,nats-io/nats-server,6166,Mirrored stream with deletions returns too old messages,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/617,nats-io/nats-server,617,is there a recommended maximum number of servers for nats cluster ?,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/6206,nats-io/nats-server,6206,JetStream stream source stalls/is out of sync after sourced stream is re-created for unrelated reason [v2.10.20],trigger_latency
+https://github.com/nats-io/nats-server/issues/6207,nats-io/nats-server,6207,R1 memory stream configuration gets lost when nats-server is restarted [v2.10.20],duplicate_or_missing;state_after_restart
+https://github.com/nats-io/nats-server/issues/6211,nats-io/nats-server,6211,Stream state resets if the Jetstream store directory goes into read only mode [v2.10.23],state_after_restart
+https://github.com/nats-io/nats-server/issues/6236,nats-io/nats-server,6236,"Jetstream Messages Lost on stream with ""No Quorum has Stalled"" for each stream error. [v2.10.19]",duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/628,nats-io/nats-server,628,Feature Request: Draining on maintenance/upgrade,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/6313,nats-io/nats-server,6313,nats-server (started as windows service) during lengthy jetstream recovery never reaches running state and is stuck in a restart loop.,state_after_restart
+https://github.com/nats-io/nats-server/issues/632,nats-io/nats-server,632,Defect: messages lost with non-zero max_msgs in 2-node cluster (bi-directional routes),duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/6339,nats-io/nats-server,6339,Exclude subjects from stream mirror/sources,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/6396,nats-io/nats-server,6396,JetStream KV corruption on Windows with reboot after KV creation [v2.10.24],state_after_restart
+https://github.com/nats-io/nats-server/issues/6549,nats-io/nats-server,6549,Support batch publishes,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/6561,nats-io/nats-server,6561,Improve subject tracking (PSIM),state_after_restart
+https://github.com/nats-io/nats-server/issues/6600,nats-io/nats-server,6600,Consumer Sequence ahead of Stream Sequence,state_after_restart
+https://github.com/nats-io/nats-server/issues/6611,nats-io/nats-server,6611,Interest based stream sequence reset to 0 when upgrading to 2.10.25 and causes consumer error,state_after_restart
+https://github.com/nats-io/nats-server/issues/6752,nats-io/nats-server,6752,nats-server errors with Filestore [KV_2_week] Recovering stream state from index errored: prior state file [v2.11.0],state_after_restart
+https://github.com/nats-io/nats-server/issues/6755,nats-io/nats-server,6755,Publish delivery timeout events to the advisory subject,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/6814,nats-io/nats-server,6814,Allow delete marker to not have TTL or have longer TTL than the message it was created for,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/6838,nats-io/nats-server,6838,"Scaling JetStream from 1 replica to more than 1 replica causes ""group node missing"" and broken consumer errors",state_after_restart
+https://github.com/nats-io/nats-server/issues/6874,nats-io/nats-server,6874,Unexpected number of `Redelivered Messages` for consumer,state_after_restart
+https://github.com/nats-io/nats-server/issues/6921,nats-io/nats-server,6921,Explicit Acks on JetStream with multiple messages per subject causes deadlock,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/6980,nats-io/nats-server,6980,Batch publish - optimize deduplication,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/7037,nats-io/nats-server,7037,Automatic compression selection issues,trigger_latency
+https://github.com/nats-io/nats-server/issues/710,nats-io/nats-server,710,Scalability with high cardinality of subscriptions and published message topics,trigger_latency
+https://github.com/nats-io/nats-server/issues/7102,nats-io/nats-server,7102,Sending an InProgress acknowledgement does not count towards consumer activity,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/715,nats-io/nats-server,715,Feature: Support for iterating over queue contents,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/724,nats-io/nats-server,724,v1.2.0 lost message and high delay,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/7278,nats-io/nats-server,7278,potentially missing message fetch ACKs,trigger_latency
+https://github.com/nats-io/nats-server/issues/7292,nats-io/nats-server,7292,Add option for acknowledged Sourcing,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/7302,nats-io/nats-server,7302,De-duplication within the configured Duplicate Window does not refresh time last sent event time for message id,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/7335,nats-io/nats-server,7335,[v2.10.28] Incorrect number of messages is read after the first server start,state_after_restart
+https://github.com/nats-io/nats-server/issues/739,nats-io/nats-server,739,Feature Request: Add support for compression,trigger_latency
+https://github.com/nats-io/nats-server/issues/7408,nats-io/nats-server,7408,"Interest type streams, delayed messages lost",duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/7530,nats-io/nats-server,7530,Nats leafnode not syncing with remote,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/7545,nats-io/nats-server,7545,Data loss with membership changes and partitions,state_after_restart
+https://github.com/nats-io/nats-server/issues/7549,nats-io/nats-server,7549,Single-bit errors in .blk files triggers partial loss of acknowledged writes,state_after_restart
+https://github.com/nats-io/nats-server/issues/7633,nats-io/nats-server,7633,Degradation under load after update to 2.12.2 (from 2.11.9),duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/7760,nats-io/nats-server,7760,Consumer filter subjects stop matching after leader step-down,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/7791,nats-io/nats-server,7791,Stream replicas stuck in `UNSYNCED` state leading to undeleted messages [v2.12.3],duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/7796,nats-io/nats-server,7796,JetStream sourced streams occasionally duplicate messages with identical Nats-Stream-Source,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/7801,nats-io/nats-server,7801,JetStream message duplication,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/7817,nats-io/nats-server,7817,"Messages Lost with JetStream, work-queue Retention and R3 on max-deliver reached [v2.12.4, v2.12.3]",duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/7838,nats-io/nats-server,7838,nats_consumer_ack_floor_stream_seq temporarily differs across cluster nodes,trigger_latency
+https://github.com/nats-io/nats-server/issues/7859,nats-io/nats-server,7859,High CPU Spike in NATS Server when Leafnode Clients reach CPU Saturation [v2.12.2],duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/8036,nats-io/nats-server,8036,"Durable consumers Acknowledgment Floor ""reset"" on power failure",duplicate_or_missing;state_after_restart
+https://github.com/nats-io/nats-server/issues/8140,nats-io/nats-server,8140,`nats_consumer_num_pending` metric reporting different numbers across nodes,trigger_latency
+https://github.com/nats-io/nats-server/issues/8268,nats-io/nats-server,8268,Malformed JetStream message-schedule restore state can panic the server,state_after_restart
+https://github.com/nats-io/nats-server/issues/8346,nats-io/nats-server,8346,JetStream sourced stream reports lag=0 after source stream recreation but no longer ingests new messages,state_after_restart;trigger_latency
+https://github.com/nats-io/nats-server/issues/8386,nats-io/nats-server,8386,Filestore block lock still not released after write error in v2.14.3 — regression or incomplete fix from #8232,state_after_restart
+https://github.com/nats-io/nats-server/issues/8423,nats-io/nats-server,8423,NATS-Jetstream is losing scheduled messages in combination with stream-sourcing and workqueue retention,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/8426,nats-io/nats-server,8426,Make leafNode..dialTimeout configurable,trigger_latency
+https://github.com/nats-io/nats-server/issues/8433,nats-io/nats-server,8433,"Filestore reads an uncompressed block as a compressed block when the first record length is 0x706D63 (""cmp"")",duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/8469,nats-io/nats-server,8469,Apply clustered expected-last-subject-sequence checks during replicated apply,state_after_restart
+https://github.com/nats-io/nats-server/issues/8485,nats-io/nats-server,8485,JetStream memory footprint grows with subject & dedup cardinailty despite storageType=File,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/8499,nats-io/nats-server,8499,Data race: ReloadOptions (reloadAuthorization/configureAccounts) races message delivery (processServiceImport) under JetStream traffic,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/8500,nats-io/nats-server,8500,JetStream delivery takes 10-18s for a single already-persisted message; API latency stepped up 2-3x on 2.14 [v2.14.5],duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/8505,nats-io/nats-server,8505,KV: TTL-purged values are revived by filestore rebuild after unclean shutdown on R1 streams,state_after_restart
+https://github.com/nats-io/nats-server/issues/8560,nats-io/nats-server,8560,Cross-account import interest is permanently lost when an account is introduced by config reload in a cluster,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/8563,nats-io/nats-server,8563,JetStream account storage usage over-counts permanently; checkAndSyncUsage only reconciles on under-count,state_after_restart
+https://github.com/nats-io/nats-server/issues/859,nats-io/nats-server,859,Is it OK to send SUB with same topic twice?,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/8612,nats-io/nats-server,8612,Stream sourcing throughput capped at ~20K msg/s by a single goroutine,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/8619,nats-io/nats-server,8619,JetStream: ~20s delivery delays through sourced streams after native pool-placement migration,trigger_latency
+https://github.com/nats-io/nats-server/issues/8630,nats-io/nats-server,8630,JetStream stream source silently stops delivering until step-down,trigger_latency
+https://github.com/nats-io/nats-server/issues/8687,nats-io/nats-server,8687,"Clustered stream restore failure leaves an orphaned Raft node, and a later re-restore of the same stream can silently disappear [v2.12.15]",state_after_restart
+https://github.com/nats-io/nats-server/issues/8733,nats-io/nats-server,8733,"Leafnode with server_name never receives interest, and drops requests/replies, across account imports on its own links",duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/8738,nats-io/nats-server,8738,R3 interest stream: followers pause quorum (applied 100k behind commit) and catch-up loops on snapshot replay at ~1.4k msg/s on idle hardware after cluster restart (2.14.6),duplicate_or_missing;state_after_restart
+https://github.com/nats-io/nats-server/issues/8789,nats-io/nats-server,8789,"R1 pull consumer stuck after server stall: message redelivered every AckWait, client ACKs ignored until server restart",state_after_restart
+https://github.com/nats-io/nats-server/issues/8793,nats-io/nats-server,8793,Durable consumer delete + concurrent recreate (same name) corrupts state or loses messages -- unsynchronized store paths,state_after_restart
+https://github.com/nats-io/nats-server/issues/8795,nats-io/nats-server,8795,Pull consumer on a WorkQueue stream skips runs of fresh messages (nats-server v2.15.0),duplicate_or_missing;state_after_restart
+https://github.com/nats-io/nats-server/issues/8810,nats-io/nats-server,8810,Group commit for sync_interval: always on single-server streams,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/8816,nats-io/nats-server,8816,Queue group drops a message when a new member subscribes and the old member unsubscribes moments later,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/8819,nats-io/nats-server,8819,Add publishing groups for sequence validation and deduplication in JetStream,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/8825,nats-io/nats-server,8825,"A Discard New mirror at its MaxMsgs stops for good behind the first message it refuses, and never stores later messages that fit (v2.15.2)",trigger_latency
+https://github.com/nats-io/nats-server/issues/8841,nats-io/nats-server,8841,"Filestore: an unreadable s2 block cannot be removed by max_age / max_bytes / purge --seq (expiry stalls silently, purge sets a permanent write error), and the server creates such blocks by appending into a compressed last block after a restart",state_after_restart
+https://github.com/nats-io/nats-server/issues/8868,nats-io/nats-server,8868,Restore of a V2 stream snapshot loses the Nats-Msg-Id dedupe state: a duplicate is stored and Nats-Expected-Last-Msg-Id is refused,duplicate_or_missing;state_after_restart
+https://github.com/nats-io/nats-server/issues/8872,nats-io/nats-server,8872,Crash during stream creation leaves meta.inf without meta.sum; the re-created stream then loses all acknowledged messages on the next restart,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/8904,nats-io/nats-server,8904,Reduce server-lock contention on the connect path under auth-callout connection storms,trigger_latency
+https://github.com/nats-io/nats-server/issues/8976,nats-io/nats-server,8976,Stream on R1 standalone Windows server stalls at transient error,state_after_restart
+https://github.com/nats-io/nats-server/issues/904,nats-io/nats-server,904,write deadline exceeded on router connection,duplicate_or_missing
+https://github.com/nats-io/nats-server/issues/941,nats-io/nats-server,941,Performance issues with locks and sublist cache,trigger_latency
+https://github.com/nats-io/nats-server/issues/942,nats-io/nats-server,942,Messages lost if no subscriber is alive,duplicate_or_missing
+https://github.com/quixio/quix-streams/issues/1014,quixio/quix-streams,1014,Additional / Flexible options for State Store and/or provide API for custom extensions similar to source/sink,state_after_restart
+https://github.com/quixio/quix-streams/issues/1081,quixio/quix-streams,1081,Application silently enters zombie state when all brokers go down — never reconnects or raises,trigger_latency
+https://github.com/quixio/quix-streams/issues/111,quixio/quix-streams,111,Stream properties and metadata is internally saved using state store,state_after_restart
+https://github.com/quixio/quix-streams/issues/1114,quixio/quix-streams,1114,Stateful recovery can get stuck when committed source offset is no longer retained,state_after_restart
+https://github.com/quixio/quix-streams/issues/1122,quixio/quix-streams,1122,State expiry in TimestampedStore can delete entries belonging to unrelated keys,state_after_restart
+https://github.com/quixio/quix-streams/issues/1124,quixio/quix-streams,1124,Consumer silently stops fetching a single partition,state_after_restart;trigger_latency
+https://github.com/quixio/quix-streams/issues/1131,quixio/quix-streams,1131,"Stateful app livelocks on shared state volumes: sequential RocksDB revoke blows `max.poll.interval.ms`, triggering eviction and a lock-contention rebalance loop",state_after_restart
+https://github.com/quixio/quix-streams/issues/1141,quixio/quix-streams,1141,TTL write with Kafka NO_TIMESTAMP can be stored expired in 1970 and swept immediately,state_after_restart
+https://github.com/quixio/quix-streams/issues/1148,quixio/quix-streams,1148,"QuixConfigurationService lookup: startup deadlock, silent bytes-key mismatch, and a default-insensitive cache key",state_after_restart
+https://github.com/quixio/quix-streams/issues/1162,quixio/quix-streams,1162,Type errors block confluent-kafka >=2.13 and types-protobuf 7.x,state_after_restart
+https://github.com/quixio/quix-streams/issues/1173,quixio/quix-streams,1173,State recovery hangs when consumer position passes the captured changelog highwater,state_after_restart
+https://github.com/quixio/quix-streams/issues/1212,quixio/quix-streams,1212,Partition closing accepts late messages into already emitted windows when grace_ms > 0,state_after_restart
+https://github.com/quixio/quix-streams/issues/351,quixio/quix-streams,351,Batch rocksdb updates during state recovery,state_after_restart
+https://github.com/quixio/quix-streams/issues/553,quixio/quix-streams,553,Consuming multiple topics while using States,state_after_restart
+https://github.com/redpanda-data/redpanda/issues/10000,redpanda-data/redpanda,10000,cloud_storage: Deterministic topic recovery,state_after_restart
+https://github.com/redpanda-data/redpanda/issues/10304,redpanda-data/redpanda,10304,Oversized allocation: 466944 bytes  in `storage::kvstore::apply_op` in `ResourceLimitsTest`.`test_cpu_limited`,state_after_restart
+https://github.com/redpanda-data/redpanda/issues/10593,redpanda-data/redpanda,10593,Support SQ (single-queue) modes for NIC IRQs,state_after_restart
+https://github.com/redpanda-data/redpanda/issues/10744,redpanda-data/redpanda,10744,Oversized allocation: 299008 bytes in `storage::kvstore::flush_and_apply_ops`,state_after_restart
+https://github.com/redpanda-data/redpanda/issues/10849,redpanda-data/redpanda,10849,CI Failure (timeout waiting for `rpk cluster` to list 1 topic) in `ShadowIndexingManyPartitionsTest.test_many_partitions_recovery`,state_after_restart
+https://github.com/redpanda-data/redpanda/issues/11168,redpanda-data/redpanda,11168,Mitigate impact of TS reads on produce latency,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/1135,redpanda-data/redpanda,1135,First offset starts at 1 instead of 0,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/11587,redpanda-data/redpanda,11587,Suspected high runtime of prom scrapes at scale for cluster per-partition stats,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/11739,redpanda-data/redpanda,11739,Latency spikes associated with rm_stm compact,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/1186,redpanda-data/redpanda,1186,Use __consumer_offsets for consumer group offset tracking to enable consumer migration between Kafka to Redpanda,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/1274,redpanda-data/redpanda,1274,client host and client id are not appearing in rpk cluster offsets report,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/14009,redpanda-data/redpanda,14009,CI Failure (high latency) in `HighThroughputTest.test_htt_partitions_omb`,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/14350,redpanda-data/redpanda,14350,Very high produce latency when using replication and producing to many topics,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/14593,redpanda-data/redpanda,14593,Add Consumer Offset Lag to public_metrics,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/15127,redpanda-data/redpanda,15127,CI Failure (consumer missed messages) in `RandomNodeOperationsTest.test_node_operations`,state_after_restart
+https://github.com/redpanda-data/redpanda/issues/15334,redpanda-data/redpanda,15334,CI Failure (aggregatedEndToEndLatency99pct to high) in `OMBValidationTest.test_retention`,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/15336,redpanda-data/redpanda,15336,CI Failure (aggregatedEndToEndLatency99pct too high) in `OMBValidationTest.test_common_workload`,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/15459,redpanda-data/redpanda,15459,"CI Failure (`'Metric aggregatedEndToEndLatency99pct, value 90.398, Expected to be <= 75.0, check failed.'`) in `OMBValidationTest.test_max_partitions`",trigger_latency
+https://github.com/redpanda-data/redpanda/issues/16118,redpanda-data/redpanda,16118,CI Failure (bucket `AccessDenied`) in `TopicRecoveryTest.test_admin_api_recovery`,state_after_restart
+https://github.com/redpanda-data/redpanda/issues/1836,redpanda-data/redpanda,1836,raft: Lazy flush mode for slow drives,duplicate_or_missing
+https://github.com/redpanda-data/redpanda/issues/2024,redpanda-data/redpanda,2024,High latency on single broker,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/21395,redpanda-data/redpanda,21395,CI Failure (key symptom) in `WriteCachingFailureInjectionTest.test_leader_epoch` ,state_after_restart
+https://github.com/redpanda-data/redpanda/issues/2246,redpanda-data/redpanda,2246,cluster: failure in `NodeOperationFuzzyTest.test_node_opeartions`,state_after_restart
+https://github.com/redpanda-data/redpanda/issues/2252,redpanda-data/redpanda,2252,raft/test: exceptional future ignored shutting down test,state_after_restart
+https://github.com/redpanda-data/redpanda/issues/22740,redpanda-data/redpanda,22740,Reactor thread stalls on EBS disks,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/2556,redpanda-data/redpanda,2556,rpk cluster offsets always reports identical offset/lag for different groups,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/25908,redpanda-data/redpanda,25908,[v24.3.x] Introduced `raft::state_machine` initial recovery policy,state_after_restart
+https://github.com/redpanda-data/redpanda/issues/25918,redpanda-data/redpanda,25918,Log End Offset always +1 but no message found,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/2686,redpanda-data/redpanda,2686,Chaos tests and failure injection,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/2863,redpanda-data/redpanda,2863,Re-enable existing archival and shadow indexing tests,state_after_restart
+https://github.com/redpanda-data/redpanda/issues/29940,redpanda-data/redpanda,29940,nats_jetstream input: allow configurable batch size for Fetch() to improve throughput,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/30385,redpanda-data/redpanda,30385,"Health reporting cache reports false leaderless/under-replicated partitions, causing sidecar readiness probe failures",state_after_restart;trigger_latency
+https://github.com/redpanda-data/redpanda/issues/3046,redpanda-data/redpanda,3046,Topic not responsive and does not recover after high load ingestion of about 4 hrs,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/3052,redpanda-data/redpanda,3052,New cloud defaults,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/30871,redpanda-data/redpanda,30871,[v25.2.x] k/s/group_manager: fix inflated consumer group lag after log truncation,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/3312,redpanda-data/redpanda,3312,test: ci failure in NodeOperationFuzzyTest.test_node_opeartions.enable_failures=True,duplicate_or_missing
+https://github.com/redpanda-data/redpanda/issues/3323,redpanda-data/redpanda,3323,storage: crash at `offset_translator_state.cc:88) 'data_offset >= min_data_offset'`,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/3400,redpanda-data/redpanda,3400,failure of `rptest.tests.partition_movement_test.PartitionMovementTest.test_dynamic` test,state_after_restart
+https://github.com/redpanda-data/redpanda/issues/3430,redpanda-data/redpanda,3430,Doc: How to monitor consumer and producer behavior,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/3539,redpanda-data/redpanda,3539,AddressSanitizer heap-user-after-free in `NodeOperationFuzzyTest.test_node_opeartions`,state_after_restart
+https://github.com/redpanda-data/redpanda/issues/3545,redpanda-data/redpanda,3545,cloud_storage: `AssertionError: 21 acked message did not make it to the Consumer.` after partition movement,duplicate_or_missing
+https://github.com/redpanda-data/redpanda/issues/3556,redpanda-data/redpanda,3556,Coproc metrics,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/3643,redpanda-data/redpanda,3643,Explosion of errors & latency after few hours of sustained production,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/376,redpanda-data/redpanda,376,storage: perform eager adaptive fallocation rather than lazy fallocation,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/4035,redpanda-data/redpanda,4035,storage: improve handling of out-of-order timestamps within a log segment,state_after_restart
+https://github.com/redpanda-data/redpanda/issues/4041,redpanda-data/redpanda,4041,Clean up naming of `delete_retention_ms`,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/4100,redpanda-data/redpanda,4100,SI: Use Shadow Indexing for fast decommission/partition movement,state_after_restart
+https://github.com/redpanda-data/redpanda/issues/4466,redpanda-data/redpanda,4466,storage: assertion failure in `offset_translator_state.cc`,state_after_restart
+https://github.com/redpanda-data/redpanda/issues/5241,redpanda-data/redpanda,5241,Crash: assertion in offset_translator_state (`EndToEndTopicRecovery` `test_restore` failed),state_after_restart
+https://github.com/redpanda-data/redpanda/issues/5559,redpanda-data/redpanda,5559,metrics: consumer group lag is incorrect,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/571,redpanda-data/redpanda,571,Anyone tested with debezium connect?,state_after_restart
+https://github.com/redpanda-data/redpanda/issues/5958,redpanda-data/redpanda,5958,Coordinated raft recovery,state_after_restart
+https://github.com/redpanda-data/redpanda/issues/608,redpanda-data/redpanda,608,High latencies seen when machine saturation is hit,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/6083,redpanda-data/redpanda,6083,Redpanda nodes get slow and unresponsive when using date picker offset tool in Console,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/6301,redpanda-data/redpanda,6301,22.2.1 | NOT_LEADER_FOR_PARTITION cause offset reset -1 and lost records,duplicate_or_missing
+https://github.com/redpanda-data/redpanda/issues/6334,redpanda-data/redpanda,6334,CI Failure (assertion error for metric aggregatedEndToEndLatencyAvg) `ManyPartitionsTest.test_omb`,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/642,redpanda-data/redpanda,642,Provide monitoring information on consumer lag,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/7243,redpanda-data/redpanda,7243,Not able to get better performance with redpanda as compared to kafka. ,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/7355,redpanda-data/redpanda,7355,"Can't decommission node, cluster stuck in reconciliation loop?",state_after_restart
+https://github.com/redpanda-data/redpanda/issues/7370,redpanda-data/redpanda,7370,Clear maintenance mode when nodes are removed,state_after_restart
+https://github.com/redpanda-data/redpanda/issues/7392,redpanda-data/redpanda,7392,Consumer Group metrics,trigger_latency
+https://github.com/redpanda-data/redpanda/issues/7629,redpanda-data/redpanda,7629,Yield in group state recovery loop,state_after_restart
+https://github.com/redpanda-data/redpanda/issues/7758,redpanda-data/redpanda,7758,CI Failure in EndToEndTopicRecovery.test_restore_with_config_batches,state_after_restart
+https://github.com/redpanda-data/redpanda/issues/7969,redpanda-data/redpanda,7969,[v22.3.x] Yield in group state recovery loop,state_after_restart
+https://github.com/redpanda-data/redpanda/issues/8388,redpanda-data/redpanda,8388,"CI Failure BadLogLines [unexpected REST API error """" detected, code AccessDenied] in `TopicRecoveryTest.test_admin_api_recovery`",state_after_restart
+https://github.com/redpanda-data/redpanda/issues/8601,redpanda-data/redpanda,8601,`initiate_topic_scan_and_recovery` does not work with Azure containers,state_after_restart
+https://github.com/redpanda-data/redpanda/issues/8679,redpanda-data/redpanda,8679,CI Failure (assertion) in `TopicRecoveryTest.test_admin_api_recovery`,state_after_restart
+https://github.com/redpanda-data/redpanda/issues/9002,redpanda-data/redpanda,9002,Add a detailed view to `rpk cluster storage recovery status`,state_after_restart
+https://github.com/redpanda-data/redpanda/issues/9169,redpanda-data/redpanda,9169,topic recovery on GCP delete call fails with error,state_after_restart
+https://github.com/redpanda-data/redpanda/issues/9571,redpanda-data/redpanda,9571,Atomic consume-transform-produce loop may lead to duplicates on fault injects,duplicate_or_missing
+https://github.com/redpanda-data/redpanda/issues/967,redpanda-data/redpanda,967,"rpk: When printing out consumer lag, show client-id and host",trigger_latency
+https://github.com/redpanda-data/redpanda/issues/9718,redpanda-data/redpanda,9718,Throughput drops to zero after node restarts after ~10 minutes of downtime,trigger_latency
+https://github.com/segmentio/kafka-go/issues/1021,segmentio/kafka-go,1021,Multiple consumer group offset problems with 0.4.36,trigger_latency
+https://github.com/segmentio/kafka-go/issues/1097,segmentio/kafka-go,1097,A production-grade sample code on how to read message,duplicate_or_missing
+https://github.com/segmentio/kafka-go/issues/1099,segmentio/kafka-go,1099,Kafka cluster unavailable cause close the async writer blocked for a long time,duplicate_or_missing
+https://github.com/segmentio/kafka-go/issues/1109,segmentio/kafka-go,1109,DescribeGroups hangs for inactive groups,trigger_latency
+https://github.com/segmentio/kafka-go/issues/1126,segmentio/kafka-go,1126,Synchronous `CommitMessages` is not always synchronous,duplicate_or_missing
+https://github.com/segmentio/kafka-go/issues/1147,segmentio/kafka-go,1147,Client Describegroup returns empty Members,trigger_latency
+https://github.com/segmentio/kafka-go/issues/1148,segmentio/kafka-go,1148,Have optional metadata when doing a commit message,state_after_restart
+https://github.com/segmentio/kafka-go/issues/1163,segmentio/kafka-go,1163,Kafka Lag and Offset with GroupID,trigger_latency
+https://github.com/segmentio/kafka-go/issues/1179,segmentio/kafka-go,1179,Data loss when using consumer groups + commit offsets sync,duplicate_or_missing
+https://github.com/segmentio/kafka-go/issues/119,segmentio/kafka-go,119,what if I use both async and RequiredAcks for Writer?,duplicate_or_missing
+https://github.com/segmentio/kafka-go/issues/1259,segmentio/kafka-go,1259,Duplicate consumption occurs when join a new consumer and CommitInterval is configured,duplicate_or_missing
+https://github.com/segmentio/kafka-go/issues/1319,segmentio/kafka-go,1319,Reader with ReaderGroup can lose first messages sent to the new topic,duplicate_or_missing
+https://github.com/segmentio/kafka-go/issues/1323,segmentio/kafka-go,1323,"In ReaderStats struct, support GroupTopics if that's set",trigger_latency
+https://github.com/segmentio/kafka-go/issues/1352,segmentio/kafka-go,1352,EOF errors aren't retried by the Writer,duplicate_or_missing
+https://github.com/segmentio/kafka-go/issues/136,segmentio/kafka-go,136,Large reader lag (in consumer group),trigger_latency
+https://github.com/segmentio/kafka-go/issues/1463,segmentio/kafka-go,1463,"compress/zstd: pooled encoders are lost to garbage collection, and each rebuilt encoder allocates a 16 MiB history buffer",state_after_restart
+https://github.com/segmentio/kafka-go/issues/220,segmentio/kafka-go,220,Consumed message returned stanger offset and it seems lost some messages,duplicate_or_missing
+https://github.com/segmentio/kafka-go/issues/278,segmentio/kafka-go,278,Can the order of messages in a partition be lost due to batch retries?,duplicate_or_missing
+https://github.com/segmentio/kafka-go/issues/286,segmentio/kafka-go,286,How do I reuse a Write connection ?,trigger_latency
+https://github.com/segmentio/kafka-go/issues/326,segmentio/kafka-go,326,Why write message so slow!,trigger_latency
+https://github.com/segmentio/kafka-go/issues/349,segmentio/kafka-go,349,ReadMessage will not commit messages when using ConsumerGroup,duplicate_or_missing
+https://github.com/segmentio/kafka-go/issues/360,segmentio/kafka-go,360,Reader does not consume all the message[data lost],duplicate_or_missing
+https://github.com/segmentio/kafka-go/issues/365,segmentio/kafka-go,365, the kafka reader is reading before the first offset ,trigger_latency
+https://github.com/segmentio/kafka-go/issues/432,segmentio/kafka-go,432,on consumer start generation contains last already ack messages,duplicate_or_missing;trigger_latency
+https://github.com/segmentio/kafka-go/issues/448,segmentio/kafka-go,448,"Consumer is stuck, when facing a message with unsupported compression",duplicate_or_missing
+https://github.com/segmentio/kafka-go/issues/466,segmentio/kafka-go,466,Possibility to get Generation information when using Reader,trigger_latency
+https://github.com/segmentio/kafka-go/issues/5,segmentio/kafka-go,5,Consumer Group - Self Balanced Consumers ,duplicate_or_missing
+https://github.com/segmentio/kafka-go/issues/506,segmentio/kafka-go,506,High Consumer fetch latency - around 1-3s,trigger_latency
+https://github.com/segmentio/kafka-go/issues/508,segmentio/kafka-go,508,Reader Stats().Lag always returns 0,trigger_latency
+https://github.com/segmentio/kafka-go/issues/554,segmentio/kafka-go,554,Writer.RequiredAcks does not make any improvement in delivery-latency of kafka-message,trigger_latency
+https://github.com/segmentio/kafka-go/issues/556,segmentio/kafka-go,556,Consumer Group ignores/no read a partition,trigger_latency
+https://github.com/segmentio/kafka-go/issues/590,segmentio/kafka-go,590,why (*Reader).SetOffset will return an error when GroupID is set ?,trigger_latency
+https://github.com/segmentio/kafka-go/issues/606,segmentio/kafka-go,606,Question: bound for sending messages,duplicate_or_missing
+https://github.com/segmentio/kafka-go/issues/620,segmentio/kafka-go,620,ListOffsetsRequest - FirstOffset is always zero,trigger_latency
+https://github.com/segmentio/kafka-go/issues/626,segmentio/kafka-go,626,reader ReadMessage cause data loss,duplicate_or_missing
+https://github.com/segmentio/kafka-go/issues/645,segmentio/kafka-go,645,writer attempts to create thousands of new connections against the broker during traffic spikes,trigger_latency
+https://github.com/segmentio/kafka-go/issues/65,segmentio/kafka-go,65,Q: What is the intended design for fast producers ?,duplicate_or_missing
+https://github.com/segmentio/kafka-go/issues/711,segmentio/kafka-go,711,Question: starting offsets - do they work with consumer groups?,duplicate_or_missing
+https://github.com/segmentio/kafka-go/issues/727,segmentio/kafka-go,727,ReadMessage from a single consumer takes 15 minutes to consume message from a single partition topic,trigger_latency
+https://github.com/segmentio/kafka-go/issues/772,segmentio/kafka-go,772,getting duplicate messages on consumer,duplicate_or_missing
+https://github.com/segmentio/kafka-go/issues/789,segmentio/kafka-go,789,AWS kafka consumer group CommitMessages takes 2ms which makes read very slow,trigger_latency
+https://github.com/segmentio/kafka-go/issues/829,segmentio/kafka-go,829,Producing first message with the AWS_IAM_MSK authentication take a very long time,trigger_latency
+https://github.com/segmentio/kafka-go/issues/847,segmentio/kafka-go,847,GoRoutines running readers appear to stall resulting in large lags on the consumer_groups,trigger_latency
+https://github.com/segmentio/kafka-go/issues/862,segmentio/kafka-go,862,Is there some way to get current lag of the current consumer group?,trigger_latency
+https://github.com/segmentio/kafka-go/issues/904,segmentio/kafka-go,904,Reader using GroupID can miss messages when restarting (does not set offsets for all partitions),trigger_latency
+https://github.com/segmentio/kafka-go/issues/955,segmentio/kafka-go,955,GoRoutines running readers appear to stall resulting in large lags on the consumer_groups,trigger_latency
+https://github.com/segmentio/kafka-go/issues/980,segmentio/kafka-go,980,memory leak while using async writer,duplicate_or_missing
+https://github.com/strimzi/strimzi-kafka-operator/issues/10450,strimzi/strimzi-kafka-operator,10450,[Bug]: KafkaConnectors cannot be scaled with HPA via KEDA,trigger_latency
+https://github.com/strimzi/strimzi-kafka-operator/issues/11279,strimzi/strimzi-kafka-operator,11279,[Bug]: Strimzi restart pod with pvc in  FileSystemResizePending  state before it can be resized online without restart,trigger_latency
+https://github.com/strimzi/strimzi-kafka-operator/issues/11448,strimzi/strimzi-kafka-operator,11448,[Bug]: Connect build uses structure that Kafka warns against,state_after_restart
+https://github.com/strimzi/strimzi-kafka-operator/issues/11451,strimzi/strimzi-kafka-operator,11451,[Bug]: Support for Kafka Consumer Group Lag Metrics in KRaft Mode (Strimzi),trigger_latency
+https://github.com/strimzi/strimzi-kafka-operator/issues/11842,strimzi/strimzi-kafka-operator,11842,[CRD-v1] Redesign for KafkaMirrorMaker2 CRD,state_after_restart
+https://github.com/strimzi/strimzi-kafka-operator/issues/11844,strimzi/strimzi-kafka-operator,11844,[CRD-v1] Should we remove `.status.kafkaMetadataState` in the `Kafka` CR status,state_after_restart
+https://github.com/strimzi/strimzi-kafka-operator/issues/12252,strimzi/strimzi-kafka-operator,12252,KafkaMirror2 between two clusters is throwing Received fatal alert: internal_error and Caused by: org.apache.kafka.common.errors.SslAuthenticationException: SSL handshake failed. Please help whats the issue with configurations,trigger_latency
+https://github.com/strimzi/strimzi-kafka-operator/issues/12569,strimzi/strimzi-kafka-operator,12569,[Enhancement]: Fix missing Kafka Exporter dashboard in Strimzi Metrics Reporter path and add stable UIDs and cross-dashboard links,trigger_latency
+https://github.com/strimzi/strimzi-kafka-operator/issues/12583,strimzi/strimzi-kafka-operator,12583,[Enhancement]: Support Pause / Hibernation Mode for Kafka Clusters,state_after_restart
+https://github.com/strimzi/strimzi-kafka-operator/issues/12649,strimzi/strimzi-kafka-operator,12649,[Bug]: Kafka rolling reconciliation can fail and loop during Strimzi-driven rolling updates instead of waiting for ISR recovery,state_after_restart
+https://github.com/strimzi/strimzi-kafka-operator/issues/12760,strimzi/strimzi-kafka-operator,12760,[Bug] Controller pod reports 1/1 Ready while KRaft quorum is wedged after cold-boot DNS race; cluster never recovers without manual restart,state_after_restart
+https://github.com/strimzi/strimzi-kafka-operator/issues/12870,strimzi/strimzi-kafka-operator,12870,[Bug]: Consumer lag panels are not working in the MirrorMaker2 grafana dashboard,trigger_latency
+https://github.com/strimzi/strimzi-kafka-operator/issues/12922,strimzi/strimzi-kafka-operator,12922,Investigate how to handle lower activity of the `kafka-exporter` project,trigger_latency
+https://github.com/strimzi/strimzi-kafka-operator/issues/13057,strimzi/strimzi-kafka-operator,13057,[Enhancement]: Generalize durable per-broker progress tracking for interrupted Kafka rolling updates,state_after_restart
+https://github.com/strimzi/strimzi-kafka-operator/issues/13176,strimzi/strimzi-kafka-operator,13176,[Enhancement]: Allow ClusterIPs to be used for internal traffic between brokers and controllers,state_after_restart
+https://github.com/strimzi/strimzi-kafka-operator/issues/1411,strimzi/strimzi-kafka-operator,1411,Older chart versions not working,state_after_restart
+https://github.com/strimzi/strimzi-kafka-operator/issues/152,strimzi/strimzi-kafka-operator,152,Add support for Persistent volumes updates,state_after_restart
+https://github.com/strimzi/strimzi-kafka-operator/issues/1559,strimzi/strimzi-kafka-operator,1559,Previous versions of chart broken after new release,state_after_restart
+https://github.com/strimzi/strimzi-kafka-operator/issues/1593,strimzi/strimzi-kafka-operator,1593,[Question] Topics getting deleted on reinstall of Kafka with persistent storage,state_after_restart
+https://github.com/strimzi/strimzi-kafka-operator/issues/1977,strimzi/strimzi-kafka-operator,1977,[Enhancement] Use dynamic broker reconfiguration where possible,trigger_latency
+https://github.com/strimzi/strimzi-kafka-operator/issues/2589,strimzi/strimzi-kafka-operator,2589,[Enhancement] Allow the Topic Operator Zookeeper node path to be configurable,state_after_restart
+https://github.com/strimzi/strimzi-kafka-operator/issues/2649,strimzi/strimzi-kafka-operator,2649,No Prometheus service to connect Grafana,trigger_latency
+https://github.com/strimzi/strimzi-kafka-operator/issues/2764,strimzi/strimzi-kafka-operator,2764,[Question] Prometheus metrics from zookeeper,trigger_latency
+https://github.com/strimzi/strimzi-kafka-operator/issues/2804,strimzi/strimzi-kafka-operator,2804,Monitoring strimzi kafka cluster,duplicate_or_missing
+https://github.com/strimzi/strimzi-kafka-operator/issues/2941,strimzi/strimzi-kafka-operator,2941,[Question] Reccomendation about readness probe,duplicate_or_missing
+https://github.com/strimzi/strimzi-kafka-operator/issues/2976,strimzi/strimzi-kafka-operator,2976,"[Enhancement] Possibility to configure more containers in a Pod (sidecars, init containers)",trigger_latency
+https://github.com/strimzi/strimzi-kafka-operator/issues/3021,strimzi/strimzi-kafka-operator,3021,[Question] Token is not getting refreshed,state_after_restart
+https://github.com/strimzi/strimzi-kafka-operator/issues/3231,strimzi/strimzi-kafka-operator,3231,[Question] Kafkaconnector runs very slow and encounters some errors,duplicate_or_missing
+https://github.com/strimzi/strimzi-kafka-operator/issues/3318,strimzi/strimzi-kafka-operator,3318,[Enhancement] Add list of used topics to KafkaConnector statuses,trigger_latency
+https://github.com/strimzi/strimzi-kafka-operator/issues/3323,strimzi/strimzi-kafka-operator,3323,[Bug] Kafka Exporter do not accept SASL configuration,trigger_latency
+https://github.com/strimzi/strimzi-kafka-operator/issues/3343,strimzi/strimzi-kafka-operator,3343,Kafka latency spikes,trigger_latency
+https://github.com/strimzi/strimzi-kafka-operator/issues/3584,strimzi/strimzi-kafka-operator,3584,[Question] Missing kafka_cluster_* metrics,trigger_latency
+https://github.com/strimzi/strimzi-kafka-operator/issues/3593,strimzi/strimzi-kafka-operator,3593,How to monitor or get notified with failed task in kctr?,duplicate_or_missing
+https://github.com/strimzi/strimzi-kafka-operator/issues/369,strimzi/strimzi-kafka-operator,369,Topic Controller should work across multiple namespaces,state_after_restart
+https://github.com/strimzi/strimzi-kafka-operator/issues/3847,strimzi/strimzi-kafka-operator,3847,kafka cluster Persistent storage Permission denied,trigger_latency
+https://github.com/strimzi/strimzi-kafka-operator/issues/3949,strimzi/strimzi-kafka-operator,3949,[Bug] MirrorMaker does not use the consumer bootstrapServer value specified in config.yaml,duplicate_or_missing
+https://github.com/strimzi/strimzi-kafka-operator/issues/40,strimzi/strimzi-kafka-operator,40,Requirements for Controller,state_after_restart
+https://github.com/strimzi/strimzi-kafka-operator/issues/4913,strimzi/strimzi-kafka-operator,4913,Avoid rolling updates for scale down and scale up operations ,trigger_latency
+https://github.com/strimzi/strimzi-kafka-operator/issues/4998,strimzi/strimzi-kafka-operator,4998,[Bug] Topic Operator Reconcilation Revert Kafkatopic CRD Definitions,state_after_restart
+https://github.com/strimzi/strimzi-kafka-operator/issues/5263,strimzi/strimzi-kafka-operator,5263,Restart loop after unclean shutdown,state_after_restart
+https://github.com/strimzi/strimzi-kafka-operator/issues/5533,strimzi/strimzi-kafka-operator,5533,MirrorMaker2 stopped syncing offsets,trigger_latency
+https://github.com/strimzi/strimzi-kafka-operator/issues/5764,strimzi/strimzi-kafka-operator,5764,kafkaExporter container cannot start anymore in strimzi 0.26,trigger_latency
+https://github.com/strimzi/strimzi-kafka-operator/issues/6046,strimzi/strimzi-kafka-operator,6046,Topic Operator failing to start with io.vertx.core.VertxException: Thread blocked,state_after_restart
+https://github.com/strimzi/strimzi-kafka-operator/issues/6136,strimzi/strimzi-kafka-operator,6136,PKIX errors due to certs not renewing,state_after_restart
+https://github.com/strimzi/strimzi-kafka-operator/issues/6137,strimzi/strimzi-kafka-operator,6137,Kafka Exporter has **CrashLoopBackOff** and can't recover.,trigger_latency
+https://github.com/strimzi/strimzi-kafka-operator/issues/6273,strimzi/strimzi-kafka-operator,6273,MM2: Allow configuring topic pattern on connector level,duplicate_or_missing
+https://github.com/strimzi/strimzi-kafka-operator/issues/6476,strimzi/strimzi-kafka-operator,6476,Cold back tool should make it more clear if it succeeded or not,state_after_restart
+https://github.com/strimzi/strimzi-kafka-operator/issues/6578,strimzi/strimzi-kafka-operator,6578,Strimzi duplicate topics,state_after_restart
+https://github.com/strimzi/strimzi-kafka-operator/issues/6671,strimzi/strimzi-kafka-operator,6671,"Topic operator throws InvalidStateStoreException repeatedly, and doesn't recover",state_after_restart
+https://github.com/strimzi/strimzi-kafka-operator/issues/6862,strimzi/strimzi-kafka-operator,6862,ScaleUp and ScaleDown is not working with KRaft mode,state_after_restart
+https://github.com/strimzi/strimzi-kafka-operator/issues/7391,strimzi/strimzi-kafka-operator,7391,infinite rolling loop for kafka pods when udpate configs,state_after_restart
+https://github.com/strimzi/strimzi-kafka-operator/issues/7484,strimzi/strimzi-kafka-operator,7484,Reconciliation error after pods crashed  [ Could not roll pod  - due to Error getting broker config ],state_after_restart
+https://github.com/strimzi/strimzi-kafka-operator/issues/7802,strimzi/strimzi-kafka-operator,7802,Broker keeps restarting on kubernetes while reloading producer snapshot,state_after_restart
+https://github.com/strimzi/strimzi-kafka-operator/issues/7845,strimzi/strimzi-kafka-operator,7845,Installing your own clients CA,state_after_restart
+https://github.com/strimzi/strimzi-kafka-operator/issues/8189,strimzi/strimzi-kafka-operator,8189,Unexpected higher latencies during rolling upgrade,trigger_latency
+https://github.com/strimzi/strimzi-kafka-operator/issues/878,strimzi/strimzi-kafka-operator,878,how to gracefully shutdown a node,duplicate_or_missing
+https://github.com/strimzi/strimzi-kafka-operator/issues/8850,strimzi/strimzi-kafka-operator,8850,[Enhancement]: Liveness / readiness probe for Kraft mode ,state_after_restart
+https://github.com/strimzi/strimzi-kafka-operator/issues/9158,strimzi/strimzi-kafka-operator,9158,[Enhancement]: Support resetting offsets for KafkaConnect,duplicate_or_missing
+https://github.com/strimzi/strimzi-kafka-operator/issues/9231,strimzi/strimzi-kafka-operator,9231,[Enhancement]: kafka-exporter make offset lag for disconnected consumers configuratble,trigger_latency
+https://github.com/strimzi/strimzi-kafka-operator/issues/9254,strimzi/strimzi-kafka-operator,9254,[Bug]: KafkaMirrorMaker2 Overreplication,duplicate_or_missing
+https://github.com/strimzi/strimzi-kafka-operator/issues/9503,strimzi/strimzi-kafka-operator,9503,[Bug]:  Topic operator pod cannot start due to Thread blocked ,state_after_restart
+https://github.com/strimzi/strimzi-kafka-operator/issues/9609,strimzi/strimzi-kafka-operator,9609,[Bug]: Kafmirrormaker2 not translating consumergroup offsets,trigger_latency
+https://github.com/strimzi/strimzi-kafka-operator/issues/9847,strimzi/strimzi-kafka-operator,9847,Strimzi mirrormaker2 consumer offset not getting synced properly.,trigger_latency
+https://github.com/strimzi/strimzi-kafka-operator/issues/9901,strimzi/strimzi-kafka-operator,9901,[Bug]: Unable to use the load balancer in production during a rolling update,duplicate_or_missing
+https://github.com/tulios/kafkajs/issues/1009,tulios/kafkajs,1009,[Question] Specified group generation id is not valid,trigger_latency
+https://github.com/tulios/kafkajs/issues/1010,tulios/kafkajs,1010,[Question] How to check if consumer is healthy?,trigger_latency
+https://github.com/tulios/kafkajs/issues/1066,tulios/kafkajs,1066,Rebalancing event emitted at consumer level,trigger_latency
+https://github.com/tulios/kafkajs/issues/1087,tulios/kafkajs,1087,Allow manually consuming messages,duplicate_or_missing
+https://github.com/tulios/kafkajs/issues/1119,tulios/kafkajs,1119,"Unexpected error ""Offset out of range"" causes the consumer group to drop messages",trigger_latency
+https://github.com/tulios/kafkajs/issues/1140,tulios/kafkajs,1140,Consumers constantly get stuck,trigger_latency
+https://github.com/tulios/kafkajs/issues/1281,tulios/kafkajs,1281,Observing consumer lag build up when consumer is doing 1 sec IO activity on each message,trigger_latency
+https://github.com/tulios/kafkajs/issues/130,tulios/kafkajs,130,Response heartbeat key 12 | Error : The coordinator is not aware of this member,trigger_latency
+https://github.com/tulios/kafkajs/issues/1303,tulios/kafkajs,1303,v1.16.0 - Lossing data when one node of the cluster is lost,duplicate_or_missing
+https://github.com/tulios/kafkajs/issues/1365,tulios/kafkajs,1365,"Fetch duration takes ""maxWaitTimeInMs"" even when consumer is lagging behind a lot",trigger_latency
+https://github.com/tulios/kafkajs/issues/1380,tulios/kafkajs,1380,Crash: Error: value should be an instance of Encoder,trigger_latency
+https://github.com/tulios/kafkajs/issues/1415,tulios/kafkajs,1415,Retry count not reset between polls,duplicate_or_missing
+https://github.com/tulios/kafkajs/issues/1435,tulios/kafkajs,1435,Intermittent Connection Timeouts with Lambda Producer using IAM Auth,trigger_latency
+https://github.com/tulios/kafkajs/issues/1439,tulios/kafkajs,1439,Can KafkaJS failover when a broker is down?,duplicate_or_missing
+https://github.com/tulios/kafkajs/issues/1549,tulios/kafkajs,1549,Implement Admin::deleteConsumerGroupOffsets,trigger_latency
+https://github.com/tulios/kafkajs/issues/1554,tulios/kafkajs,1554,Consumer Rebalancing Impact On Data ,duplicate_or_missing
+https://github.com/tulios/kafkajs/issues/1613,tulios/kafkajs,1613,Kafka js consumer lag issue,trigger_latency
+https://github.com/tulios/kafkajs/issues/1626,tulios/kafkajs,1626,Capability to flush pending requests for a producer,duplicate_or_missing
+https://github.com/tulios/kafkajs/issues/1691,tulios/kafkajs,1691,KafkaJSRequestTimeoutError during consumption leading to partition backlog,duplicate_or_missing
+https://github.com/tulios/kafkajs/issues/1697,tulios/kafkajs,1697,Re Consuming KafkaJs,duplicate_or_missing
+https://github.com/tulios/kafkajs/issues/1706,tulios/kafkajs,1706,Enhance the instrumentations events to support metrics collection,trigger_latency
+https://github.com/tulios/kafkajs/issues/1735,tulios/kafkajs,1735,consume all messages on msk topic and then exit with aws lambda,trigger_latency
+https://github.com/tulios/kafkajs/issues/22,tulios/kafkajs,22,Don't retry on all brokers when producing,duplicate_or_missing
+https://github.com/tulios/kafkajs/issues/25,tulios/kafkajs,25,Assign partitions based on lag,trigger_latency
+https://github.com/tulios/kafkajs/issues/257,tulios/kafkajs,257,Response without match,duplicate_or_missing
+https://github.com/tulios/kafkajs/issues/289,tulios/kafkajs,289,List of companies using KafkaJS,trigger_latency
+https://github.com/tulios/kafkajs/issues/316,tulios/kafkajs,316,Phantom Lag,trigger_latency
+https://github.com/tulios/kafkajs/issues/353,tulios/kafkajs,353,Idempotent with async messages,duplicate_or_missing
+https://github.com/tulios/kafkajs/issues/370,tulios/kafkajs,370,5 sec lag with multi broker,trigger_latency
+https://github.com/tulios/kafkajs/issues/373,tulios/kafkajs,373,Add manual assignment of TopicPartitions to Consumer,state_after_restart
+https://github.com/tulios/kafkajs/issues/387,tulios/kafkajs,387,Heartbeats can not be sent manually until messages have been consumed,state_after_restart
+https://github.com/tulios/kafkajs/issues/395,tulios/kafkajs,395,"Consumer.seek commits an offset, causing possible data and metadata loss",state_after_restart
+https://github.com/tulios/kafkajs/issues/403,tulios/kafkajs,403,Consumer gets stuck when it receives a control batch,trigger_latency
+https://github.com/tulios/kafkajs/issues/507,tulios/kafkajs,507,How should one perform orderly shutdown with committing offsets?,trigger_latency
+https://github.com/tulios/kafkajs/issues/561,tulios/kafkajs,561,kafka js not consuming messages,trigger_latency
+https://github.com/tulios/kafkajs/issues/571,tulios/kafkajs,571,Force kill connection ?,trigger_latency
+https://github.com/tulios/kafkajs/issues/576,tulios/kafkajs,576,Issue with reading data from newly created topic,trigger_latency
+https://github.com/tulios/kafkajs/issues/603,tulios/kafkajs,603,kafkajs questions in a cluster environment,duplicate_or_missing
+https://github.com/tulios/kafkajs/issues/624,tulios/kafkajs,624,Unexpected breakdown of Kafka after every few days.,trigger_latency
+https://github.com/tulios/kafkajs/issues/628,tulios/kafkajs,628,Produced messages lost when KafkaJSNumberOfRetriesExceeded is raised,duplicate_or_missing
+https://github.com/tulios/kafkajs/issues/683,tulios/kafkajs,683,Fetch partitions in parallel,duplicate_or_missing
+https://github.com/tulios/kafkajs/issues/691,tulios/kafkajs,691,"ERROR: The group is rebalancing, so a rejoin is needed",duplicate_or_missing
+https://github.com/tulios/kafkajs/issues/715,tulios/kafkajs,715,Rare ERR_BUFFER_OUT_OF_BOUNDS,trigger_latency
+https://github.com/tulios/kafkajs/issues/736,tulios/kafkajs,736,Improving stable release process,duplicate_or_missing
+https://github.com/tulios/kafkajs/issues/794,tulios/kafkajs,794,"What does ""No active topic partitions"" mean?",trigger_latency
+https://github.com/tulios/kafkajs/issues/806,tulios/kafkajs,806,Issue when consumer more one partition,trigger_latency
+https://github.com/tulios/kafkajs/issues/831,tulios/kafkajs,831,"Connections with high latency result in a ""Failed to connect to seed broker"", ""Connection Timeout""",trigger_latency
+https://github.com/tulios/kafkajs/issues/836,tulios/kafkajs,836,Consumer is not consuming from some of the topics that it's subscribed to,trigger_latency
+https://github.com/tulios/kafkajs/issues/922,tulios/kafkajs,922,Rebalancing strategy: COOPERATIVE,duplicate_or_missing
+https://github.com/tulios/kafkajs/issues/961,tulios/kafkajs,961,Allow sharing of `Cluster`/`BrokerPool` instances with multiple consumers,trigger_latency
+https://github.com/tulios/kafkajs/issues/98,tulios/kafkajs,98,Calling `seek` within `eachMessage` does not abort the current batch,duplicate_or_missing

@@ -1,0 +1,19 @@
+query_key,query,tag,count
+transactional_outbox,"""transactional outbox""",apache-kafka,7
+transactional_outbox,"""transactional outbox""",nats.io,0
+transactional_outbox,"""transactional outbox""",apache-pulsar,0
+transactional_outbox,"""transactional outbox""",redpanda,0
+transactional_outbox,"""transactional outbox""",debezium,1
+transactional_outbox,"""transactional outbox""",(any),58
+outbox_pattern,"""outbox pattern""",apache-kafka,25
+outbox_pattern,"""outbox pattern""",nats.io,0
+outbox_pattern,"""outbox pattern""",apache-pulsar,0
+outbox_pattern,"""outbox pattern""",redpanda,0
+outbox_pattern,"""outbox pattern""",debezium,19
+outbox_pattern,"""outbox pattern""",(any),118
+dual_write,"""dual write""",apache-kafka,2
+dual_write,"""dual write""",nats.io,0
+dual_write,"""dual write""",apache-pulsar,0
+dual_write,"""dual write""",redpanda,0
+dual_write,"""dual write""",debezium,1
+dual_write,"""dual write""",(any),26

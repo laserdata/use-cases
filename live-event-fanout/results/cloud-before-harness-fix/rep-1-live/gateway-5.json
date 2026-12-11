@@ -1,0 +1,10 @@
+{
+  "gateway": 5,
+  "readers": [
+    20,
+    21,
+    22,
+    23
+  ],
+  "task_errors": []
+}

@@ -1,0 +1,37 @@
+{
+  "nodes": 3,
+  "samples": 845,
+  "t_start": 1796216993.079,
+  "t_end": 1796217836.592,
+  "cpu_max_pct": 29.1,
+  "cpu_median_pct": 11.1,
+  "under_replicated_max": 0,
+  "below_quorum_max": 0,
+  "restarts": 0,
+  "per_node": {
+    "1": {
+      "cpu_max_pct": 17.0,
+      "disk_growth_gib": 3.17,
+      "written_gib": 3.79,
+      "role_end": "follower"
+    },
+    "2": {
+      "cpu_max_pct": 29.1,
+      "disk_growth_gib": 3.17,
+      "written_gib": 3.8,
+      "role_end": "leader"
+    },
+    "3": {
+      "cpu_max_pct": 18.0,
+      "disk_growth_gib": 3.16,
+      "written_gib": 3.79,
+      "role_end": "follower"
+    }
+  },
+  "cpu_max_pct_in": {
+    "2x burst": 15.1,
+    "backfill": 17.0
+  },
+  "source": "results/blog/rep-2-burst",
+  "faults": {}
+}

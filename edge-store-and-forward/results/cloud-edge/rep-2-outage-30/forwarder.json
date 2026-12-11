@@ -1,0 +1,9 @@
+{
+  "forwarded": 13200000,
+  "peak_backlog_records": 7216100,
+  "catch_up_seconds": 75.6,
+  "failed_sends": 180,
+  "reconnects": 180,
+  "already_in_cloud_after_failed_send": 0,
+  "fwd_batch": 1000
+}

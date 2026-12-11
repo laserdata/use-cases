@@ -1,0 +1,12 @@
+{"t": 1796294064.2690787, "test": "triggers", "event": "setup", "stream": "engagement", "partitions": 6, "retention_ms": 86400000.0}
+{"t": 1796294064.3621342, "test": "triggers", "event": "app_start", "index": 0, "partitions": [0, 2, 4]}
+{"t": 1796294064.3930962, "test": "triggers", "event": "app_start", "index": 1, "partitions": [1, 3, 5]}
+{"t": 1796294065.2417397, "test": "triggers", "event": "trigger_start", "partition": 4, "stored_offset": -1, "last_action_source_offset": -1, "rebuild_from_us": null, "restart": false}
+{"t": 1796294065.4013658, "test": "triggers", "event": "trigger_start", "partition": 3, "stored_offset": -1, "last_action_source_offset": -1, "rebuild_from_us": null, "restart": false}
+{"t": 1796294065.4243116, "test": "triggers", "event": "trigger_start", "partition": 1, "stored_offset": -1, "last_action_source_offset": -1, "rebuild_from_us": null, "restart": false}
+{"t": 1796294065.903479, "test": "triggers", "event": "trigger_start", "partition": 2, "stored_offset": -1, "last_action_source_offset": -1, "rebuild_from_us": null, "restart": false}
+{"t": 1796294066.0784826, "test": "triggers", "event": "trigger_start", "partition": 5, "stored_offset": -1, "last_action_source_offset": -1, "rebuild_from_us": null, "restart": false}
+{"t": 1796294066.2237427, "test": "triggers", "event": "trigger_start", "partition": 0, "stored_offset": -1, "last_action_source_offset": -1, "rebuild_from_us": null, "restart": false}
+{"t": 1796294079.0128858, "test": "triggers", "event": "producer_start", "index": 2, "partitions": [2, 5]}
+{"t": 1796294079.0135334, "test": "triggers", "event": "producer_start", "index": 1, "partitions": [1, 4]}
+{"t": 1796294079.013891, "test": "triggers", "event": "producer_start", "index": 0, "partitions": [0, 3]}

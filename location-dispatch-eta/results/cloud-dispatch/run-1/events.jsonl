@@ -1,0 +1,48 @@
+{"t": 1796298247.5078783, "test": "dispatch", "event": "setup", "stream": "mobility", "partitions": 8, "retention_ms": 21600000.0}
+{"t": 1796298247.6193812, "test": "dispatch", "event": "dispatch_start", "index": 4, "life": 1, "partitions": [4]}
+{"t": 1796298247.6200027, "test": "dispatch", "event": "dispatch_start", "index": 6, "life": 1, "partitions": [6]}
+{"t": 1796298247.6275506, "test": "dispatch", "event": "dispatch_start", "index": 2, "life": 1, "partitions": [2]}
+{"t": 1796298247.6561646, "test": "dispatch", "event": "dispatch_start", "index": 1, "life": 1, "partitions": [1]}
+{"t": 1796298247.6577272, "test": "dispatch", "event": "dispatch_start", "index": 5, "life": 1, "partitions": [5]}
+{"t": 1796298247.658731, "test": "dispatch", "event": "dispatch_start", "index": 7, "life": 1, "partitions": [7]}
+{"t": 1796298247.6588404, "test": "dispatch", "event": "dispatch_start", "index": 3, "life": 1, "partitions": [3]}
+{"t": 1796298247.6643121, "test": "dispatch", "event": "dispatch_start", "index": 0, "life": 1, "partitions": [0]}
+{"t": 1796298262.013634, "test": "dispatch", "event": "gateway_start", "index": 0, "partitions": [0, 4], "drivers": 31250}
+{"t": 1796298262.013828, "test": "dispatch", "event": "gateway_start", "index": 2, "partitions": [2, 6], "drivers": 31250}
+{"t": 1796298262.0138416, "test": "dispatch", "event": "gateway_start", "index": 1, "partitions": [1, 5], "drivers": 31250}
+{"t": 1796298262.0138953, "test": "dispatch", "event": "gateway_start", "index": 3, "partitions": [3, 7], "drivers": 31250}
+{"t": 1796299342.0015073, "test": "dispatch", "event": "dispatch_killed", "pids": [13306, 13308, 13310, 13312, 13313, 13315, 13317, 13319], "processes": 8}
+{"t": 1796299344.100817, "test": "dispatch", "event": "dispatch_start", "index": 4, "life": 2, "partitions": [4]}
+{"t": 1796299344.1022894, "test": "dispatch", "event": "dispatch_start", "index": 5, "life": 2, "partitions": [5]}
+{"t": 1796299344.102909, "test": "dispatch", "event": "dispatch_start", "index": 0, "life": 2, "partitions": [0]}
+{"t": 1796299344.1039598, "test": "dispatch", "event": "dispatch_start", "index": 3, "life": 2, "partitions": [3]}
+{"t": 1796299344.106005, "test": "dispatch", "event": "dispatch_start", "index": 6, "life": 2, "partitions": [6]}
+{"t": 1796299344.1060386, "test": "dispatch", "event": "dispatch_start", "index": 2, "life": 2, "partitions": [2]}
+{"t": 1796299344.108618, "test": "dispatch", "event": "dispatch_start", "index": 1, "life": 2, "partitions": [1]}
+{"t": 1796299344.1115308, "test": "dispatch", "event": "dispatch_start", "index": 7, "life": 2, "partitions": [7]}
+{"t": 1796299345.1287155, "test": "dispatch", "event": "dispatch_rebuild_seek", "index": 6, "life": 2, "seconds": 1.03}
+{"t": 1796299345.352555, "test": "dispatch", "event": "dispatch_rebuild_seek", "index": 0, "life": 2, "seconds": 1.25}
+{"t": 1796299345.3912468, "test": "dispatch", "event": "dispatch_rebuild_seek", "index": 3, "life": 2, "seconds": 1.29}
+{"t": 1796299345.4427931, "test": "dispatch", "event": "dispatch_rebuild_seek", "index": 4, "life": 2, "seconds": 1.35}
+{"t": 1796299345.4765122, "test": "dispatch", "event": "dispatch_rebuild_seek", "index": 5, "life": 2, "seconds": 1.38}
+{"t": 1796299345.609074, "test": "dispatch", "event": "dispatch_rebuild_seek", "index": 2, "life": 2, "seconds": 1.51}
+{"t": 1796299345.6658745, "test": "dispatch", "event": "dispatch_rebuild_seek", "index": 1, "life": 2, "seconds": 1.56}
+{"t": 1796299345.7037091, "test": "dispatch", "event": "dispatch_rebuild_seek", "index": 7, "life": 2, "seconds": 1.6}
+{"t": 1796299346.1148453, "test": "dispatch", "event": "dispatch_caught_up", "index": 6, "life": 2, "seconds": 2.01, "drivers": 6250, "rebuild_pings": 34602, "backlog_pings": 5194}
+{"t": 1796299346.3732657, "test": "dispatch", "event": "dispatch_caught_up", "index": 0, "life": 2, "seconds": 2.27, "drivers": 6250, "rebuild_pings": 34316, "backlog_pings": 5538}
+{"t": 1796299346.4547668, "test": "dispatch", "event": "dispatch_caught_up", "index": 3, "life": 2, "seconds": 2.35, "drivers": 6250, "rebuild_pings": 34064, "backlog_pings": 5702}
+{"t": 1796299346.4572155, "test": "dispatch", "event": "dispatch_caught_up", "index": 4, "life": 2, "seconds": 2.36, "drivers": 6250, "rebuild_pings": 33752, "backlog_pings": 5571}
+{"t": 1796299346.5215414, "test": "dispatch", "event": "dispatch_caught_up", "index": 5, "life": 2, "seconds": 2.42, "drivers": 6250, "rebuild_pings": 34324, "backlog_pings": 5741}
+{"t": 1796299346.7723641, "test": "dispatch", "event": "dispatch_caught_up", "index": 2, "life": 2, "seconds": 2.67, "drivers": 6250, "rebuild_pings": 33665, "backlog_pings": 5983}
+{"t": 1796299346.7723925, "test": "dispatch", "event": "dispatch_caught_up", "index": 7, "life": 2, "seconds": 2.66, "drivers": 6250, "rebuild_pings": 33895, "backlog_pings": 6011}
+{"t": 1796299346.7740295, "test": "dispatch", "event": "dispatch_caught_up", "index": 1, "life": 2, "seconds": 2.67, "drivers": 6250, "rebuild_pings": 33565, "backlog_pings": 6067}
+{"t": 1796299347.043781, "test": "dispatch", "event": "dispatch_rebuilt", "index": 6, "life": 2, "seconds": 2.94, "drivers": 6250, "rebuild_pings": 34602}
+{"t": 1796299347.1184967, "test": "dispatch", "event": "dispatch_rebuilt", "index": 4, "life": 2, "seconds": 2.99, "drivers": 6250, "rebuild_pings": 33752}
+{"t": 1796299347.75294, "test": "dispatch", "event": "dispatch_rebuilt", "index": 0, "life": 2, "seconds": 3.61, "drivers": 6250, "rebuild_pings": 34316}
+{"t": 1796299348.0365381, "test": "dispatch", "event": "dispatch_rebuilt", "index": 1, "life": 2, "seconds": 3.89, "drivers": 6250, "rebuild_pings": 33565}
+{"t": 1796299348.2252793, "test": "dispatch", "event": "dispatch_rebuilt", "index": 3, "life": 2, "seconds": 4.1, "drivers": 6250, "rebuild_pings": 34064}
+{"t": 1796299348.5074966, "test": "dispatch", "event": "dispatch_rebuilt", "index": 5, "life": 2, "seconds": 4.36, "drivers": 6250, "rebuild_pings": 34324}
+{"t": 1796299348.5961046, "test": "dispatch", "event": "dispatch_rebuilt", "index": 2, "life": 2, "seconds": 4.48, "drivers": 6250, "rebuild_pings": 33665}
+{"t": 1796299348.6289794, "test": "dispatch", "event": "dispatch_rebuilt", "index": 7, "life": 2, "seconds": 4.51, "drivers": 6250, "rebuild_pings": 33895}
+{"t": 1796299463.6610632, "test": "dispatch", "event": "phase", "phase": "replay"}
+{"t": 1796299491.6697412, "test": "dispatch", "event": "replay_done", "from_s": 600.0, "to_s": 900.0, "rate_limit": 0.0, "started_s": 1201.7, "seek_seconds": 0.04, "read": 7600000, "in_window": 7499760, "seconds": 26.8, "per_s": 283612, "missing": 0, "duplicates": 0}

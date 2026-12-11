@@ -1,0 +1,58 @@
+{
+  "nodes": 3,
+  "samples": 1941,
+  "t_start": 1796296592.01,
+  "t_end": 1796298530.633,
+  "cpu_max_pct": 101.8,
+  "cpu_median_pct": 33.1,
+  "under_replicated_max": 4,
+  "below_quorum_max": 4,
+  "restarts": 0,
+  "per_node": {
+    "1": {
+      "cpu_max_pct": 101.8,
+      "disk_growth_gib": 0.21,
+      "written_gib": 3.1,
+      "role_end": "leader"
+    },
+    "2": {
+      "cpu_max_pct": 99.5,
+      "disk_growth_gib": 0.22,
+      "written_gib": 3.1,
+      "role_end": "follower"
+    },
+    "3": {
+      "cpu_max_pct": 95.7,
+      "disk_growth_gib": 0.68,
+      "written_gib": 3.09,
+      "role_end": "follower"
+    }
+  },
+  "cpu_max_pct_in": {
+    "goal 5x": 71.6,
+    "final whistle 5x": 76.1
+  },
+  "source": "results/cloud/rep-1-live",
+  "load_window": {
+    "t_start": 1796296673.01,
+    "t_end": 1796298470.633,
+    "samples": 1800,
+    "cpu_max_pct": 89.6,
+    "under_replicated_max": 0,
+    "below_quorum_max": 0,
+    "restarts": 0
+  },
+  "setup_window": {
+    "t_start": 1796296653.516,
+    "t_end": 1796296670.633,
+    "samples": 21,
+    "cpu_max_pct": 101.8,
+    "under_replicated_max": 4,
+    "below_quorum_max": 4,
+    "restarts": 0
+  },
+  "faults": {
+    "readers reconnected": 1,
+    "reconnect wave": 1
+  }
+}

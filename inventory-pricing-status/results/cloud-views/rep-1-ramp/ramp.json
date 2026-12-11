@@ -1,0 +1,299 @@
+{
+  "test": "ramp",
+  "stream": "commerce",
+  "partitions": {
+    "catalog": 2,
+    "orders": 1
+  },
+  "retention_ms": 259200000.0,
+  "stores": 200,
+  "skus": 5000,
+  "catalog_keys": 1000000,
+  "hot_keys": 10000,
+  "schedule": [
+    [
+      0.0,
+      3000.0
+    ],
+    [
+      120.0,
+      6000.0
+    ],
+    [
+      240.0,
+      9000.0
+    ],
+    [
+      360.0,
+      12000.0
+    ],
+    [
+      480.0,
+      15000.0
+    ],
+    [
+      600.0,
+      20000.0
+    ],
+    [
+      720.0,
+      30000.0
+    ]
+  ],
+  "duration_s": 840.0,
+  "restarts": [],
+  "linger_ms": 20.0,
+  "max_batch": 100,
+  "max_wait_ms": 1000.0,
+  "min_count": 1,
+  "budget_ms": 100.0,
+  "changes_sent": 3890505,
+  "send_failed": 0,
+  "orders_opened": 159116,
+  "writer_send_ack_ms": [
+    {
+      "p50": 1.85,
+      "p99": 2.62,
+      "p999": 7.31,
+      "max": 11.97
+    },
+    {
+      "p50": 1.94,
+      "p99": 2.6,
+      "p999": 7.78,
+      "max": 9.12
+    },
+    {
+      "p50": 1.6,
+      "p99": 2.09,
+      "p999": 5.17,
+      "max": 11.81
+    }
+  ],
+  "writer_mean_batch": [
+    68.59,
+    68.74,
+    31.87
+  ],
+  "batches_per_s": 135.7,
+  "batches_per_s_peak": 169,
+  "writer_max_schedule_lag_ms": [
+    1.0,
+    0.0,
+    5.8
+  ],
+  "writer_backpressure_s": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "views": {
+    "pricing": {
+      "topic": "catalog",
+      "partitions": 2,
+      "changes_sent": 3182323,
+      "missing": 0,
+      "duplicates": 0,
+      "older": 0,
+      "gaps": 0,
+      "mismatched_keys": 0,
+      "keys_checked": 892933,
+      "incarnations": 2,
+      "errors": {},
+      "final_present": true,
+      "phases": {
+        "rate-3000": {
+          "n": 287961,
+          "p50": 15.31,
+          "p99": 24.92,
+          "p999": 28.65,
+          "max": 32.07
+        },
+        "rate-6000": {
+          "n": 575967,
+          "p50": 17.59,
+          "p99": 25.68,
+          "p999": 30.71,
+          "max": 36.91
+        },
+        "rate-9000": {
+          "n": 863969,
+          "p50": 19.24,
+          "p99": 26.99,
+          "p999": 35.31,
+          "max": 42.79
+        },
+        "rate-12000": {
+          "n": 1151962,
+          "p50": 31.33,
+          "p99": 46.65,
+          "p999": 58.07,
+          "max": 68.94
+        },
+        "rate-15000": {
+          "n": 302464,
+          "p50": 32.93,
+          "p99": 55.25,
+          "p999": 62.88,
+          "max": 65.99
+        }
+      }
+    },
+    "storefront": {
+      "topic": "catalog",
+      "partitions": 2,
+      "changes_sent": 3182323,
+      "missing": 0,
+      "duplicates": 0,
+      "older": 0,
+      "gaps": 0,
+      "mismatched_keys": 0,
+      "keys_checked": 892933,
+      "incarnations": 2,
+      "errors": {},
+      "final_present": true,
+      "phases": {
+        "rate-3000": {
+          "n": 287961,
+          "p50": 15.31,
+          "p99": 24.92,
+          "p999": 28.65,
+          "max": 32.12
+        },
+        "rate-6000": {
+          "n": 575967,
+          "p50": 17.42,
+          "p99": 25.68,
+          "p999": 30.71,
+          "max": 37.32
+        },
+        "rate-9000": {
+          "n": 863969,
+          "p50": 19.24,
+          "p99": 27.26,
+          "p999": 35.31,
+          "max": 42.58
+        },
+        "rate-12000": {
+          "n": 1151962,
+          "p50": 31.33,
+          "p99": 47.12,
+          "p999": 56.36,
+          "max": 65.22
+        },
+        "rate-15000": {
+          "n": 302464,
+          "p50": 32.93,
+          "p99": 157.06,
+          "p999": 231.52,
+          "max": 243.65
+        }
+      }
+    },
+    "tracker": {
+      "topic": "orders",
+      "partitions": 1,
+      "changes_sent": 708182,
+      "missing": 0,
+      "duplicates": 0,
+      "older": 0,
+      "gaps": 0,
+      "mismatched_keys": 0,
+      "keys_checked": 159116,
+      "incarnations": 1,
+      "errors": {},
+      "final_present": true,
+      "phases": {
+        "rate-3000": {
+          "n": 52258,
+          "p50": 14.13,
+          "p99": 23.95,
+          "p999": 26.19,
+          "max": 28.51
+        },
+        "rate-6000": {
+          "n": 124248,
+          "p50": 15.0,
+          "p99": 24.68,
+          "p999": 28.65,
+          "max": 35.5
+        },
+        "rate-9000": {
+          "n": 196379,
+          "p50": 16.09,
+          "p99": 25.42,
+          "p999": 35.31,
+          "max": 42.04
+        },
+        "rate-12000": {
+          "n": 268008,
+          "p50": 16.74,
+          "p99": 31.65,
+          "p999": 43.08,
+          "max": 51.97
+        },
+        "rate-15000": {
+          "n": 67289,
+          "p50": 17.59,
+          "p99": 38.61,
+          "p999": 50.01,
+          "max": 55.39
+        }
+      }
+    }
+  },
+  "phases": {
+    "rate-3000": {
+      "n": 628180,
+      "p50": 15.31,
+      "p99": 24.92,
+      "p999": 28.65,
+      "max": 32.12
+    },
+    "rate-6000": {
+      "n": 1276182,
+      "p50": 17.25,
+      "p99": 25.68,
+      "p999": 30.71,
+      "max": 37.32
+    },
+    "rate-9000": {
+      "n": 1924317,
+      "p50": 19.05,
+      "p99": 26.99,
+      "p999": 35.31,
+      "max": 42.79
+    },
+    "rate-12000": {
+      "n": 2571932,
+      "p50": 30.41,
+      "p99": 46.19,
+      "p999": 56.92,
+      "max": 68.94
+    },
+    "rate-15000": {
+      "n": 672217,
+      "p50": 32.28,
+      "p99": 85.6,
+      "p999": 222.49,
+      "max": 243.65
+    }
+  },
+  "rebuilds": [],
+  "p99_within_budget": {
+    "rate-3000": true,
+    "rate-6000": true,
+    "rate-9000": true,
+    "rate-12000": true,
+    "rate-15000": true
+  },
+  "aborted": "view-storefront-p1: 10 s p99 224.7 ms over 100 ms at second 502",
+  "checks": {
+    "every_change_acknowledged": true,
+    "every_view_matches_truth": true,
+    "none_missing_none_repeated": true,
+    "per_key_order_kept": true,
+    "every_restart_caught_up": true
+  },
+  "pass": true
+}
