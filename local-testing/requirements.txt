@@ -1,0 +1,4 @@
+apache-iggy==0.10.0
+testcontainers>=4.15
+pytest
+pytest-asyncio
