@@ -1,0 +1,299 @@
+{
+ "gh repo:confluentinc/librdkafka is:issue \"offset out of range\" OR \"OffsetOutOfRange\" OR \"offsets.retention\" OR \"offset expired\" OR \"offsets expired\"": 49,
+ "gh repo:confluentinc/confluent-kafka-go is:issue \"offset out of range\" OR \"OffsetOutOfRange\" OR \"offsets.retention\" OR \"offset expired\" OR \"offsets expired\"": 5,
+ "gh repo:confluentinc/confluent-kafka-python is:issue \"offset out of range\" OR \"OffsetOutOfRange\" OR \"offsets.retention\" OR \"offset expired\" OR \"offsets expired\"": 9,
+ "gh repo:IBM/sarama is:issue \"offset out of range\" OR \"OffsetOutOfRange\" OR \"offsets.retention\" OR \"offset expired\" OR \"offsets expired\"": 12,
+ "gh repo:segmentio/kafka-go is:issue \"offset out of range\" OR \"OffsetOutOfRange\" OR \"offsets.retention\" OR \"offset expired\" OR \"offsets expired\"": 2,
+ "gh repo:tulios/kafkajs is:issue \"offset out of range\" OR \"OffsetOutOfRange\" OR \"offsets.retention\" OR \"offset expired\" OR \"offsets expired\"": 16,
+ "gh repo:strimzi/strimzi-kafka-operator is:issue \"offset out of range\" OR \"OffsetOutOfRange\" OR \"offsets.retention\" OR \"offset expired\" OR \"offsets expired\"": 11,
+ "gh repo:redpanda-data/redpanda is:issue \"offset out of range\" OR \"OffsetOutOfRange\" OR \"offsets.retention\" OR \"offset expired\" OR \"offsets expired\"": 47,
+ "gh repo:apache/pulsar is:issue \"offset out of range\" OR \"OffsetOutOfRange\" OR \"offsets.retention\" OR \"offset expired\" OR \"offsets expired\"": 0,
+ "gh repo:nats-io/nats-server is:issue \"offset out of range\" OR \"OffsetOutOfRange\" OR \"offsets.retention\" OR \"offset expired\" OR \"offsets expired\"": 0,
+ "gh repo:confluentinc/librdkafka is:issue \"retention\" \"consumer lag\"": 5,
+ "gh repo:confluentinc/confluent-kafka-go is:issue \"retention\" \"consumer lag\"": 4,
+ "gh repo:confluentinc/confluent-kafka-python is:issue \"retention\" \"consumer lag\"": 5,
+ "gh repo:IBM/sarama is:issue \"retention\" \"consumer lag\"": 7,
+ "gh repo:segmentio/kafka-go is:issue \"retention\" \"consumer lag\"": 4,
+ "gh repo:tulios/kafkajs is:issue \"retention\" \"consumer lag\"": 2,
+ "gh repo:strimzi/strimzi-kafka-operator is:issue \"retention\" \"consumer lag\"": 3,
+ "gh repo:redpanda-data/redpanda is:issue \"retention\" \"consumer lag\"": 3,
+ "gh repo:apache/pulsar is:issue \"retention\" \"consumer lag\"": 1,
+ "gh repo:nats-io/nats-server is:issue \"retention\" \"consumer lag\"": 7,
+ "gh repo:confluentinc/librdkafka is:issue \"disk full\" OR \"no space left on device\" OR \"out of disk\" OR \"disk space\"": 4,
+ "gh repo:confluentinc/confluent-kafka-go is:issue \"disk full\" OR \"no space left on device\" OR \"out of disk\" OR \"disk space\"": 2,
+ "gh repo:confluentinc/confluent-kafka-python is:issue \"disk full\" OR \"no space left on device\" OR \"out of disk\" OR \"disk space\"": 2,
+ "gh repo:IBM/sarama is:issue \"disk full\" OR \"no space left on device\" OR \"out of disk\" OR \"disk space\"": 2,
+ "gh repo:segmentio/kafka-go is:issue \"disk full\" OR \"no space left on device\" OR \"out of disk\" OR \"disk space\"": 0,
+ "gh repo:tulios/kafkajs is:issue \"disk full\" OR \"no space left on device\" OR \"out of disk\" OR \"disk space\"": 0,
+ "gh repo:strimzi/strimzi-kafka-operator is:issue \"disk full\" OR \"no space left on device\" OR \"out of disk\" OR \"disk space\"": 28,
+ "gh repo:redpanda-data/redpanda is:issue \"disk full\" OR \"no space left on device\" OR \"out of disk\" OR \"disk space\"": 163,
+ "gh repo:apache/pulsar is:issue \"disk full\" OR \"no space left on device\" OR \"out of disk\" OR \"disk space\"": 38,
+ "gh repo:nats-io/nats-server is:issue \"disk full\" OR \"no space left on device\" OR \"out of disk\" OR \"disk space\"": 32,
+ "hn https://hn.algolia.com/api/v1/search?tags=comment&hitsPerPage=1000&typoTolerance=false&query=kafka+consumer+offsets+expired&page=0": {
+  "hits": [
+   {
+    "objectID": "11578421"
+   },
+   {
+    "objectID": "10603245"
+   }
+  ],
+  "nbPages": 1,
+  "nbHits": 2
+ },
+ "hn https://hn.algolia.com/api/v1/search?tags=comment&hitsPerPage=1000&typoTolerance=false&query=kafka+offset+out+of+range&page=0": {
+  "hits": [
+   {
+    "objectID": "39367229"
+   },
+   {
+    "objectID": "25357931"
+   },
+   {
+    "objectID": "42513289"
+   }
+  ],
+  "nbPages": 1,
+  "nbHits": 3
+ },
+ "hn https://hn.algolia.com/api/v1/search?tags=comment&hitsPerPage=1000&typoTolerance=false&query=kafka+offsets+retention+minutes&page=0": {
+  "hits": [],
+  "nbPages": 0,
+  "nbHits": 0
+ },
+ "hn https://hn.algolia.com/api/v1/search?tags=comment&hitsPerPage=1000&typoTolerance=false&query=kafka+consumer+lost+offset&page=0": {
+  "hits": [
+   {
+    "objectID": "42116297"
+   },
+   {
+    "objectID": "37596588"
+   },
+   {
+    "objectID": "27899290"
+   },
+   {
+    "objectID": "24707454"
+   },
+   {
+    "objectID": "14457028"
+   }
+  ],
+  "nbPages": 1,
+  "nbHits": 5
+ },
+ "hn https://hn.algolia.com/api/v1/search?tags=comment&hitsPerPage=1000&typoTolerance=false&query=kafka+consumer+group+offset+reset&page=0": {
+  "hits": [
+   {
+    "objectID": "28724519"
+   },
+   {
+    "objectID": "23132443"
+   }
+  ],
+  "nbPages": 1,
+  "nbHits": 2
+ },
+ "hn https://hn.algolia.com/api/v1/search?tags=comment&hitsPerPage=1000&typoTolerance=false&query=kafka+retention+consumer+lag&page=0": {
+  "hits": [
+   {
+    "objectID": "15900563"
+   },
+   {
+    "objectID": "21940061"
+   }
+  ],
+  "nbPages": 1,
+  "nbHits": 2
+ },
+ "hn https://hn.algolia.com/api/v1/search?tags=comment&hitsPerPage=1000&typoTolerance=false&query=kafka+retention+deleted+before+consumed&page=0": {
+  "hits": [],
+  "nbPages": 0,
+  "nbHits": 0
+ },
+ "hn https://hn.algolia.com/api/v1/search?tags=comment&hitsPerPage=1000&typoTolerance=false&query=kafka+consumer+behind+retention&page=0": {
+  "hits": [
+   {
+    "objectID": "23137855"
+   },
+   {
+    "objectID": "11577486"
+   }
+  ],
+  "nbPages": 1,
+  "nbHits": 2
+ },
+ "hn https://hn.algolia.com/api/v1/search?tags=comment&hitsPerPage=1000&typoTolerance=false&query=pulsar+retention+backlog&page=0": {
+  "hits": [],
+  "nbPages": 0,
+  "nbHits": 0
+ },
+ "hn https://hn.algolia.com/api/v1/search?tags=comment&hitsPerPage=1000&typoTolerance=false&query=kafka+disk+full&page=0": {
+  "hits": [
+   {
+    "objectID": "35318796"
+   },
+   {
+    "objectID": "45939012"
+   },
+   {
+    "objectID": "43793579"
+   },
+   {
+    "objectID": "35954437"
+   },
+   {
+    "objectID": "49923798"
+   },
+   {
+    "objectID": "35953682"
+   },
+   {
+    "objectID": "39560714"
+   },
+   {
+    "objectID": "37037755"
+   },
+   {
+    "objectID": "37036867"
+   },
+   {
+    "objectID": "35952765"
+   },
+   {
+    "objectID": "9490583"
+   },
+   {
+    "objectID": "6876741"
+   },
+   {
+    "objectID": "44331008"
+   },
+   {
+    "objectID": "43813918"
+   },
+   {
+    "objectID": "41584515"
+   },
+   {
+    "objectID": "39205920"
+   },
+   {
+    "objectID": "34893908"
+   },
+   {
+    "objectID": "34732769"
+   },
+   {
+    "objectID": "28459048"
+   },
+   {
+    "objectID": "28429956"
+   },
+   {
+    "objectID": "27822223"
+   },
+   {
+    "objectID": "26257965"
+   },
+   {
+    "objectID": "25357931"
+   },
+   {
+    "objectID": "25284081"
+   },
+   {
+    "objectID": "20124186"
+   },
+   {
+    "objectID": "19055134"
+   },
+   {
+    "objectID": "18392569"
+   },
+   {
+    "objectID": "15385967"
+   },
+   {
+    "objectID": "12690204"
+   }
+  ],
+  "nbPages": 1,
+  "nbHits": 29
+ },
+ "hn https://hn.algolia.com/api/v1/search?tags=comment&hitsPerPage=1000&typoTolerance=false&query=kafka+broker+disk+space&page=0": {
+  "hits": [
+   {
+    "objectID": "29404932"
+   },
+   {
+    "objectID": "23270559"
+   },
+   {
+    "objectID": "11577142"
+   },
+   {
+    "objectID": "10176482"
+   }
+  ],
+  "nbPages": 1,
+  "nbHits": 4
+ },
+ "hn https://hn.algolia.com/api/v1/search?tags=comment&hitsPerPage=1000&typoTolerance=false&query=kafka+ran+out+of+disk&page=0": {
+  "hits": [
+   {
+    "objectID": "10176482"
+   },
+   {
+    "objectID": "28905138"
+   },
+   {
+    "objectID": "35951513"
+   },
+   {
+    "objectID": "27182010"
+   },
+   {
+    "objectID": "21676390"
+   },
+   {
+    "objectID": "28459048"
+   },
+   {
+    "objectID": "26596892"
+   }
+  ],
+  "nbPages": 1,
+  "nbHits": 7
+ },
+ "hn https://hn.algolia.com/api/v1/search?tags=comment&hitsPerPage=1000&typoTolerance=false&query=pulsar+disk+full&page=0": {
+  "hits": [
+   {
+    "objectID": "15048248"
+   },
+   {
+    "objectID": "47565381"
+   }
+  ],
+  "nbPages": 1,
+  "nbHits": 2
+ },
+ "hn https://hn.algolia.com/api/v1/search?tags=comment&hitsPerPage=1000&typoTolerance=false&query=redpanda+disk+full&page=0": {
+  "hits": [
+   {
+    "objectID": "35954437"
+   }
+  ],
+  "nbPages": 1,
+  "nbHits": 1
+ },
+ "hn https://hn.algolia.com/api/v1/search?tags=comment&hitsPerPage=1000&typoTolerance=false&query=nats+jetstream+disk+full&page=0": {
+  "hits": [
+   {
+    "objectID": "41584515"
+   }
+  ],
+  "nbPages": 1,
+  "nbHits": 1
+ }
+}

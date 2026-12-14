@@ -1,0 +1,4 @@
+fanout 106
+tail_latency_spike 36
+reconnect 9
+total 150

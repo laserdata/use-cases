@@ -1,0 +1,368 @@
+{
+  "test": "ramp",
+  "partitions": 6,
+  "producers": 3,
+  "readers": 2,
+  "retention_ms": 86400000.0,
+  "window_s": 300.0,
+  "budget_ms": 1000.0,
+  "linger_ms": 50.0,
+  "max_batch": 100,
+  "commit_ms": 1000.0,
+  "schedule": [
+    [
+      0.0,
+      2000.0
+    ],
+    [
+      120.0,
+      4000.0
+    ],
+    [
+      240.0,
+      8000.0
+    ],
+    [
+      360.0,
+      12000.0
+    ],
+    [
+      480.0,
+      16000.0
+    ]
+  ],
+  "duration_s": 600.0,
+  "events_sent": 5039990,
+  "events_logged": 5039990,
+  "send_failed": 0,
+  "event_kinds": {
+    "session_start": 344168,
+    "view": 3664775,
+    "cart": 796480,
+    "purchase": 234567
+  },
+  "expected_actions": 415142,
+  "expected_by_rule": {
+    "segment": 23591,
+    "offer": 329110,
+    "push": 62441
+  },
+  "actions_received": 415142,
+  "missing_actions": 0,
+  "spurious_actions": 0,
+  "wrong_rule": 0,
+  "duplicate_actions": 0,
+  "duplicate_examples": [],
+  "read_errors": {},
+  "restarts": [],
+  "phases": {
+    "rate-2000": {
+      "end_to_end": {
+        "n": 21780,
+        "p50": 80.63,
+        "p99": 105.49,
+        "p999": 120.05,
+        "max": 298.38
+      },
+      "to_trigger": {
+        "n": 21780,
+        "p50": 28.08,
+        "p99": 53.09,
+        "p999": 53.09,
+        "max": 53.46
+      },
+      "to_app": {
+        "n": 21780,
+        "p50": 52.05,
+        "p99": 53.09,
+        "p999": 96.45,
+        "max": 260.46
+      }
+    },
+    "rate-4000": {
+      "end_to_end": {
+        "n": 39494,
+        "p50": 80.63,
+        "p99": 105.49,
+        "p999": 106.54,
+        "max": 108.61
+      },
+      "to_trigger": {
+        "n": 39494,
+        "p50": 28.93,
+        "p99": 53.09,
+        "p999": 53.62,
+        "max": 56.39
+      },
+      "to_app": {
+        "n": 39494,
+        "p50": 52.05,
+        "p99": 53.09,
+        "p999": 53.62,
+        "max": 56.77
+      }
+    },
+    "rate-8000": {
+      "end_to_end": {
+        "n": 78511,
+        "p50": 81.44,
+        "p99": 105.49,
+        "p999": 106.54,
+        "max": 114.29
+      },
+      "to_trigger": {
+        "n": 78511,
+        "p50": 30.71,
+        "p99": 53.62,
+        "p999": 54.16,
+        "max": 62.7
+      },
+      "to_app": {
+        "n": 78511,
+        "p50": 50.51,
+        "p99": 53.09,
+        "p999": 53.62,
+        "max": 63.11
+      }
+    },
+    "rate-12000": {
+      "end_to_end": {
+        "n": 118178,
+        "p50": 100.37,
+        "p99": 146.49,
+        "p999": 153.96,
+        "max": 292.77
+      },
+      "to_trigger": {
+        "n": 118178,
+        "p50": 56.92,
+        "p99": 95.5,
+        "p999": 102.38,
+        "max": 240.79
+      },
+      "to_app": {
+        "n": 118178,
+        "p50": 47.59,
+        "p99": 53.09,
+        "p999": 58.65,
+        "max": 209.13
+      }
+    },
+    "rate-16000": {
+      "end_to_end": {
+        "n": 157179,
+        "p50": 99.37,
+        "p99": 138.0,
+        "p999": 145.04,
+        "max": 170.04
+      },
+      "to_trigger": {
+        "n": 157179,
+        "p50": 53.62,
+        "p99": 86.45,
+        "p999": 92.69,
+        "max": 112.73
+      },
+      "to_app": {
+        "n": 157179,
+        "p50": 46.65,
+        "p99": 53.09,
+        "p999": 54.16,
+        "max": 81.56
+      }
+    }
+  },
+  "phases_with_catch_up": {
+    "rate-2000": {
+      "n": 21780,
+      "p50": 80.63,
+      "p99": 105.49,
+      "p999": 120.05,
+      "max": 298.38
+    },
+    "rate-4000": {
+      "n": 39494,
+      "p50": 80.63,
+      "p99": 105.49,
+      "p999": 106.54,
+      "max": 108.61
+    },
+    "rate-8000": {
+      "n": 78511,
+      "p50": 81.44,
+      "p99": 105.49,
+      "p999": 106.54,
+      "max": 114.29
+    },
+    "rate-12000": {
+      "n": 118178,
+      "p50": 100.37,
+      "p99": 146.49,
+      "p999": 153.96,
+      "max": 292.77
+    },
+    "rate-16000": {
+      "n": 157179,
+      "p50": 99.37,
+      "p99": 138.0,
+      "p999": 145.04,
+      "max": 170.04
+    }
+  },
+  "overall_end_to_end": {
+    "n": 415142,
+    "p50": 93.61,
+    "p99": 140.77,
+    "p999": 150.93,
+    "max": 298.38
+  },
+  "producer_send_ack_ms": [
+    {
+      "p50": 1.4,
+      "p99": 2.36,
+      "p999": 2.78,
+      "max": 208.7
+    },
+    {
+      "p50": 1.47,
+      "p99": 2.39,
+      "p999": 2.81,
+      "max": 5.79
+    },
+    {
+      "p50": 1.5,
+      "p99": 2.51,
+      "p999": 2.95,
+      "max": 8.84
+    }
+  ],
+  "producer_max_schedule_lag_ms": [
+    0.0,
+    0.0,
+    1.8
+  ],
+  "batches": {
+    "event_batches_per_s": 121.2,
+    "action_batches_per_s_lower_bound": 105.0,
+    "mean_event_batch": 69.3
+  },
+  "triggers": [
+    {
+      "partition": 0,
+      "started_ns": 1796294064360980070,
+      "restart": false,
+      "stored_offset_at_start": -1,
+      "last_action_source_offset_at_start": -1,
+      "events": 836848,
+      "replayed": 0,
+      "fired": 68849,
+      "suppressed": 0,
+      "actions_sent": 68849,
+      "action_send_failed": 0,
+      "action_batches": 10524,
+      "errors": {},
+      "rebuild_seconds": 0.0,
+      "stored_offset_at_end": 836847,
+      "users_in_state": 39369
+    },
+    {
+      "partition": 1,
+      "started_ns": 1796294064359405663,
+      "restart": false,
+      "stored_offset_at_start": -1,
+      "last_action_source_offset_at_start": -1,
+      "events": 839622,
+      "replayed": 0,
+      "fired": 69151,
+      "suppressed": 0,
+      "actions_sent": 69151,
+      "action_send_failed": 0,
+      "action_batches": 10510,
+      "errors": {},
+      "rebuild_seconds": 0.0,
+      "stored_offset_at_end": 839621,
+      "users_in_state": 39358
+    },
+    {
+      "partition": 2,
+      "started_ns": 1796294064393400519,
+      "restart": false,
+      "stored_offset_at_start": -1,
+      "last_action_source_offset_at_start": -1,
+      "events": 842505,
+      "replayed": 0,
+      "fired": 69505,
+      "suppressed": 0,
+      "actions_sent": 69505,
+      "action_send_failed": 0,
+      "action_batches": 10506,
+      "errors": {},
+      "rebuild_seconds": 0.0,
+      "stored_offset_at_end": 842504,
+      "users_in_state": 39424
+    },
+    {
+      "partition": 3,
+      "started_ns": 1796294064393427357,
+      "restart": false,
+      "stored_offset_at_start": -1,
+      "last_action_source_offset_at_start": -1,
+      "events": 843147,
+      "replayed": 0,
+      "fired": 69667,
+      "suppressed": 0,
+      "actions_sent": 69667,
+      "action_send_failed": 0,
+      "action_batches": 10501,
+      "errors": {},
+      "rebuild_seconds": 0.0,
+      "stored_offset_at_end": 843146,
+      "users_in_state": 39891
+    },
+    {
+      "partition": 4,
+      "started_ns": 1796294064360152291,
+      "restart": false,
+      "stored_offset_at_start": -1,
+      "last_action_source_offset_at_start": -1,
+      "events": 840375,
+      "replayed": 0,
+      "fired": 69098,
+      "suppressed": 0,
+      "actions_sent": 69098,
+      "action_send_failed": 0,
+      "action_batches": 10478,
+      "errors": {},
+      "rebuild_seconds": 0.0,
+      "stored_offset_at_end": 840374,
+      "users_in_state": 39514
+    },
+    {
+      "partition": 5,
+      "started_ns": 1796294064360118456,
+      "restart": false,
+      "stored_offset_at_start": -1,
+      "last_action_source_offset_at_start": -1,
+      "events": 837493,
+      "replayed": 0,
+      "fired": 68872,
+      "suppressed": 0,
+      "actions_sent": 68872,
+      "action_send_failed": 0,
+      "action_batches": 10507,
+      "errors": {},
+      "rebuild_seconds": 0.0,
+      "stored_offset_at_end": 837492,
+      "users_in_state": 39261
+    }
+  ],
+  "aborted": null,
+  "checks": {
+    "every_event_acknowledged": true,
+    "actions_match_ground_truth": true,
+    "no_action_repeated": true,
+    "p99_within_budget_every_phase": true,
+    "every_restart_back_in_budget": true
+  },
+  "pass": true
+}

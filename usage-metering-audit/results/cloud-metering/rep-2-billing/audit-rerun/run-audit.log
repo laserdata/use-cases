@@ -1,0 +1,70 @@
+{
+  "cluster": "LaserData Cloud, cluster mode, 3 nodes", "cluster_region": "us-central1.gcp",
+  "laser_sdk": "0.9.1",
+  "python": "3.12.3",
+  "client_host_cpu": "Intel(R) Xeon(R) CPU @ 2.80GHz", "client_cores": 8, "client_memory_mib": 32088,
+  "client_zone": "us-central1-a",
+  "client_machine": "n2-standard-8",
+  "test": "audit", "scale": 1, "rate": 2000, "run_seconds": 3600, "resend_rate": 0.02,
+  "meter_kills": 5, "emitter_kills": 1, "cuts": 2, "cut_seconds": 10,
+  "partitions": 12, "tenants": 1000, "delay_rates": "1000,2000,5000",
+  "started": "2026-12-02T13:32:02Z"
+}
+{
+  "mode": "window",
+  "minutes": [
+    20,
+    30
+  ],
+  "records_read": 1468580,
+  "copies_in_scope": 1223716,
+  "events_in_scope": 1200000,
+  "extra_copies_in_log": 23716,
+  "tenant_minutes": 10000,
+  "units": 1201064249,
+  "mismatches_vs_billed": 0,
+  "mismatches_vs_truth": 0,
+  "seconds": 157.42,
+  "records_per_s": 9329,
+  "scope": null
+}
+{
+  "mode": "dispute",
+  "minutes": [
+    30,
+    31
+  ],
+  "records_read": 13002,
+  "copies_in_scope": 3879,
+  "events_in_scope": 3813,
+  "extra_copies_in_log": 66,
+  "tenant_minutes": 1,
+  "units": 3841972,
+  "mismatches_vs_billed": 0,
+  "mismatches_vs_truth": 0,
+  "seconds": 1.39,
+  "records_per_s": 9325,
+  "scope": null,
+  "tenant": 0,
+  "partition": 0,
+  "offsets": [
+    1184617,
+    1197618
+  ]
+}
+{
+  "mode": "full",
+  "minutes": "all",
+  "records_read": 7343332,
+  "copies_in_scope": 7343332,
+  "events_in_scope": 7200000,
+  "extra_copies_in_log": 143332,
+  "tenant_minutes": 61000,
+  "units": 7199534681,
+  "mismatches_vs_billed": 0,
+  "mismatches_vs_truth": 0,
+  "seconds": 776.75,
+  "records_per_s": 9454,
+  "scope": "offsets this run's meter stored, per partition",
+  "missing_events": 0
+}

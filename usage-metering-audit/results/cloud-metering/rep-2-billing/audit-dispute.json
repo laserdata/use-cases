@@ -1,0 +1,23 @@
+{
+  "mode": "dispute",
+  "minutes": [
+    30,
+    31
+  ],
+  "records_read": 13002,
+  "copies_in_scope": 3879,
+  "events_in_scope": 3813,
+  "extra_copies_in_log": 66,
+  "tenant_minutes": 1,
+  "units": 3841972,
+  "mismatches_vs_billed": 0,
+  "mismatches_vs_truth": 0,
+  "seconds": 1.43,
+  "records_per_s": 9070,
+  "tenant": 0,
+  "partition": 0,
+  "offsets": [
+    1184617,
+    1197618
+  ]
+}

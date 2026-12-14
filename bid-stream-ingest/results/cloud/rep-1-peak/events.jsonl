@@ -1,0 +1,9 @@
+{"t": 1796295354.559373, "test": "bid", "event": "topic_created", "topic": "bid-requests", "partitions": 1, "expire_after_ms": 3600000.0}
+{"t": 1796295354.5645194, "test": "bid", "event": "topic_created", "topic": "bid-replies", "partitions": 1, "expire_after_ms": 3600000.0}
+{"t": 1796295354.5696342, "test": "bid", "event": "topic_created", "topic": "ad-events", "partitions": 1, "expire_after_ms": 21600000.0}
+{"t": 1796295354.6495948, "test": "bid", "event": "events_live_start"}
+{"t": 1796295354.6511395, "test": "bid", "event": "bidder_start", "bidders": [0, 1, 2]}
+{"t": 1796295355.360714, "test": "bid", "event": "collector_start", "collector": 0}
+{"t": 1796295369.0145037, "test": "bid", "event": "sender_start", "shard": 0}
+{"t": 1796295969.6691477, "test": "bid", "event": "phase", "phase": "replay"}
+{"t": 1796295969.66921, "test": "bid", "event": "events_replay_start"}

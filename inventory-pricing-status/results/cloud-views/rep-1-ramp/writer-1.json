@@ -1,0 +1,22 @@
+{
+  "index": 1,
+  "topic": "catalog",
+  "partition": 1,
+  "sent": 1591161,
+  "acked": 1591161,
+  "failed": [],
+  "seconds": 505.2,
+  "backpressure_s": 0.0,
+  "max_schedule_lag_ms": 0.0,
+  "send_ack_ms": {
+    "p50": 1.94,
+    "p99": 2.6,
+    "p999": 7.78,
+    "max": 9.12
+  },
+  "batches": 23147,
+  "mean_batch": 68.74,
+  "batches_per_s": 45.8,
+  "batches_per_s_peak": 61,
+  "orders_opened": null
+}

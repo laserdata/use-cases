@@ -1,0 +1,1408 @@
+{
+  "run1": {
+    "requests_sent": 1019999,
+    "replies_read": 3059997,
+    "replies_late": 1383,
+    "on_time_share": 0.999548,
+    "on_time_by_phase": {
+      "warmup": 1.0,
+      "steady": 0.999828,
+      "peak": 0.998557,
+      "after-peak": 1.0,
+      "replay": 0.999536
+    },
+    "events_sent": 962658,
+    "auctions": {
+      "auctions_closed": 1019999,
+      "closed_all_replied": 1018895,
+      "closed_at_deadline": 1104,
+      "auctions_won": 943993,
+      "events_win": 943993,
+      "events_click": 18665
+    },
+    "events_missing": {
+      "live": 0,
+      "replay": 0
+    },
+    "bidder_missing": 0,
+    "bidder_duplicates": 0,
+    "bidder_out_of_order": 0,
+    "reply_missing": 0,
+    "reply_duplicates": 0,
+    "checks": {
+      "every_request_acknowledged": true,
+      "every_bidder_read_every_request_once_in_order": true,
+      "every_reply_read_once": true,
+      "every_event_read_once_live": true,
+      "every_event_read_once_on_replay": true
+    },
+    "pass": true,
+    "batches_per_s_total": 109.6,
+    "events_live": {
+      "mode": "live",
+      "read": 962658,
+      "kinds": {
+        "win": 943993,
+        "click": 18665
+      },
+      "duplicates": 0,
+      "out_of_range": 0,
+      "closed_to_read_ms": {
+        "warmup": {
+          "n": 56613,
+          "p50": 59.82,
+          "p99": 103.41,
+          "p999": 104.3,
+          "max": 104.3
+        },
+        "steady": {
+          "n": 339746,
+          "p50": 59.82,
+          "p99": 103.41,
+          "p999": 104.44,
+          "max": 105.66
+        },
+        "peak": {
+          "n": 169776,
+          "p50": 68.09,
+          "p99": 105.49,
+          "p999": 106.54,
+          "max": 107.13
+        },
+        "after-peak": {
+          "n": 113285,
+          "p50": 59.82,
+          "p99": 103.41,
+          "p999": 104.44,
+          "max": 105.58
+        },
+        "replay": {
+          "n": 283238,
+          "p50": 60.42,
+          "p99": 103.41,
+          "p999": 104.44,
+          "max": 107.72
+        }
+      }
+    },
+    "events_replay": {
+      "mode": "replay",
+      "read": 962658,
+      "kinds": {
+        "win": 943993,
+        "click": 18665
+      },
+      "duplicates": 0,
+      "out_of_range": 0,
+      "errors": {},
+      "rate_limit": 0.0,
+      "started_s": 600.7,
+      "history_records": 679991,
+      "catch_up_seconds": 51.9,
+      "history_records_per_s": 13105
+    },
+    "schedule": [
+      [
+        0.0,
+        1000.0
+      ],
+      [
+        420.0,
+        3000.0
+      ],
+      [
+        480.0,
+        1000.0
+      ]
+    ],
+    "deadline_ms": 100.0,
+    "think_ms": [
+      10.0,
+      30.0
+    ],
+    "linger_ms": {
+      "request": 15.0,
+      "reply": 20.0,
+      "event": 100.0
+    },
+    "shards": 1,
+    "bidders": 3,
+    "event_partitions": 1,
+    "request_bytes": 1536,
+    "duration_s": 900.0,
+    "phases": {
+      "warmup": {
+        "round_trip": {
+          "n": 179952,
+          "p50": 50.01,
+          "p99": 68.77,
+          "p999": 72.27,
+          "max": 75.38
+        },
+        "to_bidder": {
+          "n": 179952,
+          "p50": 13.45,
+          "p99": 20.63,
+          "p999": 21.25,
+          "max": 23.73
+        },
+        "to_exchange": {
+          "n": 179952,
+          "p50": 15.77,
+          "p99": 24.19,
+          "p999": 24.92,
+          "max": 25.96
+        },
+        "transport": {
+          "n": 179952,
+          "p50": 29.22,
+          "p99": 42.65,
+          "p999": 44.39,
+          "max": 46.26
+        }
+      },
+      "steady": {
+        "round_trip": {
+          "n": 1080000,
+          "p50": 49.52,
+          "p99": 68.77,
+          "p999": 72.27,
+          "max": 275.72
+        },
+        "to_bidder": {
+          "n": 1080000,
+          "p50": 13.32,
+          "p99": 20.63,
+          "p999": 21.25,
+          "max": 226.43
+        },
+        "to_exchange": {
+          "n": 1080000,
+          "p50": 15.93,
+          "p99": 24.43,
+          "p999": 25.17,
+          "max": 31.29
+        },
+        "transport": {
+          "n": 1080000,
+          "p50": 29.22,
+          "p99": 42.23,
+          "p999": 44.39,
+          "max": 247.2
+        }
+      },
+      "peak": {
+        "round_trip": {
+          "n": 539919,
+          "p50": 63.51,
+          "p99": 83.08,
+          "p999": 106.54,
+          "max": 144.61
+        },
+        "to_bidder": {
+          "n": 539919,
+          "p50": 19.05,
+          "p99": 23.02,
+          "p999": 60.42,
+          "max": 93.61
+        },
+        "to_exchange": {
+          "n": 539919,
+          "p50": 24.43,
+          "p99": 40.99,
+          "p999": 48.06,
+          "max": 51.45
+        },
+        "transport": {
+          "n": 539919,
+          "p50": 43.51,
+          "p99": 61.64,
+          "p999": 83.91,
+          "max": 117.48
+        }
+      },
+      "after-peak": {
+        "round_trip": {
+          "n": 360084,
+          "p50": 49.52,
+          "p99": 68.77,
+          "p999": 72.27,
+          "max": 75.71
+        },
+        "to_bidder": {
+          "n": 360084,
+          "p50": 13.18,
+          "p99": 20.43,
+          "p999": 21.04,
+          "max": 26.37
+        },
+        "to_exchange": {
+          "n": 360084,
+          "p50": 16.09,
+          "p99": 24.43,
+          "p999": 25.17,
+          "max": 26.04
+        },
+        "transport": {
+          "n": 360084,
+          "p50": 29.22,
+          "p99": 42.23,
+          "p999": 44.39,
+          "max": 48.14
+        }
+      },
+      "replay": {
+        "round_trip": {
+          "n": 900042,
+          "p50": 50.01,
+          "p99": 68.77,
+          "p999": 73.0,
+          "max": 282.04
+        },
+        "to_bidder": {
+          "n": 900042,
+          "p50": 13.32,
+          "p99": 20.63,
+          "p999": 21.25,
+          "max": 229.43
+        },
+        "to_exchange": {
+          "n": 900042,
+          "p50": 16.09,
+          "p99": 24.43,
+          "p999": 25.42,
+          "max": 42.48
+        },
+        "transport": {
+          "n": 900042,
+          "p50": 29.52,
+          "p99": 42.65,
+          "p999": 45.28,
+          "max": 253.62
+        }
+      }
+    },
+    "event_retention_h": 6.0,
+    "click_share": 0.02,
+    "stalls": {
+      "late_replies": 1507,
+      "episodes": 6,
+      "longest_episode_s": 0.198,
+      "max_round_trip_ms": 282.0,
+      "gap_between_episodes_s": {
+        "min": 3.5,
+        "max": 266.3
+      },
+      "episodes_mostly_to_bidder": 6,
+      "episodes_mostly_to_exchange": 0
+    },
+    "batches_per_s_by_phase": {
+      "warmup": {
+        "mean": 110.7,
+        "max": 112
+      },
+      "steady": {
+        "mean": 110.8,
+        "max": 112
+      },
+      "peak": {
+        "mean": 108.9,
+        "max": 110
+      },
+      "after-peak": {
+        "mean": 110.7,
+        "max": 112
+      },
+      "replay": {
+        "mean": 110.4,
+        "max": 112
+      }
+    },
+    "whole_run": {
+      "round_trip": {
+        "n": 3059997,
+        "p50": 52.05,
+        "p99": 74.46,
+        "p999": 89.96,
+        "max": 282.04
+      },
+      "to_bidder": {
+        "n": 3059997,
+        "p50": 14.71,
+        "p99": 21.68,
+        "p999": 27.81,
+        "max": 229.43
+      },
+      "to_exchange": {
+        "n": 3059997,
+        "p50": 17.77,
+        "p99": 29.22,
+        "p999": 43.51,
+        "max": 51.45
+      },
+      "transport": {
+        "n": 3059997,
+        "p50": 31.02,
+        "p99": 49.03,
+        "p999": 66.08,
+        "max": 253.62
+      }
+    },
+    "late_strict": 1507,
+    "late_strict_by_phase": {
+      "warmup": 0,
+      "steady": 190,
+      "peak": 884,
+      "after-peak": 0,
+      "replay": 433
+    },
+    "on_time_strict": 0.999508,
+    "on_time_strict_by_phase": {
+      "warmup": 1.0,
+      "steady": 0.999824,
+      "peak": 0.998363,
+      "after-peak": 1.0,
+      "replay": 0.999519
+    },
+    "dir": "rep-1-peak",
+    "env": {
+      "cluster": "LaserData Cloud, cluster mode, 3 nodes",
+      "cluster_region": "us-central1.gcp",
+      "laser_sdk": "0.9.1",
+      "python": "3.12.3",
+      "client_host_cpu": "Architecture:                            x86_64",
+      "client_cores": 16,
+      "client_zone": "us-central1-a",
+      "client_machine": "n2-standard-16",
+      "test": "peak",
+      "scale": 1,
+      "rate": 1000,
+      "peak_x": 3,
+      "schedule": "0:1000,420:3000,480:1000",
+      "shards": 1,
+      "collectors_per_shard": 1,
+      "bidders": 3,
+      "bidder_procs": 1,
+      "event_partitions": 1,
+      "deadline_ms": 100,
+      "think_ms": [
+        10,
+        30
+      ],
+      "request_bytes": 1536,
+      "linger_ms": {
+        "request": 15,
+        "reply": 20,
+        "event": 100
+      },
+      "max_batch": 1000,
+      "max_wait_ms": 1000,
+      "min_count": 1,
+      "commit_ms": 5000,
+      "replay_rate": 0,
+      "started": "2026-12-03T10:55:52Z",
+      "batches_per_s_by_phase": {
+        "warmup": {
+          "mean": 110.7,
+          "max": 112
+        },
+        "steady": {
+          "mean": 110.8,
+          "max": 112
+        },
+        "peak": {
+          "mean": 108.9,
+          "max": 110
+        },
+        "after-peak": {
+          "mean": 110.7,
+          "max": 112
+        },
+        "replay": {
+          "mean": 110.4,
+          "max": 112
+        }
+      }
+    }
+  },
+  "run2": {
+    "requests_sent": 1019999,
+    "replies_read": 3059997,
+    "replies_late": 8755,
+    "on_time_share": 0.997139,
+    "on_time_by_phase": {
+      "warmup": 0.999806,
+      "steady": 0.996903,
+      "peak": 0.990425,
+      "after-peak": 1.0,
+      "replay": 0.999772
+    },
+    "events_sent": 961055,
+    "auctions": {
+      "auctions_closed": 1019999,
+      "closed_all_replied": 1014238,
+      "closed_at_deadline": 5761,
+      "auctions_won": 942432,
+      "events_win": 942432,
+      "events_click": 18623
+    },
+    "events_missing": {
+      "live": 0,
+      "replay": 0
+    },
+    "bidder_missing": 0,
+    "bidder_duplicates": 0,
+    "bidder_out_of_order": 0,
+    "reply_missing": 0,
+    "reply_duplicates": 0,
+    "checks": {
+      "every_request_acknowledged": true,
+      "every_bidder_read_every_request_once_in_order": true,
+      "every_reply_read_once": true,
+      "every_event_read_once_live": true,
+      "every_event_read_once_on_replay": true
+    },
+    "pass": true,
+    "batches_per_s_total": 109.5,
+    "events_live": {
+      "mode": "live",
+      "read": 961055,
+      "kinds": {
+        "win": 942432,
+        "click": 18623
+      },
+      "duplicates": 0,
+      "out_of_range": 0,
+      "closed_to_read_ms": {
+        "warmup": {
+          "n": 56608,
+          "p50": 59.82,
+          "p99": 103.41,
+          "p999": 178.74,
+          "max": 199.71
+        },
+        "steady": {
+          "n": 339018,
+          "p50": 59.82,
+          "p99": 103.41,
+          "p999": 104.44,
+          "max": 202.31
+        },
+        "peak": {
+          "n": 168908,
+          "p50": 67.41,
+          "p99": 105.49,
+          "p999": 106.54,
+          "max": 107.32
+        },
+        "after-peak": {
+          "n": 113281,
+          "p50": 59.82,
+          "p99": 103.41,
+          "p999": 258.3,
+          "max": 301.18
+        },
+        "replay": {
+          "n": 283240,
+          "p50": 59.82,
+          "p99": 103.41,
+          "p999": 104.44,
+          "max": 297.08
+        }
+      }
+    },
+    "events_replay": {
+      "mode": "replay",
+      "read": 961055,
+      "kinds": {
+        "win": 942432,
+        "click": 18623
+      },
+      "duplicates": 0,
+      "out_of_range": 0,
+      "errors": {},
+      "rate_limit": 0.0,
+      "started_s": 600.9,
+      "history_records": 678606,
+      "catch_up_seconds": 50.5,
+      "history_records_per_s": 13433
+    },
+    "schedule": [
+      [
+        0.0,
+        1000.0
+      ],
+      [
+        420.0,
+        3000.0
+      ],
+      [
+        480.0,
+        1000.0
+      ]
+    ],
+    "deadline_ms": 100.0,
+    "think_ms": [
+      10.0,
+      30.0
+    ],
+    "linger_ms": {
+      "request": 15.0,
+      "reply": 20.0,
+      "event": 100.0
+    },
+    "shards": 1,
+    "bidders": 3,
+    "event_partitions": 1,
+    "request_bytes": 1536,
+    "duration_s": 900.0,
+    "phases": {
+      "warmup": {
+        "round_trip": {
+          "n": 179958,
+          "p50": 50.51,
+          "p99": 69.45,
+          "p999": 82.26,
+          "max": 114.85
+        },
+        "to_bidder": {
+          "n": 179958,
+          "p50": 13.58,
+          "p99": 21.04,
+          "p999": 35.31,
+          "max": 67.86
+        },
+        "to_exchange": {
+          "n": 179958,
+          "p50": 16.25,
+          "p99": 24.68,
+          "p999": 28.08,
+          "max": 48.46
+        },
+        "transport": {
+          "n": 179958,
+          "p50": 29.81,
+          "p99": 43.08,
+          "p999": 61.64,
+          "max": 90.05
+        }
+      },
+      "steady": {
+        "round_trip": {
+          "n": 1080000,
+          "p50": 50.01,
+          "p99": 70.15,
+          "p999": 213.8,
+          "max": 281.2
+        },
+        "to_bidder": {
+          "n": 1080000,
+          "p50": 13.45,
+          "p99": 20.84,
+          "p999": 89.96,
+          "max": 230.89
+        },
+        "to_exchange": {
+          "n": 1080000,
+          "p50": 16.09,
+          "p99": 24.68,
+          "p999": 145.04,
+          "max": 232.54
+        },
+        "transport": {
+          "n": 1080000,
+          "p50": 29.52,
+          "p99": 43.08,
+          "p999": 193.55,
+          "max": 252.82
+        }
+      },
+      "peak": {
+        "round_trip": {
+          "n": 539931,
+          "p50": 64.14,
+          "p99": 101.37,
+          "p999": 243.33,
+          "max": 285.99
+        },
+        "to_bidder": {
+          "n": 539931,
+          "p50": 19.24,
+          "p99": 23.25,
+          "p999": 189.74,
+          "max": 233.95
+        },
+        "to_exchange": {
+          "n": 539931,
+          "p50": 24.68,
+          "p99": 51.53,
+          "p999": 92.69,
+          "max": 100.56
+        },
+        "transport": {
+          "n": 539931,
+          "p50": 43.51,
+          "p99": 79.05,
+          "p999": 224.71,
+          "max": 256.9
+        }
+      },
+      "after-peak": {
+        "round_trip": {
+          "n": 360072,
+          "p50": 50.01,
+          "p99": 68.77,
+          "p999": 72.27,
+          "max": 75.19
+        },
+        "to_bidder": {
+          "n": 360072,
+          "p50": 13.45,
+          "p99": 20.63,
+          "p999": 21.04,
+          "max": 22.05
+        },
+        "to_exchange": {
+          "n": 360072,
+          "p50": 16.09,
+          "p99": 24.43,
+          "p999": 25.17,
+          "max": 29.22
+        },
+        "transport": {
+          "n": 360072,
+          "p50": 29.52,
+          "p99": 42.65,
+          "p999": 44.39,
+          "max": 47.13
+        }
+      },
+      "replay": {
+        "round_trip": {
+          "n": 900036,
+          "p50": 50.01,
+          "p99": 68.77,
+          "p999": 73.0,
+          "max": 270.03
+        },
+        "to_bidder": {
+          "n": 900036,
+          "p50": 13.32,
+          "p99": 20.43,
+          "p999": 21.04,
+          "max": 221.55
+        },
+        "to_exchange": {
+          "n": 900036,
+          "p50": 16.25,
+          "p99": 24.43,
+          "p999": 25.42,
+          "max": 66.22
+        },
+        "transport": {
+          "n": 900036,
+          "p50": 29.52,
+          "p99": 42.23,
+          "p999": 44.83,
+          "max": 242.64
+        }
+      }
+    },
+    "event_retention_h": 6.0,
+    "click_share": 0.02,
+    "stalls": {
+      "late_replies": 9121,
+      "episodes": 15,
+      "longest_episode_s": 0.828,
+      "max_round_trip_ms": 286.0,
+      "gap_between_episodes_s": {
+        "min": 7.2,
+        "max": 181.1
+      },
+      "episodes_mostly_to_bidder": 10,
+      "episodes_mostly_to_exchange": 5
+    },
+    "batches_per_s_by_phase": {
+      "warmup": {
+        "mean": 110.3,
+        "max": 112
+      },
+      "steady": {
+        "mean": 110.6,
+        "max": 112
+      },
+      "peak": {
+        "mean": 108.8,
+        "max": 110
+      },
+      "after-peak": {
+        "mean": 110.4,
+        "max": 112
+      },
+      "replay": {
+        "mean": 110.6,
+        "max": 112
+      }
+    },
+    "whole_run": {
+      "round_trip": {
+        "n": 3059997,
+        "p50": 52.57,
+        "p99": 75.96,
+        "p999": 189.74,
+        "max": 285.99
+      },
+      "to_bidder": {
+        "n": 3059997,
+        "p50": 14.71,
+        "p99": 21.9,
+        "p999": 94.55,
+        "max": 233.95
+      },
+      "to_exchange": {
+        "n": 3059997,
+        "p50": 17.95,
+        "p99": 30.71,
+        "p999": 83.08,
+        "max": 232.54
+      },
+      "transport": {
+        "n": 3059997,
+        "p50": 31.33,
+        "p99": 51.02,
+        "p999": 170.07,
+        "max": 256.9
+      }
+    },
+    "late_strict": 9121,
+    "late_strict_by_phase": {
+      "warmup": 49,
+      "steady": 3381,
+      "peak": 5476,
+      "after-peak": 0,
+      "replay": 215
+    },
+    "on_time_strict": 0.997019,
+    "on_time_strict_by_phase": {
+      "warmup": 0.999728,
+      "steady": 0.996869,
+      "peak": 0.989858,
+      "after-peak": 1.0,
+      "replay": 0.999761
+    },
+    "dir": "rep-2-peak",
+    "env": {
+      "cluster": "LaserData Cloud, cluster mode, 3 nodes",
+      "cluster_region": "us-central1.gcp",
+      "laser_sdk": "0.9.1",
+      "python": "3.12.3",
+      "client_host_cpu": "Architecture:                            x86_64",
+      "client_cores": 16,
+      "client_zone": "us-central1-a",
+      "client_machine": "n2-standard-16",
+      "test": "peak",
+      "scale": 1,
+      "rate": 1000,
+      "peak_x": 3,
+      "schedule": "0:1000,420:3000,480:1000",
+      "shards": 1,
+      "collectors_per_shard": 1,
+      "bidders": 3,
+      "bidder_procs": 1,
+      "event_partitions": 1,
+      "deadline_ms": 100,
+      "think_ms": [
+        10,
+        30
+      ],
+      "request_bytes": 1536,
+      "linger_ms": {
+        "request": 15,
+        "reply": 20,
+        "event": 100
+      },
+      "max_batch": 1000,
+      "max_wait_ms": 1000,
+      "min_count": 1,
+      "commit_ms": 5000,
+      "replay_rate": 0,
+      "started": "2026-12-03T11:12:02Z",
+      "batches_per_s_by_phase": {
+        "warmup": {
+          "mean": 110.3,
+          "max": 112
+        },
+        "steady": {
+          "mean": 110.6,
+          "max": 112
+        },
+        "peak": {
+          "mean": 108.8,
+          "max": 110
+        },
+        "after-peak": {
+          "mean": 110.4,
+          "max": 112
+        },
+        "replay": {
+          "mean": 110.6,
+          "max": 112
+        }
+      }
+    }
+  },
+  "claims": {
+    "both_pass": true,
+    "on_time_by_phase_min": {
+      "warmup": 0.999728,
+      "steady": 0.996869,
+      "peak": 0.989858,
+      "after-peak": 1.0,
+      "replay": 0.999519
+    },
+    "on_time_share_min": 0.997019,
+    "whole_run": {
+      "transport": {
+        "p50": 31.33,
+        "p99": 51.02,
+        "p999": 170.07,
+        "max": 256.9,
+        "n": 6119994
+      },
+      "round_trip": {
+        "p50": 52.57,
+        "p99": 75.96,
+        "p999": 189.74,
+        "max": 285.99,
+        "n": 6119994
+      },
+      "to_bidder": {
+        "p50": 14.71,
+        "p99": 21.9,
+        "p999": 94.55,
+        "max": 233.95,
+        "n": 6119994
+      },
+      "to_exchange": {
+        "p50": 17.95,
+        "p99": 30.71,
+        "p999": 83.08,
+        "max": 232.54,
+        "n": 6119994
+      }
+    },
+    "peak_p99_by_run": [
+      83.08,
+      101.37
+    ],
+    "peak_p999_by_run": [
+      106.54,
+      243.33
+    ],
+    "whole_p999_by_run": [
+      89.96,
+      189.74
+    ],
+    "whole_p99_by_run": [
+      74.46,
+      75.96
+    ],
+    "on_time_by_run": [
+      0.999508,
+      0.997019
+    ],
+    "peak_on_time_by_run": [
+      0.998363,
+      0.989858
+    ],
+    "requests_total": 2039998,
+    "replies_total": 6119994,
+    "events_total": 1923713,
+    "steady": {
+      "transport": {
+        "p50": 29.52,
+        "p99": 43.08,
+        "p999": 193.55,
+        "max": 252.82,
+        "n": 2160000
+      },
+      "round_trip": {
+        "p50": 50.01,
+        "p99": 70.15,
+        "p999": 213.8,
+        "max": 281.2,
+        "n": 2160000
+      },
+      "to_bidder": {
+        "p50": 13.45,
+        "p99": 20.84,
+        "p999": 89.96,
+        "max": 230.89,
+        "n": 2160000
+      },
+      "to_exchange": {
+        "p50": 16.09,
+        "p99": 24.68,
+        "p999": 145.04,
+        "max": 232.54,
+        "n": 2160000
+      }
+    },
+    "peak": {
+      "transport": {
+        "p50": 43.51,
+        "p99": 79.05,
+        "p999": 224.71,
+        "max": 256.9,
+        "n": 1079850
+      },
+      "round_trip": {
+        "p50": 64.14,
+        "p99": 101.37,
+        "p999": 243.33,
+        "max": 285.99,
+        "n": 1079850
+      },
+      "to_bidder": {
+        "p50": 19.24,
+        "p99": 23.25,
+        "p999": 189.74,
+        "max": 233.95,
+        "n": 1079850
+      },
+      "to_exchange": {
+        "p50": 24.68,
+        "p99": 51.53,
+        "p999": 92.69,
+        "max": 100.56,
+        "n": 1079850
+      }
+    },
+    "after-peak": {
+      "transport": {
+        "p50": 29.52,
+        "p99": 42.65,
+        "p999": 44.39,
+        "max": 48.14,
+        "n": 720156
+      },
+      "round_trip": {
+        "p50": 50.01,
+        "p99": 68.77,
+        "p999": 72.27,
+        "max": 75.71,
+        "n": 720156
+      },
+      "to_bidder": {
+        "p50": 13.45,
+        "p99": 20.63,
+        "p999": 21.04,
+        "max": 26.37,
+        "n": 720156
+      },
+      "to_exchange": {
+        "p50": 16.09,
+        "p99": 24.43,
+        "p999": 25.17,
+        "max": 29.22,
+        "n": 720156
+      }
+    },
+    "replay": {
+      "transport": {
+        "p50": 29.52,
+        "p99": 42.65,
+        "p999": 45.28,
+        "max": 253.62,
+        "n": 1800078
+      },
+      "round_trip": {
+        "p50": 50.01,
+        "p99": 68.77,
+        "p999": 73.0,
+        "max": 282.04,
+        "n": 1800078
+      },
+      "to_bidder": {
+        "p50": 13.32,
+        "p99": 20.63,
+        "p999": 21.25,
+        "max": 229.43,
+        "n": 1800078
+      },
+      "to_exchange": {
+        "p50": 16.25,
+        "p99": 24.43,
+        "p999": 25.42,
+        "max": 66.22,
+        "n": 1800078
+      }
+    },
+    "stalls": {
+      "run1": {
+        "late_replies": 1507,
+        "episodes": 6,
+        "longest_episode_s": 0.198,
+        "max_round_trip_ms": 282.0,
+        "gap_between_episodes_s": {
+          "min": 3.5,
+          "max": 266.3
+        },
+        "episodes_mostly_to_bidder": 6,
+        "episodes_mostly_to_exchange": 0
+      },
+      "run2": {
+        "late_replies": 9121,
+        "episodes": 15,
+        "longest_episode_s": 0.828,
+        "max_round_trip_ms": 286.0,
+        "gap_between_episodes_s": {
+          "min": 7.2,
+          "max": 181.1
+        },
+        "episodes_mostly_to_bidder": 10,
+        "episodes_mostly_to_exchange": 5
+      }
+    }
+  },
+  "ramp": {
+    "dir": "rep-3-ramp",
+    "schedule": [
+      [
+        0.0,
+        1000.0
+      ],
+      [
+        120.0,
+        1500.0
+      ],
+      [
+        240.0,
+        2000.0
+      ],
+      [
+        360.0,
+        3000.0
+      ],
+      [
+        480.0,
+        4500.0
+      ]
+    ],
+    "steps": {
+      "rate-1000": {
+        "n": 359952,
+        "p50": 29.22,
+        "p99": 42.23,
+        "p999": 43.95,
+        "max": 46.5
+      },
+      "rate-1500": {
+        "n": 539982,
+        "p50": 32.28,
+        "p99": 43.51,
+        "p999": 45.73,
+        "max": 82.99
+      },
+      "rate-2000": {
+        "n": 719976,
+        "p50": 36.02,
+        "p99": 44.83,
+        "p999": 47.12,
+        "max": 87.11
+      },
+      "rate-3000": {
+        "n": 1079961,
+        "p50": 43.08,
+        "p99": 62.88,
+        "p999": 165.07,
+        "max": 191.34
+      },
+      "rate-4500": {
+        "n": 52497,
+        "p50": 698.65,
+        "p99": 1149.02,
+        "p999": 1159.25,
+        "max": 1159.25
+      }
+    },
+    "round_trip": {
+      "rate-1000": {
+        "n": 359952,
+        "p50": 49.52,
+        "p99": 68.77,
+        "p999": 72.27,
+        "max": 74.78
+      },
+      "rate-1500": {
+        "n": 539982,
+        "p50": 52.57,
+        "p99": 70.15,
+        "p999": 73.73,
+        "max": 110.61
+      },
+      "rate-2000": {
+        "n": 719976,
+        "p50": 56.36,
+        "p99": 71.56,
+        "p999": 75.21,
+        "max": 115.46
+      },
+      "rate-3000": {
+        "n": 1079961,
+        "p50": 64.14,
+        "p99": 85.6,
+        "p999": 186.0,
+        "max": 218.8
+      },
+      "rate-4500": {
+        "n": 52497,
+        "p50": 719.82,
+        "p99": 1172.12,
+        "p999": 1182.95,
+        "max": 1182.95
+      }
+    },
+    "on_time": {
+      "rate-1000": 1.0,
+      "rate-1500": 0.999996,
+      "rate-2000": 0.999975,
+      "rate-3000": 0.99552,
+      "rate-4500": 0.023773
+    },
+    "on_time_exact": {
+      "rate-1000": true,
+      "rate-1500": true,
+      "rate-2000": true,
+      "rate-3000": true,
+      "rate-4500": false
+    },
+    "step_seconds": {
+      "rate-1000": 120.0,
+      "rate-1500": 120.0,
+      "rate-2000": 120.0,
+      "rate-3000": 120.0,
+      "rate-4500": 3.9
+    },
+    "stopped_step": "rate-4500",
+    "aborted": "60 s round-trip p99 341.3 ms over 300 ms at second 480",
+    "pass": true,
+    "requests": 917456,
+    "app_cpu_max": {
+      "rate-1000": {
+        "bidders-0": 47.0,
+        "exchange-send-0": 9.0,
+        "events-live": 11.0,
+        "exchange-collect-0": 40.0
+      },
+      "rate-1500": {
+        "bidders-0": 66.0,
+        "exchange-send-0": 10.0,
+        "events-live": 16.0,
+        "exchange-collect-0": 61.0
+      },
+      "rate-2000": {
+        "bidders-0": 92.99,
+        "exchange-send-0": 11.0,
+        "events-live": 22.0,
+        "exchange-collect-0": 74.99
+      },
+      "rate-3000": {
+        "bidders-0": 123.01,
+        "exchange-send-0": 10.0,
+        "events-live": 33.0,
+        "exchange-collect-0": 113.98
+      },
+      "rate-4500": {
+        "bidders-0": 150.01,
+        "exchange-send-0": 9.0,
+        "events-live": 23.01,
+        "exchange-collect-0": 116.99
+      }
+    },
+    "server_cpu_max": {
+      "rate-1000": 9.1,
+      "rate-1500": 10.1,
+      "rate-2000": 11.1,
+      "rate-3000": 11.1,
+      "rate-4500": 13.0
+    },
+    "replies": 2752368,
+    "stalls": {
+      "late_replies": 20000,
+      "episodes": 5,
+      "longest_episode_s": 1.355,
+      "max_round_trip_ms": 552.3,
+      "gap_between_episodes_s": {
+        "min": 10.2,
+        "max": 158.5
+      },
+      "episodes_mostly_to_bidder": 2,
+      "episodes_mostly_to_exchange": 3
+    }
+  },
+  "earlier_ramps": [
+    {
+      "dir": "rep-1-ramp",
+      "schedule": [
+        [
+          0.0,
+          1000.0
+        ],
+        [
+          120.0,
+          2000.0
+        ],
+        [
+          240.0,
+          3000.0
+        ],
+        [
+          360.0,
+          4500.0
+        ],
+        [
+          480.0,
+          6000.0
+        ]
+      ],
+      "steps": {
+        "rate-1000": {
+          "n": 100524,
+          "p50": 29.22,
+          "p99": 73.0,
+          "p999": 231.52,
+          "max": 251.49
+        }
+      },
+      "round_trip": {
+        "rate-1000": {
+          "n": 100524,
+          "p50": 50.01,
+          "p99": 93.61,
+          "p999": 253.21,
+          "max": 278.77
+        }
+      },
+      "on_time": {
+        "rate-1000": 0.99037
+      },
+      "on_time_exact": {
+        "rate-1000": true
+      },
+      "step_seconds": {
+        "rate-1000": 33.5
+      },
+      "stopped_step": "rate-1000",
+      "aborted": "10 s round-trip p99 138.0 ms over 100 ms at second 30",
+      "pass": true,
+      "requests": 33508,
+      "app_cpu_max": {
+        "rate-1000": {
+          "bidders-0": 48.0,
+          "exchange-send-0": 8.0,
+          "events-live": 10.0,
+          "exchange-collect-0": 37.0
+        }
+      },
+      "server_cpu_max": {
+        "rate-1000": 9.0
+      },
+      "replies": 100524,
+      "stalls": null
+    },
+    {
+      "dir": "rep-2-ramp",
+      "schedule": [
+        [
+          0.0,
+          1000.0
+        ],
+        [
+          120.0,
+          2000.0
+        ],
+        [
+          240.0,
+          3000.0
+        ],
+        [
+          360.0,
+          4500.0
+        ],
+        [
+          480.0,
+          6000.0
+        ]
+      ],
+      "steps": {
+        "rate-1000": {
+          "n": 359952,
+          "p50": 29.52,
+          "p99": 43.51,
+          "p999": 224.71,
+          "max": 270.19
+        },
+        "rate-2000": {
+          "n": 51495,
+          "p50": 36.02,
+          "p99": 243.33,
+          "p999": 271.47,
+          "max": 281.08
+        }
+      },
+      "round_trip": {
+        "rate-1000": {
+          "n": 359952,
+          "p50": 50.01,
+          "p99": 70.15,
+          "p999": 245.76,
+          "max": 295.36
+        },
+        "rate-2000": {
+          "n": 51495,
+          "p50": 56.36,
+          "p99": 260.88,
+          "p999": 293.97,
+          "max": 310.55
+        }
+      },
+      "on_time": {
+        "rate-1000": 0.995733,
+        "rate-2000": 0.946674
+      },
+      "on_time_exact": {
+        "rate-1000": true,
+        "rate-2000": true
+      },
+      "step_seconds": {
+        "rate-1000": 120.0,
+        "rate-2000": 8.6
+      },
+      "stopped_step": "rate-2000",
+      "aborted": "60 s round-trip p99 149.4 ms over 100 ms at second 125",
+      "pass": true,
+      "requests": 137149,
+      "app_cpu_max": {
+        "rate-1000": {
+          "bidders-0": 47.99,
+          "exchange-send-0": 9.0,
+          "events-live": 11.0,
+          "exchange-collect-0": 38.99
+        },
+        "rate-2000": {
+          "bidders-0": 90.0,
+          "exchange-send-0": 8.0,
+          "events-live": 20.0,
+          "exchange-collect-0": 77.0
+        }
+      },
+      "server_cpu_max": {
+        "rate-1000": 10.1,
+        "rate-2000": 11.0
+      },
+      "replies": 411447,
+      "stalls": null
+    }
+  ]
+}

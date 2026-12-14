@@ -1,0 +1,3 @@
+kit/run.sh: line 64: 16948 Killed                  "$PY" "$HERE/dispatch/$@"
+dispatch-4 exited, restarting in 2s
+{"index": 4, "life": 2, "life_start_ns": 1796300899100047899, "partitions": [4], "applied": 525663, "rebuild_applied": 34241, "rebuild_seconds": 3.65, "drivers_at_head": 6250, "stored_at_start": {"4": 1911833}, "window_gap": {}, "duplicates": 0, "reread": 574, "out_of_range": 0, "order_violations": 0, "gaps": 0, "order_examples": [], "drivers": 6250, "errors": {}, "rides": 8354, "unmatched": 34}

@@ -1,0 +1,40 @@
+{
+  "nodes": 3,
+  "samples": 521,
+  "t_start": 1796467158.505,
+  "t_end": 1796467677.63,
+  "cpu_max_pct": 13.1,
+  "cpu_median_pct": 8.0,
+  "under_replicated_max": 0,
+  "below_quorum_max": 0,
+  "restarts": 0,
+  "per_node": {
+    "1": {
+      "cpu_max_pct": 12.1,
+      "disk_growth_gib": 1.15,
+      "written_gib": 1.38,
+      "role_end": "leader"
+    },
+    "2": {
+      "cpu_max_pct": 11.1,
+      "disk_growth_gib": 1.15,
+      "written_gib": 1.38,
+      "role_end": "follower"
+    },
+    "3": {
+      "cpu_max_pct": 13.1,
+      "disk_growth_gib": 1.15,
+      "written_gib": 1.38,
+      "role_end": "follower"
+    }
+  },
+  "cpu_max_pct_in": {
+    "3,000/s": 10.1,
+    "6,000/s": 10.1,
+    "9,000/s": 10.1,
+    "12,000/s": 13.1,
+    "15,000/s": 12.1
+  },
+  "source": "results/cloud-views/rep-1-ramp",
+  "faults": {}
+}

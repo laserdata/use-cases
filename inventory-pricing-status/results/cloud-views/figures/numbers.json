@@ -1,0 +1,1423 @@
+{
+  "sale_1": {
+    "dir": "rep-1-sale",
+    "changes_sent": 4016168,
+    "send_failed": 0,
+    "orders_opened": 161279,
+    "batches_per_s": 132.7,
+    "batches_per_s_peak": 143,
+    "writer_mean_batch": [
+      30.02,
+      30.0,
+      15.29
+    ],
+    "writer_send_ack_ms": [
+      {
+        "p50": 1.71,
+        "p99": 2.3,
+        "p999": 4.62,
+        "max": 227.27
+      },
+      {
+        "p50": 1.71,
+        "p99": 2.32,
+        "p999": 4.07,
+        "max": 57.8
+      },
+      {
+        "p50": 1.51,
+        "p99": 1.94,
+        "p999": 2.45,
+        "max": 70.98
+      }
+    ],
+    "phases": {
+      "warmup": {
+        "n": 246604,
+        "p50": 14.71,
+        "p99": 24.68,
+        "p999": 25.17,
+        "max": 39.93
+      },
+      "steady": {
+        "n": 1033600,
+        "p50": 14.86,
+        "p99": 24.68,
+        "p999": 30.41,
+        "max": 61.02
+      },
+      "spike": {
+        "n": 2528637,
+        "p50": 30.71,
+        "p99": 47.59,
+        "p999": 58.65,
+        "max": 73.27
+      },
+      "after-spike": {
+        "n": 840495,
+        "p50": 15.15,
+        "p99": 28.08,
+        "p999": 43.08,
+        "max": 230.42
+      },
+      "storefront-rebuild": {
+        "n": 983356,
+        "p50": 15.0,
+        "p99": 31.33,
+        "p999": 51.53,
+        "max": 99.5
+      },
+      "pricing-rebuild": {
+        "n": 1494486,
+        "p50": 15.0,
+        "p99": 25.42,
+        "p999": 56.36,
+        "max": 228.24
+      }
+    },
+    "rebuilds": [
+      {
+        "view": "pricing",
+        "partition": 0,
+        "incarnation": 1,
+        "mode": "timestamp",
+        "restart_s": 845.28,
+        "caught_up_s": 26.62,
+        "history_changes": 1272249,
+        "rebuild_read_s": 25.96,
+        "history_per_s": 47793,
+        "catching_up": {
+          "n": 25456,
+          "p50": 13285.77,
+          "p99": 26136.06,
+          "p999": 26208.45,
+          "max": 26208.45
+        },
+        "seek_offset": 0
+      },
+      {
+        "view": "pricing",
+        "partition": 1,
+        "incarnation": 1,
+        "mode": "timestamp",
+        "restart_s": 845.27,
+        "caught_up_s": 26.3,
+        "history_changes": 1272244,
+        "rebuild_read_s": 25.96,
+        "history_per_s": 48374,
+        "catching_up": {
+          "n": 25156,
+          "p50": 13023.99,
+          "p99": 25877.28,
+          "p999": 25877.28,
+          "max": 25894.34
+        },
+        "seek_offset": 0
+      },
+      {
+        "view": "storefront",
+        "partition": 0,
+        "incarnation": 1,
+        "mode": "offset",
+        "restart_s": 605.25,
+        "caught_up_s": 22.01,
+        "history_changes": 1041826,
+        "rebuild_read_s": 21.26,
+        "history_per_s": 47334,
+        "catching_up": {
+          "n": 21034,
+          "p50": 10888.28,
+          "p99": 21419.66,
+          "p999": 21619.0,
+          "max": 21619.0
+        },
+        "seek_offset": null
+      },
+      {
+        "view": "storefront",
+        "partition": 1,
+        "incarnation": 1,
+        "mode": "offset",
+        "restart_s": 605.25,
+        "caught_up_s": 22.22,
+        "history_changes": 1041822,
+        "rebuild_read_s": 21.27,
+        "history_per_s": 46887,
+        "catching_up": {
+          "n": 21239,
+          "p50": 10997.16,
+          "p99": 21633.86,
+          "p999": 21832.94,
+          "max": 21832.94
+        },
+        "seek_offset": null
+      }
+    ],
+    "checks": {
+      "every_change_acknowledged": true,
+      "every_view_matches_truth": true,
+      "none_missing_none_repeated": true,
+      "per_key_order_kept": true,
+      "every_restart_caught_up": true
+    },
+    "pass": true,
+    "p99_within_budget": {
+      "steady": true,
+      "spike": true,
+      "after-spike": true,
+      "storefront-rebuild": true,
+      "pricing-rebuild": true
+    },
+    "schedule": [
+      [
+        0.0,
+        2400.0
+      ],
+      [
+        300.0,
+        12000.0
+      ],
+      [
+        420.0,
+        2400.0
+      ]
+    ],
+    "duration_s": 1200.0,
+    "partitions": {
+      "catalog": 2,
+      "orders": 1
+    },
+    "retention_ms": 259200000.0,
+    "stores": 200,
+    "skus": 5000,
+    "catalog_keys": 1000000,
+    "hot_keys": 10000,
+    "linger_ms": 20.0,
+    "max_batch": 100,
+    "max_wait_ms": 1000.0,
+    "min_count": 1,
+    "budget_ms": 100.0,
+    "aborted": null,
+    "whole_run": {
+      "n": 7127178,
+      "p50": 19.63,
+      "p99": 43.08,
+      "p999": 55.8,
+      "max": 230.42
+    },
+    "over_budget": 548,
+    "applied_total": 7127178,
+    "slow_complete": true,
+    "pauses": {
+      "count": 3,
+      "longest_s": 0.38,
+      "max_ms": 230.4,
+      "after_catch_up": 1,
+      "list": [
+        {
+          "start_s": 543.83,
+          "end_s": 543.98,
+          "changes": 293,
+          "max_ms": 230.4,
+          "after_catch_up": false
+        },
+        {
+          "start_s": 871.54,
+          "end_s": 871.92,
+          "changes": 118,
+          "max_ms": 165.2,
+          "after_catch_up": true
+        },
+        {
+          "start_s": 890.86,
+          "end_s": 891.0,
+          "changes": 137,
+          "max_ms": 228.2,
+          "after_catch_up": false
+        }
+      ]
+    },
+    "last_second": 1200,
+    "app_cpu_max": {
+      "rate-2400": {
+        "view-storefront-p1": 49.99,
+        "view-tracker-p0": 35.99,
+        "writer-1": 10.0,
+        "writer-0": 9.0,
+        "view-pricing-p1": 50.98,
+        "view-storefront-p0": 47.98,
+        "view-pricing-p0": 49.97,
+        "writer-2": 9.01
+      },
+      "rate-12000": {
+        "view-storefront-p1": 84.0,
+        "view-tracker-p0": 43.99,
+        "writer-1": 12.0,
+        "writer-0": 11.01,
+        "view-pricing-p1": 82.98,
+        "view-storefront-p0": 84.98,
+        "view-pricing-p0": 83.01,
+        "writer-2": 10.99
+      }
+    },
+    "env": {
+      "cluster": "LaserData Cloud, cluster mode, 3 nodes",
+      "cluster_region": "us-central1.gcp",
+      "laser_sdk": "0.9.1",
+      "python": "3.12.3",
+      "client_host_cpu": "Architecture:                            x86_64",
+      "client_cores": 16,
+      "client_zone": "us-central1-a",
+      "client_machine": "n2-standard-16",
+      "test": "sale",
+      "scale": 1,
+      "rate": 2400,
+      "spike_x": 5,
+      "spike_at": 300,
+      "spike_for": 120,
+      "schedule": "0:2400,300:12000,420:2400",
+      "restarts": "storefront:offset:600,pricing:timestamp:840",
+      "restart_delay_s": 5,
+      "catalog_partitions": 2,
+      "order_partitions": 1,
+      "linger_ms": 20,
+      "max_batch": 100,
+      "max_wait_ms": 1000,
+      "min_count": 1,
+      "rebuild_rate": 50000,
+      "started": "2026-12-05T10:48:36Z",
+      "batches_per_s": 132.7,
+      "batches_per_s_peak": 143,
+      "mean_batch": [
+        30.02,
+        30.0,
+        15.29
+      ],
+      "t0_ns": 1796467733000000000
+    },
+    "start": 1796467733.0,
+    "views": {
+      "pricing": {
+        "partitions": 2,
+        "changes_sent": 3225596,
+        "missing": 0,
+        "duplicates": 0,
+        "older": 0,
+        "gaps": 0,
+        "mismatched_keys": 0,
+        "keys_checked": 896096,
+        "incarnations": 4,
+        "errors": {},
+        "final_present": true,
+        "phases": {
+          "warmup": {
+            "n": 115170,
+            "p50": 14.86,
+            "p99": 24.68,
+            "p999": 25.17,
+            "max": 39.9
+          },
+          "steady": {
+            "n": 460800,
+            "p50": 15.0,
+            "p99": 24.68,
+            "p999": 30.71,
+            "max": 61.02
+          },
+          "spike": {
+            "n": 1151891,
+            "p50": 31.33,
+            "p99": 47.59,
+            "p999": 59.23,
+            "max": 73.27
+          },
+          "after-spike": {
+            "n": 345707,
+            "p50": 15.15,
+            "p99": 28.08,
+            "p999": 43.08,
+            "max": 230.42
+          },
+          "storefront-rebuild": {
+            "n": 459620,
+            "p50": 15.31,
+            "p99": 37.85,
+            "p999": 54.16,
+            "max": 80.4
+          },
+          "pricing-rebuild": {
+            "n": 630491,
+            "p50": 15.0,
+            "p99": 24.68,
+            "p999": 31.65,
+            "max": 165.21
+          }
+        }
+      },
+      "storefront": {
+        "partitions": 2,
+        "changes_sent": 3225596,
+        "missing": 0,
+        "duplicates": 0,
+        "older": 0,
+        "gaps": 0,
+        "mismatched_keys": 0,
+        "keys_checked": 896096,
+        "incarnations": 4,
+        "errors": {},
+        "final_present": true,
+        "phases": {
+          "warmup": {
+            "n": 115170,
+            "p50": 14.86,
+            "p99": 24.68,
+            "p999": 25.17,
+            "max": 39.93
+          },
+          "steady": {
+            "n": 460800,
+            "p50": 15.0,
+            "p99": 24.68,
+            "p999": 30.71,
+            "max": 61.0
+          },
+          "spike": {
+            "n": 1151891,
+            "p50": 31.33,
+            "p99": 48.06,
+            "p999": 58.65,
+            "max": 72.11
+          },
+          "after-spike": {
+            "n": 345391,
+            "p50": 15.15,
+            "p99": 28.36,
+            "p999": 43.95,
+            "max": 230.39
+          },
+          "storefront-rebuild": {
+            "n": 408448,
+            "p50": 15.0,
+            "p99": 24.68,
+            "p999": 28.93,
+            "max": 99.5
+          },
+          "pricing-rebuild": {
+            "n": 691227,
+            "p50": 15.15,
+            "p99": 25.42,
+            "p999": 40.99,
+            "max": 228.24
+          }
+        }
+      },
+      "tracker": {
+        "partitions": 1,
+        "changes_sent": 790572,
+        "missing": 0,
+        "duplicates": 0,
+        "older": 0,
+        "gaps": 0,
+        "mismatched_keys": 0,
+        "keys_checked": 161279,
+        "incarnations": 1,
+        "errors": {},
+        "final_present": true,
+        "phases": {
+          "warmup": {
+            "n": 16264,
+            "p50": 13.32,
+            "p99": 23.25,
+            "p999": 24.19,
+            "max": 24.93
+          },
+          "steady": {
+            "n": 112000,
+            "p50": 13.99,
+            "p99": 24.19,
+            "p999": 27.53,
+            "max": 34.13
+          },
+          "spike": {
+            "n": 224855,
+            "p50": 16.41,
+            "p99": 28.08,
+            "p999": 38.61,
+            "max": 48.08
+          },
+          "after-spike": {
+            "n": 149397,
+            "p50": 15.15,
+            "p99": 27.26,
+            "p999": 40.58,
+            "max": 65.85
+          },
+          "storefront-rebuild": {
+            "n": 115288,
+            "p50": 14.28,
+            "p99": 37.85,
+            "p999": 53.62,
+            "max": 92.55
+          },
+          "pricing-rebuild": {
+            "n": 172768,
+            "p50": 14.42,
+            "p99": 51.53,
+            "p999": 66.74,
+            "max": 76.95
+          }
+        }
+      }
+    }
+  },
+  "sale_2": {
+    "dir": "rep-2-sale",
+    "changes_sent": 4016146,
+    "send_failed": 0,
+    "orders_opened": 161279,
+    "batches_per_s": 132.8,
+    "batches_per_s_peak": 143,
+    "writer_mean_batch": [
+      29.97,
+      30.02,
+      15.3
+    ],
+    "writer_send_ack_ms": [
+      {
+        "p50": 1.67,
+        "p99": 2.18,
+        "p999": 2.47,
+        "max": 21.45
+      },
+      {
+        "p50": 1.69,
+        "p99": 2.43,
+        "p999": 3.77,
+        "max": 28.8
+      },
+      {
+        "p50": 1.5,
+        "p99": 1.93,
+        "p999": 2.26,
+        "max": 64.95
+      }
+    ],
+    "phases": {
+      "warmup": {
+        "n": 246625,
+        "p50": 14.71,
+        "p99": 24.68,
+        "p999": 25.17,
+        "max": 30.3
+      },
+      "steady": {
+        "n": 1033622,
+        "p50": 14.86,
+        "p99": 24.68,
+        "p999": 29.81,
+        "max": 51.56
+      },
+      "spike": {
+        "n": 2528810,
+        "p50": 30.41,
+        "p99": 46.65,
+        "p999": 58.07,
+        "max": 73.82
+      },
+      "after-spike": {
+        "n": 840213,
+        "p50": 15.15,
+        "p99": 28.08,
+        "p999": 40.99,
+        "max": 58.56
+      },
+      "storefront-rebuild": {
+        "n": 983492,
+        "p50": 15.0,
+        "p99": 31.33,
+        "p999": 49.52,
+        "max": 99.81
+      },
+      "pricing-rebuild": {
+        "n": 1492957,
+        "p50": 15.0,
+        "p99": 25.42,
+        "p999": 55.25,
+        "max": 166.48
+      }
+    },
+    "rebuilds": [
+      {
+        "view": "pricing",
+        "partition": 0,
+        "incarnation": 1,
+        "mode": "timestamp",
+        "restart_s": 845.29,
+        "caught_up_s": 27.33,
+        "history_changes": 1272266,
+        "rebuild_read_s": 25.98,
+        "history_per_s": 46552,
+        "catching_up": {
+          "n": 26139,
+          "p50": 13552.81,
+          "p99": 26661.39,
+          "p999": 26914.18,
+          "max": 26914.18
+        },
+        "seek_offset": 0
+      },
+      {
+        "view": "pricing",
+        "partition": 1,
+        "incarnation": 1,
+        "mode": "timestamp",
+        "restart_s": 845.3,
+        "caught_up_s": 27.07,
+        "history_changes": 1272280,
+        "rebuild_read_s": 25.97,
+        "history_per_s": 47000,
+        "catching_up": {
+          "n": 25892,
+          "p50": 13418.63,
+          "p99": 26397.42,
+          "p999": 26661.39,
+          "max": 26662.11
+        },
+        "seek_offset": 0
+      },
+      {
+        "view": "storefront",
+        "partition": 0,
+        "incarnation": 1,
+        "mode": "offset",
+        "restart_s": 605.27,
+        "caught_up_s": 22.6,
+        "history_changes": 1041841,
+        "rebuild_read_s": 21.28,
+        "history_per_s": 46099,
+        "catching_up": {
+          "n": 21601,
+          "p50": 11218.2,
+          "p99": 22068.7,
+          "p999": 22207.51,
+          "max": 22207.51
+        },
+        "seek_offset": null
+      },
+      {
+        "view": "storefront",
+        "partition": 1,
+        "incarnation": 1,
+        "mode": "offset",
+        "restart_s": 605.27,
+        "caught_up_s": 21.82,
+        "history_changes": 1041851,
+        "rebuild_read_s": 21.26,
+        "history_per_s": 47748,
+        "catching_up": {
+          "n": 20854,
+          "p50": 10780.47,
+          "p99": 21419.66,
+          "p999": 21419.66,
+          "max": 21432.74
+        },
+        "seek_offset": null
+      }
+    ],
+    "checks": {
+      "every_change_acknowledged": true,
+      "every_view_matches_truth": true,
+      "none_missing_none_repeated": true,
+      "per_key_order_kept": true,
+      "every_restart_caught_up": true
+    },
+    "pass": true,
+    "p99_within_budget": {
+      "steady": true,
+      "spike": true,
+      "after-spike": true,
+      "storefront-rebuild": true,
+      "pricing-rebuild": true
+    },
+    "schedule": [
+      [
+        0.0,
+        2400.0
+      ],
+      [
+        300.0,
+        12000.0
+      ],
+      [
+        420.0,
+        2400.0
+      ]
+    ],
+    "duration_s": 1200.0,
+    "partitions": {
+      "catalog": 2,
+      "orders": 1
+    },
+    "retention_ms": 259200000.0,
+    "stores": 200,
+    "skus": 5000,
+    "catalog_keys": 1000000,
+    "hot_keys": 10000,
+    "linger_ms": 20.0,
+    "max_batch": 100,
+    "max_wait_ms": 1000.0,
+    "min_count": 1,
+    "budget_ms": 100.0,
+    "aborted": null,
+    "whole_run": {
+      "n": 7125719,
+      "p50": 19.63,
+      "p99": 43.08,
+      "p999": 55.25,
+      "max": 166.48
+    },
+    "over_budget": 121,
+    "applied_total": 7125719,
+    "slow_complete": true,
+    "pauses": {
+      "count": 1,
+      "longest_s": 0.31,
+      "max_ms": 166.5,
+      "after_catch_up": 1,
+      "list": [
+        {
+          "start_s": 872.35,
+          "end_s": 872.66,
+          "changes": 121,
+          "max_ms": 166.5,
+          "after_catch_up": true
+        }
+      ]
+    },
+    "last_second": 1200,
+    "app_cpu_max": {
+      "rate-2400": {
+        "view-storefront-p1": 27.0,
+        "view-tracker-p0": 31.0,
+        "writer-1": 10.0,
+        "writer-0": 9.0,
+        "view-pricing-p1": 26.0,
+        "view-storefront-p0": 27.0,
+        "view-pricing-p0": 28.0,
+        "writer-2": 10.0
+      },
+      "rate-12000": {
+        "view-storefront-p1": 80.01,
+        "view-tracker-p0": 42.02,
+        "writer-1": 11.0,
+        "writer-0": 11.01,
+        "view-pricing-p1": 81.01,
+        "view-storefront-p0": 83.02,
+        "view-pricing-p0": 81.03,
+        "writer-2": 10.01
+      }
+    },
+    "env": {
+      "cluster": "LaserData Cloud, cluster mode, 3 nodes",
+      "cluster_region": "us-central1.gcp",
+      "laser_sdk": "0.9.1",
+      "python": "3.12.3",
+      "client_host_cpu": "Architecture:                            x86_64",
+      "client_cores": 16,
+      "client_zone": "us-central1-a",
+      "client_machine": "n2-standard-16",
+      "test": "sale",
+      "scale": 1,
+      "rate": 2400,
+      "spike_x": 5,
+      "spike_at": 300,
+      "spike_for": 120,
+      "schedule": "0:2400,300:12000,420:2400",
+      "restarts": "storefront:offset:600,pricing:timestamp:840",
+      "restart_delay_s": 5,
+      "catalog_partitions": 2,
+      "order_partitions": 1,
+      "linger_ms": 20,
+      "max_batch": 100,
+      "max_wait_ms": 1000,
+      "min_count": 1,
+      "rebuild_rate": 50000,
+      "started": "2026-12-05T11:09:51Z",
+      "batches_per_s": 132.8,
+      "batches_per_s_peak": 143,
+      "mean_batch": [
+        29.97,
+        30.02,
+        15.3
+      ],
+      "t0_ns": 1796469008000000000
+    },
+    "start": 1796469008.0,
+    "views": {
+      "pricing": {
+        "partitions": 2,
+        "changes_sent": 3225596,
+        "missing": 0,
+        "duplicates": 0,
+        "older": 0,
+        "gaps": 0,
+        "mismatched_keys": 0,
+        "keys_checked": 896095,
+        "incarnations": 4,
+        "errors": {},
+        "final_present": true,
+        "phases": {
+          "warmup": {
+            "n": 115177,
+            "p50": 14.71,
+            "p99": 24.68,
+            "p999": 25.17,
+            "max": 30.3
+          },
+          "steady": {
+            "n": 460800,
+            "p50": 14.86,
+            "p99": 24.68,
+            "p999": 30.41,
+            "max": 51.53
+          },
+          "spike": {
+            "n": 1151930,
+            "p50": 31.33,
+            "p99": 47.12,
+            "p999": 59.82,
+            "max": 69.11
+          },
+          "after-spike": {
+            "n": 345670,
+            "p50": 15.15,
+            "p99": 28.08,
+            "p999": 40.99,
+            "max": 58.56
+          },
+          "storefront-rebuild": {
+            "n": 459864,
+            "p50": 15.15,
+            "p99": 37.48,
+            "p999": 51.02,
+            "max": 67.22
+          },
+          "pricing-rebuild": {
+            "n": 629019,
+            "p50": 15.0,
+            "p99": 24.92,
+            "p999": 35.31,
+            "max": 166.48
+          }
+        }
+      },
+      "storefront": {
+        "partitions": 2,
+        "changes_sent": 3225596,
+        "missing": 0,
+        "duplicates": 0,
+        "older": 0,
+        "gaps": 0,
+        "mismatched_keys": 0,
+        "keys_checked": 896095,
+        "incarnations": 4,
+        "errors": {},
+        "final_present": true,
+        "phases": {
+          "warmup": {
+            "n": 115177,
+            "p50": 14.71,
+            "p99": 24.68,
+            "p999": 25.17,
+            "max": 26.46
+          },
+          "steady": {
+            "n": 460800,
+            "p50": 14.86,
+            "p99": 24.68,
+            "p999": 29.52,
+            "max": 51.56
+          },
+          "spike": {
+            "n": 1151930,
+            "p50": 31.33,
+            "p99": 47.59,
+            "p999": 58.07,
+            "max": 73.82
+          },
+          "after-spike": {
+            "n": 345257,
+            "p50": 15.15,
+            "p99": 27.81,
+            "p999": 40.99,
+            "max": 49.08
+          },
+          "storefront-rebuild": {
+            "n": 408327,
+            "p50": 15.0,
+            "p99": 24.68,
+            "p999": 31.65,
+            "max": 99.81
+          },
+          "pricing-rebuild": {
+            "n": 691218,
+            "p50": 15.15,
+            "p99": 25.17,
+            "p999": 39.39,
+            "max": 60.95
+          }
+        }
+      },
+      "tracker": {
+        "partitions": 1,
+        "changes_sent": 790550,
+        "missing": 0,
+        "duplicates": 0,
+        "older": 0,
+        "gaps": 0,
+        "mismatched_keys": 0,
+        "keys_checked": 161279,
+        "incarnations": 1,
+        "errors": {},
+        "final_present": true,
+        "phases": {
+          "warmup": {
+            "n": 16271,
+            "p50": 13.32,
+            "p99": 23.25,
+            "p999": 24.19,
+            "max": 27.5
+          },
+          "steady": {
+            "n": 112022,
+            "p50": 13.86,
+            "p99": 24.19,
+            "p999": 27.53,
+            "max": 34.83
+          },
+          "spike": {
+            "n": 224950,
+            "p50": 16.41,
+            "p99": 28.36,
+            "p999": 40.18,
+            "max": 46.43
+          },
+          "after-spike": {
+            "n": 149286,
+            "p50": 15.15,
+            "p99": 28.65,
+            "p999": 40.99,
+            "max": 48.81
+          },
+          "storefront-rebuild": {
+            "n": 115301,
+            "p50": 14.28,
+            "p99": 36.74,
+            "p999": 53.09,
+            "max": 86.18
+          },
+          "pricing-rebuild": {
+            "n": 172720,
+            "p50": 14.56,
+            "p99": 51.53,
+            "p999": 67.41,
+            "max": 80.64
+          }
+        }
+      }
+    }
+  },
+  "claims": {
+    "both_pass": true,
+    "changes_total": 8032314,
+    "p50_max": {
+      "warmup": 14.71,
+      "steady": 14.86,
+      "spike": 30.71,
+      "after-spike": 15.15,
+      "storefront-rebuild": 15.0,
+      "pricing-rebuild": 15.0
+    },
+    "p99_max": {
+      "warmup": 24.68,
+      "steady": 24.68,
+      "spike": 47.59,
+      "after-spike": 28.08,
+      "storefront-rebuild": 31.33,
+      "pricing-rebuild": 25.42
+    },
+    "p999_max": {
+      "warmup": 25.17,
+      "steady": 30.41,
+      "spike": 58.65,
+      "after-spike": 43.08,
+      "storefront-rebuild": 51.53,
+      "pricing-rebuild": 56.36
+    },
+    "max_max": {
+      "warmup": 39.93,
+      "steady": 61.02,
+      "spike": 73.82,
+      "after-spike": 230.42,
+      "storefront-rebuild": 99.81,
+      "pricing-rebuild": 228.24
+    },
+    "p99_max_all": 47.59,
+    "p999_max_all": 58.65,
+    "view_spike_p99_max": {
+      "pricing": 47.59,
+      "storefront": 48.06,
+      "tracker": 28.36
+    },
+    "keys_checked": {
+      "pricing": [
+        896096,
+        896095
+      ],
+      "storefront": [
+        896096,
+        896095
+      ],
+      "tracker": [
+        161279,
+        161279
+      ]
+    },
+    "rebuild_caught_up_max_s": {
+      "offset": 22.6,
+      "timestamp": 27.33
+    },
+    "rebuild_caught_up_min_s": {
+      "offset": 21.82,
+      "timestamp": 26.3
+    },
+    "rebuild_history_min": {
+      "offset": 1041822,
+      "timestamp": 1272244
+    },
+    "rebuild_history_max": {
+      "offset": 1041851,
+      "timestamp": 1272280
+    },
+    "rebuild_history_total_by_run": [
+      4628141,
+      4628238
+    ],
+    "rebuild_pace_min": 46099,
+    "rebuild_pace_max": 48374,
+    "catching_up_max_ms": 26914.18,
+    "over_budget_share_max": 7.688877701665371e-05,
+    "batches_per_s_max": 132.8,
+    "send_ack_p99_max": 2.43,
+    "spike_view_cpu_max": 84.98,
+    "seek_offsets": [
+      {
+        "view": "pricing",
+        "partition": 0,
+        "incarnation": 1,
+        "mode": "timestamp",
+        "restart_s": 845.28,
+        "caught_up_s": 26.62,
+        "history_changes": 1272249,
+        "rebuild_read_s": 25.96,
+        "history_per_s": 47793,
+        "catching_up": {
+          "n": 25456,
+          "p50": 13285.77,
+          "p99": 26136.06,
+          "p999": 26208.45,
+          "max": 26208.45
+        },
+        "seek_offset": 0
+      },
+      {
+        "view": "pricing",
+        "partition": 1,
+        "incarnation": 1,
+        "mode": "timestamp",
+        "restart_s": 845.27,
+        "caught_up_s": 26.3,
+        "history_changes": 1272244,
+        "rebuild_read_s": 25.96,
+        "history_per_s": 48374,
+        "catching_up": {
+          "n": 25156,
+          "p50": 13023.99,
+          "p99": 25877.28,
+          "p999": 25877.28,
+          "max": 25894.34
+        },
+        "seek_offset": 0
+      },
+      {
+        "view": "pricing",
+        "partition": 0,
+        "incarnation": 1,
+        "mode": "timestamp",
+        "restart_s": 845.29,
+        "caught_up_s": 27.33,
+        "history_changes": 1272266,
+        "rebuild_read_s": 25.98,
+        "history_per_s": 46552,
+        "catching_up": {
+          "n": 26139,
+          "p50": 13552.81,
+          "p99": 26661.39,
+          "p999": 26914.18,
+          "max": 26914.18
+        },
+        "seek_offset": 0
+      },
+      {
+        "view": "pricing",
+        "partition": 1,
+        "incarnation": 1,
+        "mode": "timestamp",
+        "restart_s": 845.3,
+        "caught_up_s": 27.07,
+        "history_changes": 1272280,
+        "rebuild_read_s": 25.97,
+        "history_per_s": 47000,
+        "catching_up": {
+          "n": 25892,
+          "p50": 13418.63,
+          "p99": 26397.42,
+          "p999": 26661.39,
+          "max": 26662.11
+        },
+        "seek_offset": 0
+      }
+    ]
+  },
+  "ramp": {
+    "dir": "rep-1-ramp",
+    "steps": {
+      "rate-3000": {
+        "n": 628180,
+        "p50": 15.31,
+        "p99": 24.92,
+        "p999": 28.65,
+        "max": 32.12
+      },
+      "rate-6000": {
+        "n": 1276182,
+        "p50": 17.25,
+        "p99": 25.68,
+        "p999": 30.71,
+        "max": 37.32
+      },
+      "rate-9000": {
+        "n": 1924317,
+        "p50": 19.05,
+        "p99": 26.99,
+        "p999": 35.31,
+        "max": 42.79
+      },
+      "rate-12000": {
+        "n": 2571932,
+        "p50": 30.41,
+        "p99": 46.19,
+        "p999": 56.92,
+        "max": 68.94
+      },
+      "rate-15000": {
+        "n": 672217,
+        "p50": 32.28,
+        "p99": 85.6,
+        "p999": 222.49,
+        "max": 243.65
+      }
+    },
+    "per_view": {
+      "rate-3000": {
+        "pricing": {
+          "n": 287961,
+          "p50": 15.31,
+          "p99": 24.92,
+          "p999": 28.65,
+          "max": 32.07
+        },
+        "storefront": {
+          "n": 287961,
+          "p50": 15.31,
+          "p99": 24.92,
+          "p999": 28.65,
+          "max": 32.12
+        },
+        "tracker": {
+          "n": 52258,
+          "p50": 14.13,
+          "p99": 23.95,
+          "p999": 26.19,
+          "max": 28.51
+        }
+      },
+      "rate-6000": {
+        "pricing": {
+          "n": 575967,
+          "p50": 17.59,
+          "p99": 25.68,
+          "p999": 30.71,
+          "max": 36.91
+        },
+        "storefront": {
+          "n": 575967,
+          "p50": 17.42,
+          "p99": 25.68,
+          "p999": 30.71,
+          "max": 37.32
+        },
+        "tracker": {
+          "n": 124248,
+          "p50": 15.0,
+          "p99": 24.68,
+          "p999": 28.65,
+          "max": 35.5
+        }
+      },
+      "rate-9000": {
+        "pricing": {
+          "n": 863969,
+          "p50": 19.24,
+          "p99": 26.99,
+          "p999": 35.31,
+          "max": 42.79
+        },
+        "storefront": {
+          "n": 863969,
+          "p50": 19.24,
+          "p99": 27.26,
+          "p999": 35.31,
+          "max": 42.58
+        },
+        "tracker": {
+          "n": 196379,
+          "p50": 16.09,
+          "p99": 25.42,
+          "p999": 35.31,
+          "max": 42.04
+        }
+      },
+      "rate-12000": {
+        "pricing": {
+          "n": 1151962,
+          "p50": 31.33,
+          "p99": 46.65,
+          "p999": 58.07,
+          "max": 68.94
+        },
+        "storefront": {
+          "n": 1151962,
+          "p50": 31.33,
+          "p99": 47.12,
+          "p999": 56.36,
+          "max": 65.22
+        },
+        "tracker": {
+          "n": 268008,
+          "p50": 16.74,
+          "p99": 31.65,
+          "p999": 43.08,
+          "max": 51.97
+        }
+      },
+      "rate-15000": {
+        "pricing": {
+          "n": 302464,
+          "p50": 32.93,
+          "p99": 55.25,
+          "p999": 62.88,
+          "max": 65.99
+        },
+        "storefront": {
+          "n": 302464,
+          "p50": 32.93,
+          "p99": 157.06,
+          "p999": 231.52,
+          "max": 243.65
+        },
+        "tracker": {
+          "n": 67289,
+          "p50": 17.59,
+          "p99": 38.61,
+          "p999": 50.01,
+          "max": 55.39
+        }
+      }
+    },
+    "stopped_step": "rate-15000",
+    "step_seconds": {
+      "rate-3000": 120,
+      "rate-6000": 120,
+      "rate-9000": 120,
+      "rate-12000": 120,
+      "rate-15000": 26
+    },
+    "held_steps": [
+      "rate-3000",
+      "rate-6000",
+      "rate-9000",
+      "rate-12000"
+    ],
+    "aborted": "view-storefront-p1: 10 s p99 224.7 ms over 100 ms at second 502",
+    "changes": 3890505,
+    "checks": {
+      "every_change_acknowledged": true,
+      "every_view_matches_truth": true,
+      "none_missing_none_repeated": true,
+      "per_key_order_kept": true,
+      "every_restart_caught_up": true
+    },
+    "pass": true,
+    "app_cpu_max": {
+      "rate-3000": {
+        "view-storefront-p1": 22.01,
+        "view-tracker-p0": 13.0,
+        "writer-1": 9.0,
+        "writer-0": 9.0,
+        "view-pricing-p1": 22.98,
+        "view-storefront-p0": 23.01,
+        "view-pricing-p0": 23.01,
+        "writer-2": 9.0
+      },
+      "rate-6000": {
+        "view-storefront-p1": 42.0,
+        "view-tracker-p0": 24.0,
+        "writer-1": 10.0,
+        "writer-0": 10.0,
+        "view-pricing-p1": 43.01,
+        "view-storefront-p0": 43.01,
+        "view-pricing-p0": 43.02,
+        "writer-2": 9.0
+      },
+      "rate-9000": {
+        "view-storefront-p1": 63.0,
+        "view-tracker-p0": 34.0,
+        "writer-1": 10.0,
+        "writer-0": 11.0,
+        "view-pricing-p1": 62.03,
+        "view-storefront-p0": 63.0,
+        "view-pricing-p0": 62.02,
+        "writer-2": 10.0
+      },
+      "rate-12000": {
+        "view-storefront-p1": 81.98,
+        "view-tracker-p0": 45.99,
+        "writer-1": 11.01,
+        "writer-0": 11.01,
+        "view-pricing-p1": 80.01,
+        "view-storefront-p0": 81.95,
+        "view-pricing-p0": 83.96,
+        "writer-2": 10.01
+      },
+      "rate-15000": {
+        "view-storefront-p1": 108.02,
+        "view-tracker-p0": 51.0,
+        "writer-1": 13.0,
+        "writer-0": 12.01,
+        "view-pricing-p1": 101.0,
+        "view-storefront-p0": 101.04,
+        "view-pricing-p0": 101.99,
+        "writer-2": 11.0
+      }
+    },
+    "env": {
+      "cluster": "LaserData Cloud, cluster mode, 3 nodes",
+      "cluster_region": "us-central1.gcp",
+      "laser_sdk": "0.9.1",
+      "python": "3.12.3",
+      "client_host_cpu": "Architecture:                            x86_64",
+      "client_cores": 16,
+      "client_zone": "us-central1-a",
+      "client_machine": "n2-standard-16",
+      "test": "ramp",
+      "scale": 1,
+      "rate": 3000,
+      "spike_x": 5,
+      "spike_at": 300,
+      "spike_for": 120,
+      "schedule": "0:3000,120:6000,240:9000,360:12000,480:15000,600:20000,720:30000",
+      "restarts": "",
+      "restart_delay_s": 5,
+      "catalog_partitions": 2,
+      "order_partitions": 1,
+      "linger_ms": 20,
+      "max_batch": 100,
+      "max_wait_ms": 1000,
+      "min_count": 1,
+      "rebuild_rate": 50000,
+      "started": "2026-12-05T10:39:06Z",
+      "batches_per_s": 135.7,
+      "batches_per_s_peak": 169,
+      "mean_batch": [
+        68.59,
+        68.74,
+        31.87
+      ],
+      "t0_ns": 1796467163000000000
+    },
+    "schedule": [
+      [
+        0.0,
+        3000.0
+      ],
+      [
+        120.0,
+        6000.0
+      ],
+      [
+        240.0,
+        9000.0
+      ],
+      [
+        360.0,
+        12000.0
+      ],
+      [
+        480.0,
+        15000.0
+      ],
+      [
+        600.0,
+        20000.0
+      ],
+      [
+        720.0,
+        30000.0
+      ]
+    ],
+    "views": {
+      "pricing": {
+        "missing": 0,
+        "duplicates": 0,
+        "older": 0,
+        "gaps": 0,
+        "mismatched_keys": 0,
+        "keys_checked": 892933
+      },
+      "storefront": {
+        "missing": 0,
+        "duplicates": 0,
+        "older": 0,
+        "gaps": 0,
+        "mismatched_keys": 0,
+        "keys_checked": 892933
+      },
+      "tracker": {
+        "missing": 0,
+        "duplicates": 0,
+        "older": 0,
+        "gaps": 0,
+        "mismatched_keys": 0,
+        "keys_checked": 159116
+      }
+    },
+    "budget_ms": 100.0
+  },
+  "chart_run": "1",
+  "sources": {
+    "sale_1": "rep-1-sale",
+    "sale_2": "rep-2-sale",
+    "ramp": "rep-1-ramp"
+  }
+}

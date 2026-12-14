@@ -1,0 +1,16 @@
+{
+  "mode": "replay",
+  "read": 961055,
+  "kinds": {
+    "win": 942432,
+    "click": 18623
+  },
+  "duplicates": 0,
+  "out_of_range": 0,
+  "errors": {},
+  "rate_limit": 0.0,
+  "started_s": 600.9,
+  "history_records": 678606,
+  "catch_up_seconds": 50.5,
+  "history_records_per_s": 13433
+}

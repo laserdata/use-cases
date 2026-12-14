@@ -1,0 +1,5 @@
+jql,count
+"project = DBZ AND text ~ "outbox"",240
+"project = DBZ AND text ~ "outbox" AND text ~ "duplicate"",14
+"project = DBZ AND text ~ "outbox" AND (text ~ "lost" OR text ~ "missing")",38
+"project = DBZ AND text ~ "\"dual write\""",1

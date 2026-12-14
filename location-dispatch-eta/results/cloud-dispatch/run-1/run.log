@@ -1,0 +1,30 @@
+{
+  "cluster": "LaserData Cloud, cluster mode, 3 nodes", "cluster_region": "us-central1.gcp",
+  "laser_sdk": "0.9.1",
+  "python": "3.12.3",
+  "client_host_cpu": "Intel(R) Xeon(R) CPU @ 2.80GHz", "client_cores": 16,
+  "client_zone": "us-central1-a",
+  "client_machine": "n2-standard-16",
+  "test": "run", "scale": 1, "drivers": 50000, "rush_x": 2.5, "rush_at": 600, "rush_for": 300,
+  "restart_at": 1080, "restart_delay_s": 2, "replay_at": 1200,
+  "schedule": "0:50000,600:125000,900:50000", "duration_s": 1500, "partitions": 8, "gateways": 4,
+  "dispatchers": 8, "linger_ms": 40, "max_batch": 1000, "max_wait_ms": 1000,
+  "min_count": 1, "commit_ms": 1000, "rebuild_s": 30, "budget_ms": 500,
+  "drivers_x": 1, "replay_rate": 0,
+  "started": "2026-12-03T11:44:06Z"
+}
+created mobility/pings: 8 partitions, retention 6 h
+{"index": 2, "partitions": [2, 6], "drivers": 31250, "sent": 4874996, "acked": 4874996, "failed": [], "seconds": 1500.0, "backpressure_s": 0.0, "max_schedule_lag_s": 0.0, "send_ack_ms": {"p50": 1.61, "p99": 2.38, "p999": 3.35, "max": 218.86}, "batches": 70544, "batches_per_s": 47.0, "mean_batch": 69.11}
+{"index": 0, "partitions": [0, 4], "drivers": 31250, "sent": 4874998, "acked": 4874998, "failed": [], "seconds": 1500.0, "backpressure_s": 0.0, "max_schedule_lag_s": 0.0, "send_ack_ms": {"p50": 1.65, "p99": 2.52, "p999": 9.55, "max": 254.42}, "batches": 70304, "batches_per_s": 46.9, "mean_batch": 69.34}
+{"index": 1, "partitions": [1, 5], "drivers": 31250, "sent": 4874994, "acked": 4874994, "failed": [], "seconds": 1500.1, "backpressure_s": 0.0, "max_schedule_lag_s": 0.0, "send_ack_ms": {"p50": 1.54, "p99": 2.22, "p999": 2.88, "max": 211.7}, "batches": 70645, "batches_per_s": 47.1, "mean_batch": 69.01}
+{"index": 3, "partitions": [3, 7], "drivers": 31250, "sent": 4874994, "acked": 4874994, "failed": [], "seconds": 1500.1, "backpressure_s": 0.0, "max_schedule_lag_s": 0.0, "send_ack_ms": {"p50": 1.65, "p99": 2.4, "p999": 2.87, "max": 210.47}, "batches": 70468, "batches_per_s": 47.0, "mean_batch": 69.18}
+{"pings_sent": 19499982, "missing": 0, "duplicates": 0, "send_failed": 0, "drivers": 125000, "wrong_last_ping": 0, "wrong_position": 0, "batches_per_s": 188.0, "aborted": null, "checks": {"every_ping_acknowledged": true, "every_ping_applied_once": true, "per_driver_order_kept": true, "latest_position_matches_last_ping": true, "p99_within_budget": true, "restart_restored_every_driver": true, "replay_read_window_once": true}, "pass": true}
+  warmup         {'n': 599842, 'p50': 26.99, 'p99': 43.95, 'p999': 45.28, 'max': 213.41}
+  steady         {'n': 5400007, 'p50': 27.26, 'p99': 44.83, 'p999': 128.71, 'max': 256.92}
+  rush-hour      {'n': 7499760, 'p50': 36.02, 'p99': 83.08, 'p999': 163.43, 'max': 266.79}
+  after-rush     {'n': 1793234, 'p50': 28.08, 'p99': 75.21, 'p999': 99.37, 'max': 252.52}
+  after-restart  {'n': 1141408, 'p50': 27.26, 'p99': 44.83, 'p999': 79.05, 'max': 254.26}
+  during-replay  {'n': 3000137, 'p50': 27.53, 'p99': 46.19, 'p999': 69.45, 'max': 298.43}
+  restart {"killed_at_s": 1080.0, "processes_killed": 8, "down_seconds_max": 2.11, "rebuild_seconds_max": 4.51, "rebuild_pings": 272183, "drivers_online": 50000, "drivers_restored": 50000, "window_gaps": 0, "reread_after_restart": 6222, "backlog": {"n": 59372, "p50": 1579.84, "p99": 4627.23, "p999": 4767.44, "max": 4770.16}}
+  replay {"from_s": 600.0, "to_s": 900.0, "rate_limit": 0.0, "started_s": 1201.7, "seek_seconds": 0.04, "read": 7600000, "in_window": 7499760, "seconds": 26.8, "per_s": 283612, "missing": 0, "duplicates": 0}
+status 0

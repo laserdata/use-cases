@@ -1,0 +1,40 @@
+{
+  "nodes": 3,
+  "samples": 1794,
+  "t_start": 1796207435.544,
+  "t_end": 1796209226.77,
+  "cpu_max_pct": 40.5,
+  "cpu_median_pct": 5.0,
+  "under_replicated_max": 0,
+  "below_quorum_max": 0,
+  "restarts": 0,
+  "per_node": {
+    "1": {
+      "cpu_max_pct": 38.4,
+      "disk_growth_gib": 7.12,
+      "written_gib": 9.71,
+      "role_end": "follower"
+    },
+    "2": {
+      "cpu_max_pct": 35.3,
+      "disk_growth_gib": 7.11,
+      "written_gib": 9.71,
+      "role_end": "leader"
+    },
+    "3": {
+      "cpu_max_pct": 40.5,
+      "disk_growth_gib": 7.1,
+      "written_gib": 9.71,
+      "role_end": "follower"
+    }
+  },
+  "cpu_max_pct_in": {
+    "orders written": 40.5
+  },
+  "source": "results/cloud-large-3node/rep-1-outbox-chaos",
+  "faults": {
+    "relay crashed": 136,
+    "application crashed": 14,
+    "network to cluster dropped": 7
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "received_unique": 1197501,
+  "duplicates": 0,
+  "last_offset_per_partition": {
+    "0": 598799,
+    "1": 598700
+  }
+}

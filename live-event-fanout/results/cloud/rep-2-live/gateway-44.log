@@ -1,0 +1,12 @@
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <node-ip>:8090 took longer than 2s.
+Failed to connect to replica 0 at <node-ip>:8090: Cannot establish connection
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.

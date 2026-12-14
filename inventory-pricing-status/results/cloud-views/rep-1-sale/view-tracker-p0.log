@@ -1,0 +1,1 @@
+{'view': 'tracker', 'topic': 'orders', 'partition': 0, 'incarnation': 0, 'rebuild': None, 'final': True, 'writer': 2, 'restart_s': None, 'caught_up_s': None, 'rebuild_read_s': None, 'cursor_records': 0, 'seek_offset': None, 'history': 0, 'applied': 790572, 'older': 0, 'gaps': 0, 'unique': 790572, 'duplicates': 0, 'out_of_range': 0, 'errors': {}}

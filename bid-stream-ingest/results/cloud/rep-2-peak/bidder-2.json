@@ -1,0 +1,14 @@
+{
+  "bidder": 2,
+  "process": 0,
+  "requests": 1019999,
+  "bids": 612058,
+  "out_of_order": 0,
+  "errors": {},
+  "duplicates": 0,
+  "out_of_range": 0,
+  "reply_send_failed": {
+    "0": []
+  },
+  "reply_lanes": []
+}

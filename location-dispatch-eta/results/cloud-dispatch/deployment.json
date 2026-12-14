@@ -1,0 +1,15 @@
+{
+  "note": "The LaserData Cloud deployment every run in this folder used, as the LaserData Cloud console showed it when the deployment was created (2026-12-03 ~10:25Z). Deleted after the runs.",
+  "provider": "LaserData Cloud",
+  "tier": "Standard",
+  "cloud": "Google Cloud",
+  "region": "us-central1",
+  "nodes": 3,
+  "node_size": "Large",
+  "node_vcpu": 4,
+  "node_disk_gb": 100,
+  "replication": "every partition on all three nodes",
+  "server": "Laser Streams",
+  "server_version": "0.10.4",
+  "client_sdk": "Laser SDK for Python (laser-sdk on PyPI), version in each run's env.json"
+}

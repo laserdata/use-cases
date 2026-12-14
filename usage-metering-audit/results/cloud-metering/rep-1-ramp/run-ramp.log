@@ -1,0 +1,19 @@
+{
+  "cluster": "LaserData Cloud, cluster mode, 3 nodes", "cluster_region": "us-central1.gcp",
+  "laser_sdk": "0.9.1",
+  "python": "3.12.3",
+  "client_host_cpu": "Intel(R) Xeon(R) CPU @ 2.80GHz", "client_cores": 8, "client_memory_mib": 32088,
+  "client_zone": "us-central1-a",
+  "client_machine": "n2-standard-8",
+  "test": "ramp", "scale": 1, "rate": 2000, "run_seconds": 3600, "resend_rate": 0.02,
+  "meter_kills": 5, "emitter_kills": 1, "cuts": 2, "cut_seconds": 10,
+  "partitions": 12, "tenants": 1000, "delay_rates": "1000,2000,5000",
+  "started": "2026-12-02T09:49:10Z"
+}
+{'target': 2000, 'achieved': 2000, 'seconds': 120, 'errors': 0, 'send_p50_ms': 2.8, 'send_p99_ms': 6.8, 'send_max_ms': 251.2, 'healthy': True}
+{'target': 5000, 'achieved': 5000, 'seconds': 120, 'errors': 0, 'send_p50_ms': 2.7, 'send_p99_ms': 5.8, 'send_max_ms': 10.7, 'healthy': True}
+{'target': 10000, 'achieved': 10000, 'seconds': 120, 'errors': 0, 'send_p50_ms': 2.6, 'send_p99_ms': 3.2, 'send_max_ms': 337.9, 'healthy': True}
+{'target': 20000, 'achieved': 20000, 'seconds': 120, 'errors': 0, 'send_p50_ms': 2.4, 'send_p99_ms': 3.0, 'send_max_ms': 419.5, 'healthy': True}
+{'target': 40000, 'achieved': 39218, 'seconds': 120, 'errors': 0, 'send_p50_ms': 2.1, 'send_p99_ms': 2.7, 'send_max_ms': 546.2, 'healthy': True}
+last healthy rate: 40000
+status 0

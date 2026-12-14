@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="600" viewBox="0 0 900 300" role="img" aria-label="Setup: an Arm edge VM with devices, an open-source Apache Iggy 0.10.0 server and a forwarder on the Laser SDK, connected over the uplink to a three-node LaserData Cloud cluster">
+<rect width="900" height="300" fill="#0A1722"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#E6EBF3"/></marker></defs>
+<rect x="24" y="30" width="500" height="240" rx="10" fill="#0F2030" stroke="#24344A" stroke-width="1.5"/>
+<text x="40.0" y="54.0" text-anchor="start" style="font:500 13px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#93A0B6">Edge site: Google Cloud Arm VM (t2a-standard-2, 2 vCPU)</text>
+<rect x="44" y="120" width="140" height="80" rx="10" fill="#0F2030" stroke="#52EAFD" stroke-width="1.5"/>
+<text x="114.0" y="152.0" text-anchor="middle" style="font:600 13px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">Devices</text>
+<text x="114.0" y="174.0" text-anchor="middle" style="font:400 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#93A0B6">4,000 records/s</text>
+<path d="M186 160 L202 160" stroke="#E6EBF3" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="204" y="120" width="140" height="80" rx="10" fill="#0F2030" stroke="#8CC63F" stroke-width="1.5"/>
+<text x="274.0" y="152.0" text-anchor="middle" style="font:600 13px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">Apache Iggy 0.10.0</text>
+<text x="274.0" y="174.0" text-anchor="middle" style="font:400 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#93A0B6">open source, on disk</text>
+<path d="M346 160 L362 160" stroke="#E6EBF3" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="364" y="120" width="140" height="80" rx="10" fill="#0F2030" stroke="#52EAFD" stroke-width="1.5"/>
+<text x="434.0" y="152.0" text-anchor="middle" style="font:600 13px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">Forwarder</text>
+<text x="434.0" y="174.0" text-anchor="middle" style="font:400 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#93A0B6">Laser SDK 0.9.1</text>
+<path d="M506 160 L640 160" stroke="#F6B94A" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<text x="573.0" y="146.0" text-anchor="middle" style="font:500 12px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#F6B94A">uplink</text>
+<text x="573.0" y="184.0" text-anchor="middle" style="font:400 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#F6B94A">cut for 10 or 30 min</text>
+<rect x="646" y="30" width="230" height="240" rx="10" fill="#0F2030" stroke="#24344A" stroke-width="1.5"/>
+<text x="662.0" y="54.0" text-anchor="start" style="font:500 13px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#93A0B6">LaserData Cloud, us-central1</text>
+<rect x="668" y="76" width="186" height="50" rx="10" fill="#0F2030" stroke="#8CC63F" stroke-width="1.5"/>
+<text x="761.0" y="106.0" text-anchor="middle" style="font:600 12px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">Large node 1</text>
+<rect x="668" y="138" width="186" height="50" rx="10" fill="#0F2030" stroke="#8CC63F" stroke-width="1.5"/>
+<text x="761.0" y="168.0" text-anchor="middle" style="font:600 12px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">Large node 2</text>
+<rect x="668" y="200" width="186" height="50" rx="10" fill="#0F2030" stroke="#8CC63F" stroke-width="1.5"/>
+<text x="761.0" y="230.0" text-anchor="middle" style="font:600 12px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">Large node 3</text>
+</svg>

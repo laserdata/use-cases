@@ -1,0 +1,38 @@
+{
+  "nodes": 3,
+  "samples": 1401,
+  "t_start": 1796297464.659,
+  "t_end": 1796298863.592,
+  "cpu_max_pct": 19.3,
+  "cpu_median_pct": 7.0,
+  "under_replicated_max": 0,
+  "below_quorum_max": 0,
+  "restarts": 0,
+  "per_node": {
+    "1": {
+      "cpu_max_pct": 11.0,
+      "disk_growth_gib": 0.0,
+      "written_gib": 2.47,
+      "role_end": "follower"
+    },
+    "2": {
+      "cpu_max_pct": 11.0,
+      "disk_growth_gib": 0.0,
+      "written_gib": 2.47,
+      "role_end": "leader"
+    },
+    "3": {
+      "cpu_max_pct": 19.3,
+      "disk_growth_gib": 0.0,
+      "written_gib": 2.47,
+      "role_end": "follower"
+    }
+  },
+  "cpu_max_pct_in": {
+    "3x campaign burst": 10.1
+  },
+  "source": "results/cloud/rep-3-full",
+  "faults": {
+    "trigger service killed": 2
+  }
+}

@@ -1,0 +1,644 @@
+{
+  "live": [
+    {
+      "pass": true,
+      "checks": {
+        "none_missing": true,
+        "none_repeated_after_catch_up": true,
+        "match_versions_in_order": true,
+        "readers_started_at_first_update": true,
+        "no_send_errors": true,
+        "not_aborted": true
+      },
+      "updates": 312000,
+      "readers": 200,
+      "deliveries": 62400000,
+      "deliveries_expected": 62400000,
+      "counts": {
+        "delivered": 62400000,
+        "reread": 2068,
+        "unexpected_repeat": 0,
+        "missing": 0,
+        "version_out_of_order": 0,
+        "errors": 0,
+        "rebuilds": 0
+      },
+      "repeats_received_after_resume": 2068,
+      "read_error_events": 0,
+      "reader_rebuilt_events": 0,
+      "read_errors_before_feed": 0,
+      "phases": {
+        "warmup": {
+          "n": 1800000,
+          "p50": 7.63,
+          "p90": 12.17,
+          "p99": 32.93,
+          "p999": 191.64,
+          "max": 310.34
+        },
+        "steady": {
+          "n": 16200000,
+          "p50": 7.48,
+          "p90": 11.7,
+          "p99": 17.77,
+          "p999": 56.36,
+          "max": 418.25
+        },
+        "goal": {
+          "n": 1500000,
+          "p50": 12.42,
+          "p90": 17.42,
+          "p99": 26.19,
+          "p999": 45.28,
+          "max": 230.76
+        },
+        "after-goal": {
+          "n": 8698696,
+          "p50": 7.4,
+          "p90": 11.36,
+          "p99": 14.71,
+          "p999": 25.68,
+          "max": 673.23
+        },
+        "reconnect": {
+          "n": 1774100,
+          "p50": 7.7,
+          "p90": 11.7,
+          "p99": 37.11,
+          "p999": 1333.98,
+          "max": 2808.35
+        },
+        "steady-2": {
+          "n": 7200000,
+          "p50": 7.55,
+          "p90": 11.36,
+          "p99": 14.42,
+          "p999": 24.19,
+          "max": 233.72
+        },
+        "final": {
+          "n": 9000000,
+          "p50": 12.54,
+          "p90": 17.59,
+          "p99": 26.19,
+          "p999": 51.02,
+          "max": 280.64
+        },
+        "after-final": {
+          "n": 16200000,
+          "p50": 7.55,
+          "p90": 11.58,
+          "p99": 14.71,
+          "p999": 24.43,
+          "max": 256.3
+        }
+      },
+      "all_live": {
+        "n": 62372796,
+        "p50": 8.18,
+        "p90": 13.18,
+        "p99": 19.43,
+        "p999": 58.65,
+        "max": 2808.35
+      },
+      "catchup": {
+        "n": 23654,
+        "p50": 3202.07,
+        "p90": 4230.86,
+        "p99": 4815.11,
+        "p999": 5214.08,
+        "max": 5335.75
+      },
+      "producer": {
+        "batches": 158352,
+        "batches_per_s": 88.0,
+        "send_p50_ms": 4.71,
+        "send_p99_ms": 6.16,
+        "send_max_ms": 475.31,
+        "max_behind_schedule_s": 0.872,
+        "partitions": 2,
+        "matches": 200,
+        "tick_ms": 20.0,
+        "seconds": 1800.0
+      },
+      "readers_reconnected": 68,
+      "back_on_live_s_max": 2.728,
+      "wave": {
+        "reconnected": {
+          "readers": 68,
+          "first_10s_max_ms": 2808.35,
+          "first_10s_p999_ms": 2496.87,
+          "minute_p99_ms": 827.41,
+          "minute_p999_ms": 1908.62
+        },
+        "others": {
+          "readers": 132,
+          "first_10s_max_ms": 716.89,
+          "first_10s_p999_ms": 503.1,
+          "minute_p99_ms": 17.95,
+          "minute_p999_ms": 35.31
+        }
+      },
+      "peak_deliveries_per_s": 151327,
+      "client_cpu_pct_of_vm_by_phase": {
+        "warmup": 18.9,
+        "steady": 19.3,
+        "goal": 57.3,
+        "after-goal": 44.2,
+        "reconnect": 32.3,
+        "steady-2": 18.5,
+        "final": 57.2,
+        "after-final": 44.0
+      },
+      "env": {
+        "cluster": "LaserData Cloud, cluster mode, 3 nodes",
+        "cluster_region": "us-central1.gcp",
+        "laser_sdk": "0.9.1",
+        "python": "3.12.3",
+        "client_host_cpu": "Architecture:                            x86_64",
+        "client_cores": 64,
+        "client_zone": "us-central1-a",
+        "client_machine": "n2-standard-64",
+        "test": "live",
+        "scale": 1,
+        "rate": 150,
+        "gateways": 50,
+        "readers_per_gateway": 4,
+        "readers": 200,
+        "ramp_readers": "0:24,120:48,240:100,360:200",
+        "ramp_rates": "480:1000,600:2500,720:5000",
+        "goal_x": 5,
+        "goal_at": 600,
+        "goal_for": 10,
+        "final_x": 5,
+        "final_at": 1200,
+        "final_for": 60,
+        "wave_at": 900,
+        "wave_down_s": 2,
+        "wave_every": 3,
+        "schedule": "0:150,600:750,610:150,1200:750,1260:150",
+        "phases": "0:warmup,60:steady,600:goal,610:after-goal,900:reconnect,960:steady-2,1200:final,1260:after-final",
+        "duration_s": 1800,
+        "partitions": 2,
+        "matches": 200,
+        "linger_ms": 20,
+        "record_bytes": 256,
+        "batches_per_s_planned": 100,
+        "sdk_runtime_threads_per_process": 2,
+        "read_mode": "direct",
+        "commit_ms": 2000,
+        "max_wait_ms": 1000,
+        "retention_ms": 21600000,
+        "started": "2026-12-03T11:17:30Z"
+      }
+    },
+    {
+      "pass": true,
+      "checks": {
+        "none_missing": true,
+        "none_repeated_after_catch_up": true,
+        "match_versions_in_order": true,
+        "readers_started_at_first_update": true,
+        "no_send_errors": true,
+        "not_aborted": true
+      },
+      "updates": 312000,
+      "readers": 200,
+      "deliveries": 62400000,
+      "deliveries_expected": 62400000,
+      "counts": {
+        "delivered": 62400000,
+        "reread": 7091,
+        "unexpected_repeat": 0,
+        "missing": 0,
+        "version_out_of_order": 0,
+        "errors": 3,
+        "rebuilds": 6
+      },
+      "repeats_received_after_resume": 7091,
+      "read_error_events": 3,
+      "reader_rebuilt_events": 6,
+      "read_errors_before_feed": 3,
+      "phases": {
+        "warmup": {
+          "n": 1800000,
+          "p50": 6.31,
+          "p90": 13.05,
+          "p99": 30.41,
+          "p999": 117.69,
+          "max": 245.85
+        },
+        "steady": {
+          "n": 16200000,
+          "p50": 6.19,
+          "p90": 12.54,
+          "p99": 17.77,
+          "p999": 41.81,
+          "max": 673.74
+        },
+        "goal": {
+          "n": 1500000,
+          "p50": 11.93,
+          "p90": 17.42,
+          "p99": 24.68,
+          "p999": 36.02,
+          "max": 48.0
+        },
+        "after-goal": {
+          "n": 8697043,
+          "p50": 6.25,
+          "p90": 12.8,
+          "p99": 16.41,
+          "p999": 25.93,
+          "max": 246.94
+        },
+        "reconnect": {
+          "n": 1777080,
+          "p50": 6.38,
+          "p90": 12.92,
+          "p99": 31.65,
+          "p999": 1294.75,
+          "max": 2898.5
+        },
+        "steady-2": {
+          "n": 7200000,
+          "p50": 6.25,
+          "p90": 12.54,
+          "p99": 15.46,
+          "p999": 20.84,
+          "max": 232.66
+        },
+        "final": {
+          "n": 9000000,
+          "p50": 12.17,
+          "p90": 17.77,
+          "p99": 25.68,
+          "p999": 39.78,
+          "max": 271.66
+        },
+        "after-final": {
+          "n": 16200000,
+          "p50": 6.19,
+          "p90": 12.8,
+          "p99": 15.61,
+          "p999": 21.04,
+          "max": 236.4
+        }
+      },
+      "all_live": {
+        "n": 62374123,
+        "p50": 6.64,
+        "p90": 13.72,
+        "p99": 19.82,
+        "p999": 39.0,
+        "max": 2898.5
+      },
+      "catchup": {
+        "n": 24104,
+        "p50": 3107.89,
+        "p90": 4188.97,
+        "p99": 4911.9,
+        "p999": 5214.08,
+        "max": 5327.43
+      },
+      "producer": {
+        "batches": 158352,
+        "batches_per_s": 88.0,
+        "send_p50_ms": 4.22,
+        "send_p99_ms": 8.63,
+        "send_max_ms": 800.61,
+        "max_behind_schedule_s": 0.846,
+        "partitions": 2,
+        "matches": 200,
+        "tick_ms": 20.0,
+        "seconds": 1800.0
+      },
+      "readers_reconnected": 68,
+      "back_on_live_s_max": 2.877,
+      "wave": {
+        "reconnected": {
+          "readers": 68,
+          "first_10s_max_ms": 2898.5,
+          "first_10s_p999_ms": 2447.67,
+          "minute_p99_ms": 712.69,
+          "minute_p999_ms": 1762.58
+        },
+        "others": {
+          "readers": 132,
+          "first_10s_max_ms": 868.6,
+          "first_10s_p999_ms": 852.49,
+          "minute_p99_ms": 19.05,
+          "minute_p999_ms": 38.23
+        }
+      },
+      "peak_deliveries_per_s": 150691,
+      "client_cpu_pct_of_vm_by_phase": {
+        "warmup": 18.8,
+        "steady": 18.7,
+        "goal": 57.4,
+        "after-goal": 18.8,
+        "reconnect": 31.0,
+        "steady-2": 18.1,
+        "final": 57.9,
+        "after-final": 18.7
+      },
+      "env": {
+        "cluster": "LaserData Cloud, cluster mode, 3 nodes",
+        "cluster_region": "us-central1.gcp",
+        "laser_sdk": "0.9.1",
+        "python": "3.12.3",
+        "client_host_cpu": "Architecture:                            x86_64",
+        "client_cores": 64,
+        "client_zone": "us-central1-a",
+        "client_machine": "n2-standard-64",
+        "test": "live",
+        "scale": 1,
+        "rate": 150,
+        "gateways": 50,
+        "readers_per_gateway": 4,
+        "readers": 200,
+        "ramp_readers": "0:24,120:48,240:100,360:200",
+        "ramp_rates": "480:1000,600:2500,720:5000",
+        "goal_x": 5,
+        "goal_at": 600,
+        "goal_for": 10,
+        "final_x": 5,
+        "final_at": 1200,
+        "final_for": 60,
+        "wave_at": 900,
+        "wave_down_s": 2,
+        "wave_every": 3,
+        "schedule": "0:150,600:750,610:150,1200:750,1260:150",
+        "phases": "0:warmup,60:steady,600:goal,610:after-goal,900:reconnect,960:steady-2,1200:final,1260:after-final",
+        "duration_s": 1800,
+        "partitions": 2,
+        "matches": 200,
+        "linger_ms": 20,
+        "record_bytes": 256,
+        "batches_per_s_planned": 100,
+        "sdk_runtime_threads_per_process": 2,
+        "read_mode": "direct",
+        "commit_ms": 2000,
+        "max_wait_ms": 1000,
+        "retention_ms": 21600000,
+        "started": "2026-12-03T11:48:57Z"
+      }
+    }
+  ],
+  "claims": {
+    "all_pass": true,
+    "phase_worst": {
+      "steady-2": {
+        "p50": 7.55,
+        "p90": 12.54,
+        "p99": 15.46,
+        "p999": 24.19,
+        "max": 233.72
+      },
+      "steady": {
+        "p50": 7.48,
+        "p90": 12.54,
+        "p99": 17.77,
+        "p999": 56.36,
+        "max": 673.74
+      },
+      "after-goal": {
+        "p50": 7.4,
+        "p90": 12.8,
+        "p99": 16.41,
+        "p999": 25.93,
+        "max": 673.23
+      },
+      "after-final": {
+        "p50": 7.55,
+        "p90": 12.8,
+        "p99": 15.61,
+        "p999": 24.43,
+        "max": 256.3
+      },
+      "reconnect": {
+        "p50": 7.7,
+        "p90": 12.92,
+        "p99": 37.11,
+        "p999": 1333.98,
+        "max": 2898.5
+      },
+      "goal": {
+        "p50": 12.42,
+        "p90": 17.42,
+        "p99": 26.19,
+        "p999": 45.28,
+        "max": 230.76
+      },
+      "final": {
+        "p50": 12.54,
+        "p90": 17.77,
+        "p99": 26.19,
+        "p999": 51.02,
+        "max": 280.64
+      },
+      "warmup": {
+        "p50": 7.63,
+        "p90": 13.05,
+        "p99": 32.93,
+        "p999": 191.64,
+        "max": 310.34
+      }
+    },
+    "phases_client_bound": [],
+    "client_cpu_pct_of_vm_max": 57.9,
+    "p99_max_all_phases": 37.11,
+    "p99_max_claimed": 26.19,
+    "p99_max_spikes": 26.19,
+    "p50_max_steady": 7.55,
+    "p999_max_all_phases": 1333.98,
+    "p999_max_claimed": 56.36,
+    "p999_max_spikes": 51.02,
+    "repeats_received_after_resume": [
+      2068,
+      7091
+    ],
+    "catchup_updates": [
+      23654,
+      24104
+    ],
+    "wave_others_max_ms": 868.6,
+    "wave_others_minute_p99_ms": 19.05,
+    "wave_reconnected_minute_p99_ms": 827.41,
+    "producer_send_max_ms": 800.61,
+    "read_errors_before_feed": [
+      0,
+      3
+    ],
+    "reader_rebuilds": [
+      0,
+      6
+    ],
+    "back_on_live_s_max": 2.877,
+    "deliveries_total": 124800000,
+    "missing_total": 0,
+    "repeats_after_catch_up_total": 0,
+    "version_out_of_order_total": 0
+  },
+  "ramp": {
+    "phases": {
+      "join": {
+        "n": 511098,
+        "p50": 7.78,
+        "p90": 17.08,
+        "p99": 43.51,
+        "p999": 811.11,
+        "max": 1670.33
+      },
+      "readers-100": {
+        "n": 1637592,
+        "p50": 5.49,
+        "p90": 8.68,
+        "p99": 10.91,
+        "p999": 28.08,
+        "max": 739.35
+      },
+      "readers-200": {
+        "n": 3280500,
+        "p50": 7.86,
+        "p90": 12.3,
+        "p99": 17.42,
+        "p999": 97.42,
+        "max": 1380.27
+      },
+      "rate-300": {
+        "n": 7200000,
+        "p50": 9.31,
+        "p90": 13.05,
+        "p99": 23.02,
+        "p999": 68.77,
+        "max": 265.49
+      },
+      "rate-750": {
+        "n": 18000000,
+        "p50": 12.54,
+        "p90": 17.59,
+        "p99": 28.36,
+        "p999": 54.7,
+        "max": 238.06
+      },
+      "rate-1500": {
+        "n": 1476000,
+        "p50": 94.55,
+        "p90": 211.69,
+        "p99": 327.97,
+        "p999": 392.3,
+        "max": 449.32
+      },
+      "readers-48": {
+        "n": 788400,
+        "p50": 4.2,
+        "p90": 6.7,
+        "p99": 7.55,
+        "p999": 9.68,
+        "max": 216.9
+      },
+      "readers-24": {
+        "n": 432000,
+        "p50": 3.48,
+        "p90": 5.6,
+        "p99": 6.44,
+        "p999": 9.31,
+        "max": 212.39
+      }
+    },
+    "abort": "gateway 7: p99 over 100 ms for 5 s in a row",
+    "pass": true,
+    "steps": [
+      "readers-24",
+      "readers-48",
+      "readers-100",
+      "readers-200",
+      "rate-300",
+      "rate-750",
+      "rate-1500"
+    ],
+    "client_bound_steps": [
+      "rate-1500"
+    ],
+    "cpu": {
+      "join": 0,
+      "readers-100": 8.3,
+      "readers-200": 28.7,
+      "rate-300": 29.9,
+      "rate-750": 57.8,
+      "rate-1500": 85.2,
+      "readers-48": 3.4,
+      "readers-24": 1.5
+    },
+    "counts": {
+      "delivered": 33326045,
+      "reread": 0,
+      "unexpected_repeat": 0,
+      "missing": 0,
+      "version_out_of_order": 0,
+      "errors": 0,
+      "rebuilds": 0
+    },
+    "deliveries": 33326045,
+    "last_step_ran_s": 4.9,
+    "server_cpu_max_pct": 96.2,
+    "server_cpu_max_pct_by_rate_step": {
+      "300/s": 71.6,
+      "750/s": 73.8,
+      "1,500/s": 69.7
+    }
+  },
+  "earlier_uncounted": [
+    {
+      "folder": "results/cloud-before-harness-fix/rep-1-live",
+      "pass": false,
+      "checks": {
+        "none_missing": false,
+        "none_repeated_after_catch_up": true,
+        "match_versions_in_order": false,
+        "readers_started_at_first_update": true,
+        "no_send_errors": true,
+        "not_aborted": true
+      },
+      "counts": {
+        "delivered": 21299871,
+        "reread": 25747,
+        "unexpected_repeat": 0,
+        "missing": 129,
+        "version_out_of_order": 114,
+        "errors": 0,
+        "rebuilds": 0
+      },
+      "rate": 500,
+      "spike_rate": 5000,
+      "minutes": 3,
+      "client_cpu_pct_of_vm_max": null
+    },
+    {
+      "folder": "results/cloud-before-harness-fix/rep-2-live",
+      "pass": false,
+      "checks": {
+        "none_missing": false,
+        "none_repeated_after_catch_up": true,
+        "match_versions_in_order": false,
+        "readers_started_at_first_update": true,
+        "no_send_errors": true,
+        "not_aborted": true
+      },
+      "counts": {
+        "delivered": 21299950,
+        "reread": 3371,
+        "unexpected_repeat": 0,
+        "missing": 50,
+        "version_out_of_order": 49,
+        "errors": 0,
+        "rebuilds": 0
+      },
+      "rate": 500,
+      "spike_rate": 5000,
+      "minutes": 3,
+      "client_cpu_pct_of_vm_max": 85.6
+    }
+  ]
+}

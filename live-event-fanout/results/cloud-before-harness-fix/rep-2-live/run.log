@@ -1,0 +1,143 @@
+{
+  "cluster": "LaserData Cloud, cluster mode, 3 nodes", "cluster_region": "us-central1.gcp",
+  "laser_sdk": "0.9.1",
+  "python": "3.12.3",
+  "client_host_cpu": "Architecture:                            x86_64", "client_cores": 64,
+  "client_zone": "us-central1-a",
+  "client_machine": "n2-standard-64",
+  "test": "live", "scale": 0.1, "rate": 500, "gateways": 50, "readers_per_gateway": 4,
+  "readers": 200, "ramp_readers": "0:24,120:48,240:100,360:200", "ramp_rates": "480:1000,600:2500,720:5000",
+  "goal_x": 10, "goal_at": 600, "goal_for": 10, "final_x": 5, "final_at": 1200, "final_for": 60,
+  "wave_at": 900, "wave_down_s": 2, "wave_every": 3,
+  "schedule": "0:500,600:5000,610:500,1200:2500,1260:500", "phases": "0:warmup,60:steady,600:goal,610:after-goal,900:reconnect,960:steady-2,1200:final,1260:after-final", "duration_s": 1800,
+  "partitions": 2, "matches": 200, "linger_ms": 20, "record_bytes": 256,
+  "batches_per_s_planned": 100,
+  "sdk_runtime_threads_per_process": 2, "read_mode": "direct", "commit_ms": 2000, "max_wait_ms": 1000, "retention_ms": 21600000,
+  "started": "2026-12-03T10:45:01Z"
+}
+{
+ "test": "live",
+ "pass": false,
+ "checks": {
+  "none_missing": false,
+  "none_repeated_after_catch_up": true,
+  "match_versions_in_order": false,
+  "readers_started_at_first_update": true,
+  "no_send_errors": true,
+  "not_aborted": true
+ },
+ "updates": 106500,
+ "readers": 200,
+ "deliveries_expected": 21300000,
+ "deliveries": 21299950,
+ "counts": {
+  "delivered": 21299950,
+  "reread": 3371,
+  "unexpected_repeat": 0,
+  "missing": 50,
+  "version_out_of_order": 49,
+  "errors": 0,
+  "rebuilds": 0
+ },
+ "unfinished_readers": [],
+ "not_from_first": [],
+ "producer": {
+  "batches": 17983,
+  "batches_per_s": 99.9,
+  "send_p50_ms": 4.76,
+  "send_p99_ms": 10.59,
+  "send_max_ms": 602.36,
+  "max_behind_schedule_s": 1.085,
+  "partitions": 2,
+  "matches": 200,
+  "tick_ms": 20.0,
+  "seconds": 180.0
+ },
+ "latency_ms": {
+  "all_live": {
+   "n": 21224032,
+   "p50": 11.7,
+   "p90": 1244.23,
+   "p99": 2841.67,
+   "p999": 3467.38,
+   "max": 3950.61
+  },
+  "phases": {
+   "warmup": {
+    "n": 600000,
+    "p50": 10.28,
+    "p90": 14.28,
+    "p99": 52.57,
+    "p999": 90.86,
+    "max": 235.44
+   },
+   "steady": {
+    "n": 5400000,
+    "p50": 10.28,
+    "p90": 14.28,
+    "p99": 25.68,
+    "p999": 57.49,
+    "max": 292.63
+   },
+   "goal": {
+    "n": 1000000,
+    "p50": 960.6,
+    "p90": 1693.8,
+    "p99": 2108.3,
+    "p999": 2260.38,
+    "max": 2460.73
+   },
+   "after-goal": {
+    "n": 2900000,
+    "p50": 10.8,
+    "p90": 19.43,
+    "p99": 1677.03,
+    "p999": 2108.3,
+    "max": 2450.81
+   },
+   "reconnect": {
+    "n": 518032,
+    "p50": 11.7,
+    "p90": 544.79,
+    "p99": 1798.0,
+    "p999": 3046.66,
+    "max": 3489.67
+   },
+   "steady-2": {
+    "n": 2406000,
+    "p50": 10.28,
+    "p90": 14.13,
+    "p99": 22.34,
+    "p999": 231.52,
+    "max": 582.05
+   },
+   "final": {
+    "n": 3000000,
+    "p50": 1244.23,
+    "p90": 2521.84,
+    "p99": 3433.05,
+    "p999": 3754.67,
+    "max": 3950.61
+   },
+   "after-final": {
+    "n": 5400000,
+    "p50": 10.59,
+    "p90": 15.46,
+    "p99": 2375.69,
+    "p999": 3365.4,
+    "max": 3936.33
+   }
+  },
+  "catchup": {
+   "n": 75918,
+   "p50": 3433.05,
+   "p90": 4359.06,
+   "p99": 4911.9,
+   "p999": 5214.08,
+   "max": 5264.62
+  }
+ },
+ "abort": null,
+ "reconnect_max_s": 3.464
+}
+status 1

@@ -1,0 +1,14 @@
+{"t": 1796216977.9505877, "test": "fraud", "event": "setup", "stream": "fraud-features", "partitions": 4, "retention_ms": 604800000.0}
+{"t": 1796216978.031179, "test": "fraud", "event": "decisions_start", "index": 2, "partitions": [2]}
+{"t": 1796216978.031243, "test": "fraud", "event": "decisions_start", "index": 1, "partitions": [1]}
+{"t": 1796216978.0312457, "test": "fraud", "event": "decisions_start", "index": 0, "partitions": [0]}
+{"t": 1796216978.0315764, "test": "fraud", "event": "features_start", "index": 1, "partitions": [1]}
+{"t": 1796216978.0316193, "test": "fraud", "event": "features_start", "index": 2, "partitions": [2]}
+{"t": 1796216978.0316834, "test": "fraud", "event": "features_start", "index": 0, "partitions": [0]}
+{"t": 1796216978.0320094, "test": "fraud", "event": "decisions_start", "index": 3, "partitions": [3]}
+{"t": 1796216978.0324788, "test": "fraud", "event": "features_start", "index": 3, "partitions": [3]}
+{"t": 1796216992.013217, "test": "fraud", "event": "producer_start", "index": 0, "partitions": [0]}
+{"t": 1796216992.0136538, "test": "fraud", "event": "producer_start", "index": 1, "partitions": [1]}
+{"t": 1796216992.0140288, "test": "fraud", "event": "producer_start", "index": 2, "partitions": [2]}
+{"t": 1796216992.0144734, "test": "fraud", "event": "producer_start", "index": 3, "partitions": [3]}
+{"t": 1796217413.0470998, "test": "fraud", "event": "phase", "phase": "replay"}

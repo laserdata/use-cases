@@ -1,0 +1,2285 @@
+{
+ "method": "Hand classification of the 378 noise-filtered GitHub title matches (github_issue_urls_v2.json\nafter filter_v2.py's NOISE pattern). Every title was read by hand on 2026-12-03 and given one class:\n\n  P  a producer re-send or retry stores a record twice, or the producer-side dedup that should stop it fails\n  C  a consumer receives or processes records again after a restart, rebalance, resume, ack or redelivery\n  D  duplicate records reported with no cause named in the title (delivery or storage)\n  R  reading past records back: seek, offset-by-timestamp lookup, rewind, replay of data (bugs and missing support)\n  X  not about the problem: internal duplication (configs, classes, routes, metrics, logs), idempotent APIs,\n     idempotent-producer bugs that are not about duplicates (hangs, epochs, latency), redelivery counters and\n     backoff, internal log replay, seek-to-end, message loss, backport copies of an issue already counted\n\nIssues are deduplicated by URL (a URL matched by several queries counts once); backports of the same\nissue (e.g. \"[v23.1.x] ...\") are classed X so the original is counted once.\nOutput: github_classified_v3.json (counts + the classified list, ids/URLs/titles only).",
+ "title_matches_deduped": 442,
+ "after_noise_filter": 378,
+ "counts": {
+  "P": 19,
+  "C": 40,
+  "D": 25,
+  "R": 93,
+  "X": 201
+ },
+ "on_topic": 177,
+ "duplicates_on_topic": 84,
+ "replay_on_topic": 93,
+ "issues": [
+  {
+   "i": 0,
+   "url": "https://github.com/confluentinc/librdkafka/issues/4953",
+   "title": "Sporadic message duplication during leader transition with idempotent producer",
+   "class": "P"
+  },
+  {
+   "i": 1,
+   "url": "https://github.com/confluentinc/librdkafka/issues/5573",
+   "title": "Duplicate FETCH_STOP can be enqueued for the same toppar during assignment removal",
+   "class": "X"
+  },
+  {
+   "i": 2,
+   "url": "https://github.com/confluentinc/librdkafka/issues/4637",
+   "title": "Duplicate messages could be received when resuming partitions that weren't paused",
+   "class": "C"
+  },
+  {
+   "i": 3,
+   "url": "https://github.com/confluentinc/librdkafka/issues/3549",
+   "title": "Chances of getting duplicate messages",
+   "class": "D"
+  },
+  {
+   "i": 4,
+   "url": "https://github.com/confluentinc/librdkafka/issues/2593",
+   "title": "duplicate message consumption when resuming active partition",
+   "class": "C"
+  },
+  {
+   "i": 5,
+   "url": "https://github.com/confluentinc/librdkafka/issues/2755",
+   "title": "Statistics - Event Hubs - Duplicate partition keys under a single topic",
+   "class": "X"
+  },
+  {
+   "i": 6,
+   "url": "https://github.com/confluentinc/librdkafka/issues/3311",
+   "title": "Duplicate message from RDKafka",
+   "class": "D"
+  },
+  {
+   "i": 7,
+   "url": "https://github.com/confluentinc/librdkafka/issues/2857",
+   "title": "How to solve data duplication",
+   "class": "D"
+  },
+  {
+   "i": 8,
+   "url": "https://github.com/confluentinc/librdkafka/issues/1247",
+   "title": "Producing duplicated data after increasing partition numbers",
+   "class": "P"
+  },
+  {
+   "i": 9,
+   "url": "https://github.com/confluentinc/librdkafka/issues/2096",
+   "title": "Consuming same message twice",
+   "class": "C"
+  },
+  {
+   "i": 10,
+   "url": "https://github.com/confluentinc/librdkafka/issues/1811",
+   "title": "Consumer reads last committed message twice upon restart",
+   "class": "C"
+  },
+  {
+   "i": 11,
+   "url": "https://github.com/confluentinc/librdkafka/issues/575",
+   "title": "Change offset with rd_kafka_consume_start cause reading twice some messages",
+   "class": "C"
+  },
+  {
+   "i": 12,
+   "url": "https://github.com/confluentinc/librdkafka/issues/3720",
+   "title": "Idempotent producer does not check for epoch exhaustion",
+   "class": "X"
+  },
+  {
+   "i": 13,
+   "url": "https://github.com/confluentinc/librdkafka/issues/5617",
+   "title": "Idempotent producer: broker thread spins with zero-timeout polls while a partition is at the in-flight cap (next_wakeup lowered to now before the cap is applied)",
+   "class": "X"
+  },
+  {
+   "i": 14,
+   "url": "https://github.com/confluentinc/librdkafka/issues/4736",
+   "title": "Idempotent producer bug: \"Local: Inconsistent state: Unable to reconstruct MessageSet\"",
+   "class": "X"
+  },
+  {
+   "i": 15,
+   "url": "https://github.com/confluentinc/librdkafka/issues/3584",
+   "title": "Fatal error \"out of order sequence number\" makes idempotent producer not functional anymore",
+   "class": "X"
+  },
+  {
+   "i": 16,
+   "url": "https://github.com/confluentinc/librdkafka/issues/2500",
+   "title": "While an idempotent producer sent a message successfully after retrying, the delivery callback failed to get a valid `rkm_tstype`",
+   "class": "X"
+  },
+  {
+   "i": 17,
+   "url": "https://github.com/confluentinc/librdkafka/issues/2978",
+   "title": "messages from idempotent producer getting delayed",
+   "class": "X"
+  },
+  {
+   "i": 18,
+   "url": "https://github.com/confluentinc/librdkafka/issues/1517",
+   "title": "Is enable.idempotent=true supported?",
+   "class": "X"
+  },
+  {
+   "i": 19,
+   "url": "https://github.com/confluentinc/librdkafka/issues/114",
+   "title": "Idempotent producer",
+   "class": "X"
+  },
+  {
+   "i": 20,
+   "url": "https://github.com/confluentinc/librdkafka/issues/4134",
+   "title": "Kafka messages dropped even when enable.idempotence is true (kafka broker processes freeze-thaw done)",
+   "class": "X"
+  },
+  {
+   "i": 21,
+   "url": "https://github.com/confluentinc/librdkafka/issues/3648",
+   "title": "FIXED pid and msgid for idempotence producer",
+   "class": "X"
+  },
+  {
+   "i": 22,
+   "url": "https://github.com/confluentinc/librdkafka/issues/3041",
+   "title": "transactional producer hangs on commit (internal flush) leading to \"No PID available (idempotence state WaitPID)\"",
+   "class": "X"
+  },
+  {
+   "i": 23,
+   "url": "https://github.com/confluentinc/librdkafka/issues/2797",
+   "title": "Unable to receive acks after enable.idempotence is set to true",
+   "class": "X"
+  },
+  {
+   "i": 24,
+   "url": "https://github.com/confluentinc/librdkafka/issues/2501",
+   "title": "While testing with `ut_handle_ProduceResponse`, `idempotence`  doesn't work if `max.in.flight > 1`",
+   "class": "P"
+  },
+  {
+   "i": 25,
+   "url": "https://github.com/confluentinc/librdkafka/issues/2163",
+   "title": "Idempotence: Out of order error on timeout",
+   "class": "X"
+  },
+  {
+   "i": 26,
+   "url": "https://github.com/confluentinc/librdkafka/issues/2098",
+   "title": "Typo in description for `enable.idempotence`",
+   "class": "X"
+  },
+  {
+   "i": 27,
+   "url": "https://github.com/confluentinc/librdkafka/issues/1429",
+   "title": "Add support for enable.idempotence",
+   "class": "X"
+  },
+  {
+   "i": 28,
+   "url": "https://github.com/confluentinc/confluent-kafka-go/issues/1350",
+   "title": "Frequent broker disconnection [DUPLICATED]",
+   "class": "X"
+  },
+  {
+   "i": 29,
+   "url": "https://github.com/confluentinc/confluent-kafka-go/issues/1252",
+   "title": "Duplicate messages consumed during rebalancing",
+   "class": "C"
+  },
+  {
+   "i": 30,
+   "url": "https://github.com/confluentinc/confluent-kafka-go/issues/269",
+   "title": "Message duplicated",
+   "class": "D"
+  },
+  {
+   "i": 31,
+   "url": "https://github.com/confluentinc/confluent-kafka-go/issues/830",
+   "title": "Local: Fatal error - For Messages Sent From Idempotent  Producer",
+   "class": "X"
+  },
+  {
+   "i": 32,
+   "url": "https://github.com/confluentinc/confluent-kafka-go/issues/238",
+   "title": "Idempotent Producer support",
+   "class": "X"
+  },
+  {
+   "i": 33,
+   "url": "https://github.com/confluentinc/confluent-kafka-python/issues/956",
+   "title": "Unable to commit offsets explicitly when they contain duplicates.",
+   "class": "X"
+  },
+  {
+   "i": 34,
+   "url": "https://github.com/confluentinc/confluent-kafka-python/issues/1106",
+   "title": "calling producer.produce() twice creates topic",
+   "class": "X"
+  },
+  {
+   "i": 35,
+   "url": "https://github.com/confluentinc/confluent-kafka-python/issues/654",
+   "title": "How to handle fatal errors from idempotent producer",
+   "class": "X"
+  },
+  {
+   "i": 36,
+   "url": "https://github.com/confluentinc/confluent-kafka-python/issues/1128",
+   "title": "Idempotent producer fails due to sequence desynchronization with broker when an offline broker rejoins the cluster",
+   "class": "X"
+  },
+  {
+   "i": 37,
+   "url": "https://github.com/confluentinc/confluent-kafka-python/issues/234",
+   "title": "EOS support - Idempotent/Transactional Producer",
+   "class": "X"
+  },
+  {
+   "i": 38,
+   "url": "https://github.com/confluentinc/confluent-kafka-python/issues/585",
+   "title": "Idempotent Producer and retry count.",
+   "class": "X"
+  },
+  {
+   "i": 39,
+   "url": "https://github.com/confluentinc/confluent-kafka-python/issues/1376",
+   "title": "Producer idempotence not work",
+   "class": "P"
+  },
+  {
+   "i": 40,
+   "url": "https://github.com/confluentinc/confluent-kafka-python/issues/916",
+   "title": "When Idempotence write is lacking ACLs producer succeeds to write but no ack.",
+   "class": "X"
+  },
+  {
+   "i": 41,
+   "url": "https://github.com/IBM/sarama/issues/1543",
+   "title": "duplicated message during group rebalance",
+   "class": "C"
+  },
+  {
+   "i": 42,
+   "url": "https://github.com/IBM/sarama/issues/1965",
+   "title": "The data is duplicated, when restart each brokers in Kafka cluster while produce data",
+   "class": "P"
+  },
+  {
+   "i": 43,
+   "url": "https://github.com/IBM/sarama/issues/3843",
+   "title": "Idempotent producer's retry waits for Net.ReadTimeout when its metadata refresh picks an unresponsive broker",
+   "class": "X"
+  },
+  {
+   "i": 44,
+   "url": "https://github.com/IBM/sarama/issues/2469",
+   "title": "backoff param in idempotent producer has no effect when broker unavailable",
+   "class": "X"
+  },
+  {
+   "i": 45,
+   "url": "https://github.com/IBM/sarama/issues/3354",
+   "title": "Missing Sequence Number Assignment for Buffered Messages in Idempotent Producer",
+   "class": "X"
+  },
+  {
+   "i": 46,
+   "url": "https://github.com/IBM/sarama/issues/1430",
+   "title": "Idempotent producer broken on broker reconnect",
+   "class": "X"
+  },
+  {
+   "i": 47,
+   "url": "https://github.com/IBM/sarama/issues/1878",
+   "title": "syncProducer hangs forever when Idempotent is enabled",
+   "class": "X"
+  },
+  {
+   "i": 48,
+   "url": "https://github.com/IBM/sarama/issues/2377",
+   "title": "idempotent+batch can cause producer hang when broker restart or slow leader election",
+   "class": "X"
+  },
+  {
+   "i": 49,
+   "url": "https://github.com/IBM/sarama/issues/2902",
+   "title": "Enabling idempotency still allows producing same message",
+   "class": "P"
+  },
+  {
+   "i": 50,
+   "url": "https://github.com/IBM/sarama/issues/2037",
+   "title": "Use acks=all and idempotence=true by default, as per Kafka 3.0.0 release",
+   "class": "X"
+  },
+  {
+   "i": 51,
+   "url": "https://github.com/segmentio/kafka-go/issues/1259",
+   "title": "Duplicate consumption occurs when join a new consumer and CommitInterval is configured",
+   "class": "C"
+  },
+  {
+   "i": 52,
+   "url": "https://github.com/segmentio/kafka-go/issues/772",
+   "title": "getting duplicate messages on consumer",
+   "class": "D"
+  },
+  {
+   "i": 53,
+   "url": "https://github.com/segmentio/kafka-go/issues/1355",
+   "title": "How to configure idempotency\uff1f",
+   "class": "X"
+  },
+  {
+   "i": 54,
+   "url": "https://github.com/segmentio/kafka-go/issues/797",
+   "title": "Does kafka-go suports idempotence producer.",
+   "class": "X"
+  },
+  {
+   "i": 55,
+   "url": "https://github.com/tulios/kafkajs/issues/1764",
+   "title": "Need help: safe parallel eachBatch (duplicates + rebalances + memory leak)",
+   "class": "C"
+  },
+  {
+   "i": 56,
+   "url": "https://github.com/tulios/kafkajs/issues/1046",
+   "title": "Commits to unassigned partitions and unnecessary duplicate processing after rebalance",
+   "class": "C"
+  },
+  {
+   "i": 57,
+   "url": "https://github.com/tulios/kafkajs/issues/793",
+   "title": "Throw on duplicate correlation ids",
+   "class": "X"
+  },
+  {
+   "i": 58,
+   "url": "https://github.com/tulios/kafkajs/issues/514",
+   "title": "Property 'info' does not exist on type 'Logger' and duplicate outputs",
+   "class": "X"
+  },
+  {
+   "i": 59,
+   "url": "https://github.com/tulios/kafkajs/issues/399",
+   "title": "Duplicated error log and wrong formatting",
+   "class": "X"
+  },
+  {
+   "i": 60,
+   "url": "https://github.com/tulios/kafkajs/issues/1653",
+   "title": "Help with idempotent",
+   "class": "X"
+  },
+  {
+   "i": 61,
+   "url": "https://github.com/tulios/kafkajs/issues/1790",
+   "title": "idempotent producer sequence rotates one short of Int32 max",
+   "class": "X"
+  },
+  {
+   "i": 62,
+   "url": "https://github.com/tulios/kafkajs/issues/1005",
+   "title": "The idempotent producer doesn't work properly when sending R request, R > # of partitions",
+   "class": "X"
+  },
+  {
+   "i": 63,
+   "url": "https://github.com/tulios/kafkajs/issues/353",
+   "title": "Idempotent with async messages",
+   "class": "X"
+  },
+  {
+   "i": 64,
+   "url": "https://github.com/tulios/kafkajs/issues/296",
+   "title": "Retry on CONCURRENT_TRANSACTIONS error for an idempotent transactional producer?",
+   "class": "X"
+  },
+  {
+   "i": 65,
+   "url": "https://github.com/tulios/kafkajs/issues/200",
+   "title": "Idempotent Producer",
+   "class": "X"
+  },
+  {
+   "i": 66,
+   "url": "https://github.com/strimzi/strimzi-kafka-operator/issues/13264",
+   "title": "[Bug]: Topic Operator adds finalizers to duplicate KafkaTopics when it starts with duplicates already present.",
+   "class": "X"
+  },
+  {
+   "i": 67,
+   "url": "https://github.com/strimzi/strimzi-kafka-operator/issues/12756",
+   "title": "[Bug]: Duplicate port name \"healthcheck\" in entity-operator",
+   "class": "X"
+  },
+  {
+   "i": 68,
+   "url": "https://github.com/strimzi/strimzi-kafka-operator/issues/12571",
+   "title": "[Enhancement]: Eliminate Grafana dashboard duplication by establishing a single source of truth",
+   "class": "X"
+  },
+  {
+   "i": 69,
+   "url": "https://github.com/strimzi/strimzi-kafka-operator/issues/11791",
+   "title": "What to do about the duplicate template fields in `Kafka` and `KafkaNodePool` resources",
+   "class": "X"
+  },
+  {
+   "i": 70,
+   "url": "https://github.com/strimzi/strimzi-kafka-operator/issues/10378",
+   "title": "[Bug]: Duplicate ClusterRoleBindings will be attempted to be created when we set watchAnyNamespace to true and add some namespaces to watchNamespaces",
+   "class": "X"
+  },
+  {
+   "i": 71,
+   "url": "https://github.com/strimzi/strimzi-kafka-operator/issues/8906",
+   "title": "[Enhancement]: use flatten-maven-plugin to avoid pom.xml project.version duplication",
+   "class": "X"
+  },
+  {
+   "i": 72,
+   "url": "https://github.com/strimzi/strimzi-kafka-operator/issues/6803",
+   "title": "Duplication of find_ca function",
+   "class": "X"
+  },
+  {
+   "i": 73,
+   "url": "https://github.com/strimzi/strimzi-kafka-operator/issues/5053",
+   "title": "`kind` property duplicated in some tests after upgrade to kubernetes-client 5.4.0",
+   "class": "X"
+  },
+  {
+   "i": 74,
+   "url": "https://github.com/strimzi/strimzi-kafka-operator/issues/4914",
+   "title": "During reconciliation - rolling restart work seems duplicated",
+   "class": "X"
+  },
+  {
+   "i": 75,
+   "url": "https://github.com/strimzi/strimzi-kafka-operator/issues/2490",
+   "title": "[Enhancement] Refactor Resource group references to single string to reduce duplication",
+   "class": "X"
+  },
+  {
+   "i": 76,
+   "url": "https://github.com/strimzi/strimzi-kafka-operator/issues/11972",
+   "title": "Avoid getting the trusted certificates Secrets twice -> once for the certs and once for hash",
+   "class": "X"
+  },
+  {
+   "i": 77,
+   "url": "https://github.com/strimzi/strimzi-kafka-operator/issues/6773",
+   "title": "Topic operator will create KafkaTopic twice in K8s",
+   "class": "X"
+  },
+  {
+   "i": 78,
+   "url": "https://github.com/redpanda-data/redpanda/issues/17567",
+   "title": "[v23.3.x] cluster: avoid throwing on duplicate recovery",
+   "class": "X"
+  },
+  {
+   "i": 79,
+   "url": "https://github.com/redpanda-data/redpanda/issues/10473",
+   "title": "[v22.2.x] Remove duplicate initialization of chunk_cache",
+   "class": "X"
+  },
+  {
+   "i": 80,
+   "url": "https://github.com/redpanda-data/redpanda/issues/9602",
+   "title": "Failure to update configuration due to duplicate RPC address leaves cluster broken",
+   "class": "X"
+  },
+  {
+   "i": 81,
+   "url": "https://github.com/redpanda-data/redpanda/issues/10426",
+   "title": "[v23.1.x] Failure to update configuration due to duplicate RPC address leaves cluster broken",
+   "class": "X"
+  },
+  {
+   "i": 82,
+   "url": "https://github.com/redpanda-data/redpanda/issues/10071",
+   "title": "[v23.1.x] Atomic consume-transform-produce loop may lead to duplicates on fault injects",
+   "class": "X"
+  },
+  {
+   "i": 83,
+   "url": "https://github.com/redpanda-data/redpanda/issues/9571",
+   "title": "Atomic consume-transform-produce loop may lead to duplicates on fault injects",
+   "class": "D"
+  },
+  {
+   "i": 84,
+   "url": "https://github.com/redpanda-data/redpanda/issues/6005",
+   "title": "rpc: requests with duplicate correlation id",
+   "class": "X"
+  },
+  {
+   "i": 85,
+   "url": "https://github.com/redpanda-data/redpanda/issues/5529",
+   "title": "rpk: config bootstrap is duplicated",
+   "class": "X"
+  },
+  {
+   "i": 86,
+   "url": "https://github.com/redpanda-data/redpanda/issues/5355",
+   "title": "Idempotency doesn't prevent duplicates",
+   "class": "P"
+  },
+  {
+   "i": 87,
+   "url": "https://github.com/redpanda-data/redpanda/issues/5452",
+   "title": "[v22.1.x] Idempotency doesn't prevent duplicates",
+   "class": "X"
+  },
+  {
+   "i": 88,
+   "url": "https://github.com/redpanda-data/redpanda/issues/12311",
+   "title": "Redpanda tries to add same segment twice in different terms",
+   "class": "X"
+  },
+  {
+   "i": 89,
+   "url": "https://github.com/redpanda-data/redpanda/issues/7799",
+   "title": "remote segment may be closed twice",
+   "class": "X"
+  },
+  {
+   "i": 90,
+   "url": "https://github.com/redpanda-data/redpanda/issues/7282",
+   "title": "Improve logging in transactional/idempotent processing",
+   "class": "X"
+  },
+  {
+   "i": 91,
+   "url": "https://github.com/redpanda-data/redpanda/issues/22746",
+   "title": "[v23.3.x] [backport][24.1.x] producer/request_state: make set_value() idempotent",
+   "class": "X"
+  },
+  {
+   "i": 92,
+   "url": "https://github.com/redpanda-data/redpanda/issues/19841",
+   "title": "[v24.1.x] producer_state: add request::set_error and make it idempotent",
+   "class": "X"
+  },
+  {
+   "i": 93,
+   "url": "https://github.com/redpanda-data/redpanda/issues/19842",
+   "title": "[v23.3.x] producer_state: add request::set_error and make it idempotent",
+   "class": "X"
+  },
+  {
+   "i": 94,
+   "url": "https://github.com/redpanda-data/redpanda/issues/22670",
+   "title": "Idempotent producer: Broker received an out of order sequence number (after idling for 10 minutes when transactional_id_expiration_ms=600000)",
+   "class": "X"
+  },
+  {
+   "i": 95,
+   "url": "https://github.com/redpanda-data/redpanda/issues/6651",
+   "title": "rpk: idempotent create/modify operations",
+   "class": "X"
+  },
+  {
+   "i": 96,
+   "url": "https://github.com/redpanda-data/redpanda/issues/6884",
+   "title": "Make Cluster reconcile idempotent",
+   "class": "X"
+  },
+  {
+   "i": 97,
+   "url": "https://github.com/redpanda-data/redpanda/issues/7721",
+   "title": "Reactor stalls when snapshotting with large # of idempotent producers",
+   "class": "X"
+  },
+  {
+   "i": 98,
+   "url": "https://github.com/redpanda-data/redpanda/issues/7270",
+   "title": "rpk cluster config import should be idempotent",
+   "class": "X"
+  },
+  {
+   "i": 99,
+   "url": "https://github.com/redpanda-data/redpanda/issues/5054",
+   "title": "Turning on Idempotent Producer doubles the latency",
+   "class": "X"
+  },
+  {
+   "i": 100,
+   "url": "https://github.com/redpanda-data/redpanda/issues/5445",
+   "title": "[v22.1.x] Turning on Idempotent Producer doubles the latency",
+   "class": "X"
+  },
+  {
+   "i": 101,
+   "url": "https://github.com/redpanda-data/redpanda/issues/3691",
+   "title": "kafka: improve reliability of idempotent / transactional producer",
+   "class": "X"
+  },
+  {
+   "i": 102,
+   "url": "https://github.com/redpanda-data/redpanda/issues/3038",
+   "title": "Support 5-items wide deduplication window for the idempotent producers",
+   "class": "X"
+  },
+  {
+   "i": 103,
+   "url": "https://github.com/redpanda-data/redpanda/issues/216",
+   "title": "Support idempotent producers",
+   "class": "X"
+  },
+  {
+   "i": 104,
+   "url": "https://github.com/redpanda-data/redpanda/issues/27292",
+   "title": "[v25.2.x] CORE-13076 admin: require controller leadership before license idempotence check",
+   "class": "X"
+  },
+  {
+   "i": 105,
+   "url": "https://github.com/redpanda-data/redpanda/issues/22755",
+   "title": "[v23.3.x] miscellaneous idempotency fixes",
+   "class": "X"
+  },
+  {
+   "i": 106,
+   "url": "https://github.com/redpanda-data/redpanda/issues/22753",
+   "title": "[v24.2.x] miscellaneous idempotency fixes",
+   "class": "X"
+  },
+  {
+   "i": 107,
+   "url": "https://github.com/redpanda-data/redpanda/issues/22754",
+   "title": "[v24.1.x] miscellaneous idempotency fixes",
+   "class": "X"
+  },
+  {
+   "i": 108,
+   "url": "https://github.com/redpanda-data/redpanda/issues/11986",
+   "title": "[v23.1.x] Add idempotency metric to monitor seq table size",
+   "class": "X"
+  },
+  {
+   "i": 109,
+   "url": "https://github.com/redpanda-data/redpanda/issues/11886",
+   "title": "Add idempotency metric to monitor seq table size",
+   "class": "X"
+  },
+  {
+   "i": 110,
+   "url": "https://github.com/redpanda-data/redpanda/issues/3826",
+   "title": "Make Idempotency work with Sarama",
+   "class": "X"
+  },
+  {
+   "i": 111,
+   "url": "https://github.com/redpanda-data/redpanda/issues/3827",
+   "title": "Turn on idempotency by default",
+   "class": "X"
+  },
+  {
+   "i": 112,
+   "url": "https://github.com/redpanda-data/redpanda/issues/3552",
+   "title": "Idempotency doesn't work with compaction",
+   "class": "P"
+  },
+  {
+   "i": 113,
+   "url": "https://github.com/redpanda-data/redpanda/issues/4264",
+   "title": "Make idempotency feature available in .13 (off by default)",
+   "class": "X"
+  },
+  {
+   "i": 114,
+   "url": "https://github.com/redpanda-data/redpanda/issues/3039",
+   "title": "Idempotency violation with modern kafka clients",
+   "class": "P"
+  },
+  {
+   "i": 115,
+   "url": "https://github.com/redpanda-data/redpanda/issues/2605",
+   "title": "rpk produce with ``--acks 1`` doesn't work (\"idempotency requires acks=all\")",
+   "class": "X"
+  },
+  {
+   "i": 116,
+   "url": "https://github.com/apache/pulsar/issues/22795",
+   "title": "Duplicate message created using partitioned topic with flink",
+   "class": "D"
+  },
+  {
+   "i": 117,
+   "url": "https://github.com/apache/pulsar/issues/20099",
+   "title": "[Bug]  Delayed message delivery receive duplicate messages when unload topic",
+   "class": "C"
+  },
+  {
+   "i": 118,
+   "url": "https://github.com/apache/pulsar/issues/23056",
+   "title": "[Bug] Bundle unload can cause shared consumer receive duplicate messages",
+   "class": "C"
+  },
+  {
+   "i": 119,
+   "url": "https://github.com/apache/pulsar/issues/23436",
+   "title": "[Bug] Consumer receives duplicate messages even after acknowledging them.",
+   "class": "C"
+  },
+  {
+   "i": 120,
+   "url": "https://github.com/apache/pulsar/issues/27071",
+   "title": "[Bug][client] Pooled buffers leak when duplicate batch messages are filtered",
+   "class": "X"
+  },
+  {
+   "i": 121,
+   "url": "https://github.com/apache/pulsar/issues/15486",
+   "title": "android  Duplicate class org.bouncycastle",
+   "class": "X"
+  },
+  {
+   "i": 122,
+   "url": "https://github.com/apache/pulsar/issues/15781",
+   "title": "Consumers keep pulling duplicate data",
+   "class": "C"
+  },
+  {
+   "i": 123,
+   "url": "https://github.com/apache/pulsar/issues/23925",
+   "title": "[Bug] The RawMessageImpl.getProperties throw `Duplicate key` IllegalStateException.",
+   "class": "X"
+  },
+  {
+   "i": 124,
+   "url": "https://github.com/apache/pulsar/issues/14982",
+   "title": "acknowledgmentAtBatchIndexLevelEnabled will still receive duplicate messages when unload topic",
+   "class": "C"
+  },
+  {
+   "i": 125,
+   "url": "https://github.com/apache/pulsar/issues/20448",
+   "title": "[Bug] Promethus metric duplication in case of using functionsWorker",
+   "class": "X"
+  },
+  {
+   "i": 126,
+   "url": "https://github.com/apache/pulsar/issues/16702",
+   "title": "Duplicated data with same publish_ts but different message id!",
+   "class": "P"
+  },
+  {
+   "i": 127,
+   "url": "https://github.com/apache/pulsar/issues/19551",
+   "title": "[enhancement]Avoid consuming duplicated messages in geo-replication with ReplicateSubscriptionState enabled",
+   "class": "D"
+  },
+  {
+   "i": 128,
+   "url": "https://github.com/apache/pulsar/issues/26502",
+   "title": "[Bug] pulsar-client-v5 + pulsar-client-admin on the same classpath: Duplicate incompatible ClientCnx (shaded vs unshaded Netty)",
+   "class": "X"
+  },
+  {
+   "i": 129,
+   "url": "https://github.com/apache/pulsar/issues/16469",
+   "title": "Duplication of data occurs when send from device to pulsar with messageid different but timestamp exactly same upto millisec",
+   "class": "P"
+  },
+  {
+   "i": 130,
+   "url": "https://github.com/apache/pulsar/issues/22218",
+   "title": "[Bug] pulsar-io-hbase-x.x.x.nar file duplicates many of the Pulsar core dependencies resulting in over 200MB file size",
+   "class": "X"
+  },
+  {
+   "i": 131,
+   "url": "https://github.com/apache/pulsar/issues/25954",
+   "title": "[Bug] Broker may accept duplicate messages after dedup recovery race",
+   "class": "P"
+  },
+  {
+   "i": 132,
+   "url": "https://github.com/apache/pulsar/issues/25107",
+   "title": "[Bug] Transaction abort may cause duplicate message consumption",
+   "class": "C"
+  },
+  {
+   "i": 133,
+   "url": "https://github.com/apache/pulsar/issues/21892",
+   "title": "[Bug] Cannot determine whether the message is a duplicate at this time",
+   "class": "P"
+  },
+  {
+   "i": 134,
+   "url": "https://github.com/apache/pulsar/issues/22354",
+   "title": "[Cleanup] PersistentSubscription duplicate implementation interface Subscription",
+   "class": "X"
+  },
+  {
+   "i": 135,
+   "url": "https://github.com/apache/pulsar/issues/21590",
+   "title": "[Bug] Duplicate LedgerOffloader creation when namespace/topic any policy is updated",
+   "class": "X"
+  },
+  {
+   "i": 136,
+   "url": "https://github.com/apache/pulsar/issues/20427",
+   "title": "[Bug] Multiple duplicate RETRY Topics have been generated.",
+   "class": "X"
+  },
+  {
+   "i": 137,
+   "url": "https://github.com/apache/pulsar/issues/19457",
+   "title": "[Bug] Excessive logs regarding possible duplicate objects when using Producer in a concurrent way",
+   "class": "X"
+  },
+  {
+   "i": 138,
+   "url": "https://github.com/apache/pulsar/issues/19146",
+   "title": "[Bug] Client receives duplicated response",
+   "class": "X"
+  },
+  {
+   "i": 139,
+   "url": "https://github.com/apache/pulsar/issues/4833",
+   "title": "Allow using a different identifier for message de-duplication",
+   "class": "X"
+  },
+  {
+   "i": 140,
+   "url": "https://github.com/apache/pulsar/issues/6823",
+   "title": "Duplicated repository?",
+   "class": "X"
+  },
+  {
+   "i": 141,
+   "url": "https://github.com/apache/pulsar/issues/6526",
+   "title": "Allow topic compaction to discard messages with duplicate key",
+   "class": "X"
+  },
+  {
+   "i": 142,
+   "url": "https://github.com/apache/pulsar/issues/7490",
+   "title": "Entry duplicated in pulsar when bookie failed and zookeeper disconnected",
+   "class": "P"
+  },
+  {
+   "i": 143,
+   "url": "https://github.com/apache/pulsar/issues/2642",
+   "title": "Duplicate classes caught by maven-enforcer-plugin",
+   "class": "X"
+  },
+  {
+   "i": 144,
+   "url": "https://github.com/apache/pulsar/issues/7770",
+   "title": "Duplicate Pulsar Functions instance (Pulsar 2.5.2)",
+   "class": "X"
+  },
+  {
+   "i": 145,
+   "url": "https://github.com/apache/pulsar/issues/18251",
+   "title": "[Cleanup] duplicate sendError and sendErrorResponse in PulsarCommandSender",
+   "class": "X"
+  },
+  {
+   "i": 146,
+   "url": "https://github.com/apache/pulsar/issues/17738",
+   "title": "Duplicate data stored in loadbalance/brokers/",
+   "class": "X"
+  },
+  {
+   "i": 147,
+   "url": "https://github.com/apache/pulsar/issues/17303",
+   "title": "Sync (Duplicate) \"Connection URLs\" section for all clients",
+   "class": "X"
+  },
+  {
+   "i": 148,
+   "url": "https://github.com/apache/pulsar/issues/15060",
+   "title": "duplicate calculation in replication cluster metric: pulsar_replication_rate_in and pulsar_replication_throughput_in",
+   "class": "X"
+  },
+  {
+   "i": 149,
+   "url": "https://github.com/apache/pulsar/issues/11825",
+   "title": "Consumer may receive duplicated message after seek if AcknowledgmentAtBatchIndexLevelEnabled",
+   "class": "C"
+  },
+  {
+   "i": 150,
+   "url": "https://github.com/apache/pulsar/issues/9433",
+   "title": "pulsar bookie leads to duplicate values in command line",
+   "class": "X"
+  },
+  {
+   "i": 151,
+   "url": "https://github.com/apache/pulsar/issues/8237",
+   "title": "Support taking de-duplication snapshots based on time",
+   "class": "X"
+  },
+  {
+   "i": 152,
+   "url": "https://github.com/apache/pulsar/issues/7345",
+   "title": "De-duplication cursor is not moving",
+   "class": "X"
+  },
+  {
+   "i": 153,
+   "url": "https://github.com/apache/pulsar/issues/6960",
+   "title": "Duplicated messages are sent to dead letter topic",
+   "class": "D"
+  },
+  {
+   "i": 154,
+   "url": "https://github.com/apache/pulsar/issues/6535",
+   "title": "[BUG]Msg duplicate when consumer in Failover mode",
+   "class": "C"
+  },
+  {
+   "i": 155,
+   "url": "https://github.com/apache/pulsar/issues/6388",
+   "title": "when sending a message, set duplicate key to properties, can't pull the message while concumer",
+   "class": "X"
+  },
+  {
+   "i": 156,
+   "url": "https://github.com/apache/pulsar/issues/6403",
+   "title": "when send a delayed message, there is a case pull duplicate messages",
+   "class": "C"
+  },
+  {
+   "i": 157,
+   "url": "https://github.com/apache/pulsar/issues/6273",
+   "title": "Deduplication fails when the batch message contains duplicate message and valid message",
+   "class": "P"
+  },
+  {
+   "i": 158,
+   "url": "https://github.com/apache/pulsar/issues/946",
+   "title": "Message duplication on PartitionedConsumer redelivery",
+   "class": "C"
+  },
+  {
+   "i": 159,
+   "url": "https://github.com/apache/pulsar/issues/749",
+   "title": "Message duplication can occur when cursor is reset",
+   "class": "C"
+  },
+  {
+   "i": 160,
+   "url": "https://github.com/apache/pulsar/issues/150",
+   "title": "We're seeing thousands of duplicated messages when we stop a Broker",
+   "class": "D"
+  },
+  {
+   "i": 161,
+   "url": "https://github.com/apache/pulsar/issues/27786",
+   "title": "[Bug][ml] Closing a cursor can fail the same waiting read twice and make pendingReadOps negative",
+   "class": "X"
+  },
+  {
+   "i": 162,
+   "url": "https://github.com/apache/pulsar/issues/27556",
+   "title": "[Bug] Shared/Key_Shared dispatcher unacked count is debited twice when an ack completes after its consumer is removed",
+   "class": "X"
+  },
+  {
+   "i": 163,
+   "url": "https://github.com/apache/pulsar/issues/26469",
+   "title": "[Bug] ProducerImpl releases a message's memory reservation twice in the terminal-state branch, permanently degrading the client memory limit",
+   "class": "X"
+  },
+  {
+   "i": 164,
+   "url": "https://github.com/apache/pulsar/issues/27019",
+   "title": "[Bug] V5 producer can store a message twice when it re-sends an ambiguously failed send after a segment is sealed",
+   "class": "P"
+  },
+  {
+   "i": 165,
+   "url": "https://github.com/apache/pulsar/issues/24724",
+   "title": "[Bug] Batch index ACK might recycle ConcurrentBitSetRecyclable twice",
+   "class": "X"
+  },
+  {
+   "i": 166,
+   "url": "https://github.com/apache/pulsar/issues/9075",
+   "title": "Pulsar Window Function invoking twice for a single message.",
+   "class": "D"
+  },
+  {
+   "i": 167,
+   "url": "https://github.com/apache/pulsar/issues/4231",
+   "title": "Close blocks if called twice in Go Client",
+   "class": "X"
+  },
+  {
+   "i": 168,
+   "url": "https://github.com/apache/pulsar/issues/12314",
+   "title": "[Go Functions] ProcessedSuccessfully metric is counted twice.",
+   "class": "X"
+  },
+  {
+   "i": 169,
+   "url": "https://github.com/apache/pulsar/issues/13250",
+   "title": "[Pulsar-perf] In org.apache.pulsar.testclient.PerformanceProducer aggregated latency stats prints twice",
+   "class": "X"
+  },
+  {
+   "i": 170,
+   "url": "https://github.com/apache/pulsar/issues/1452",
+   "title": "reachedEndOfTopic is called twice if a topic has been terminated before subscription",
+   "class": "X"
+  },
+  {
+   "i": 171,
+   "url": "https://github.com/apache/pulsar/issues/25220",
+   "title": "[Bug] [java client] Nacked chunked messages do not get redelivered",
+   "class": "X"
+  },
+  {
+   "i": 172,
+   "url": "https://github.com/apache/pulsar/issues/23991",
+   "title": "Past Acknowledged messages are redelivered",
+   "class": "C"
+  },
+  {
+   "i": 173,
+   "url": "https://github.com/apache/pulsar/issues/4849",
+   "title": "Acknowledged messages get redelivered after broker failure",
+   "class": "C"
+  },
+  {
+   "i": 174,
+   "url": "https://github.com/apache/pulsar/issues/18910",
+   "title": "[Bug] Too many redelivered messages when one message acked timeout in listener",
+   "class": "C"
+  },
+  {
+   "i": 175,
+   "url": "https://github.com/apache/pulsar/issues/12091",
+   "title": "Apache Pulsar delayed messages are not redelivered when consumers were offline during that time",
+   "class": "X"
+  },
+  {
+   "i": 176,
+   "url": "https://github.com/apache/pulsar/issues/7554",
+   "title": "Messages that have already been acked are redelivered when upgrading Pulsar version",
+   "class": "C"
+  },
+  {
+   "i": 177,
+   "url": "https://github.com/apache/pulsar/issues/5969",
+   "title": "Acked messages unexpectedly redelivered when others are negatively acked",
+   "class": "C"
+  },
+  {
+   "i": 178,
+   "url": "https://github.com/apache/pulsar/issues/6168",
+   "title": "Unacked messages are not redelivered on time on C++",
+   "class": "X"
+  },
+  {
+   "i": 179,
+   "url": "https://github.com/apache/pulsar/issues/2584",
+   "title": "unacked message is not redelivered in setting ackTimeout",
+   "class": "X"
+  },
+  {
+   "i": 180,
+   "url": "https://github.com/apache/pulsar/issues/27694",
+   "title": "[Bug] Java Exclusive and Failover consumers skip messages from partitions added after redelivery",
+   "class": "X"
+  },
+  {
+   "i": 181,
+   "url": "https://github.com/apache/pulsar/issues/27016",
+   "title": "[Bug][client] Multi-topic consumer with a message listener loses flow permits when redelivery clears its incoming queue",
+   "class": "X"
+  },
+  {
+   "i": 182,
+   "url": "https://github.com/apache/pulsar/issues/27096",
+   "title": "[Bug][client] Negative ack with a redelivery backoff: a short-backoff nack waits for an earlier nack's longer timer",
+   "class": "X"
+  },
+  {
+   "i": 183,
+   "url": "https://github.com/apache/pulsar/issues/12281",
+   "title": "Unexpected redelivery of a message",
+   "class": "C"
+  },
+  {
+   "i": 184,
+   "url": "https://github.com/apache/pulsar/issues/18239",
+   "title": "RedeliveryCount is 0 on redelivery",
+   "class": "X"
+  },
+  {
+   "i": 185,
+   "url": "https://github.com/apache/pulsar/issues/15836",
+   "title": "Message has no redelivery count if subscription type is Exclusive or Failover",
+   "class": "X"
+  },
+  {
+   "i": 186,
+   "url": "https://github.com/apache/pulsar/issues/26125",
+   "title": "[bug][client] Consumer sends already-acknowledged messages to DLQ on final redelivery round",
+   "class": "C"
+  },
+  {
+   "i": 187,
+   "url": "https://github.com/apache/pulsar/issues/23504",
+   "title": "[Bug] Redelivery (replay) queue reads don't get deduplicated or limited by managedLedgerMaxReadsInFlightSizeInMB",
+   "class": "X"
+  },
+  {
+   "i": 188,
+   "url": "https://github.com/apache/pulsar/issues/23900",
+   "title": "[Bug] Redelivery messages (replay queue reads) don't get read from cache even when they exist in cache, causing extra bookkeeper reads",
+   "class": "X"
+  },
+  {
+   "i": 189,
+   "url": "https://github.com/apache/pulsar/issues/21656",
+   "title": "[Bug] key-SHARED subscription is not performing redelivery and going in infinite while loop of reading messages from disk and not dispatching any messages",
+   "class": "X"
+  },
+  {
+   "i": 190,
+   "url": "https://github.com/apache/pulsar/issues/21074",
+   "title": "[Bug] Topic unloading during Compaction leads to messages loss and messages redelivery loop",
+   "class": "C"
+  },
+  {
+   "i": 191,
+   "url": "https://github.com/apache/pulsar/issues/6451",
+   "title": "Doing negative ack after ack timeout breaks redelivery in strange ways",
+   "class": "X"
+  },
+  {
+   "i": 192,
+   "url": "https://github.com/apache/pulsar/issues/5881",
+   "title": "Redelivery count implementation can bring down all the consumers",
+   "class": "X"
+  },
+  {
+   "i": 193,
+   "url": "https://github.com/apache/pulsar/issues/13528",
+   "title": "PIP 130: Apply redelivery backoff policy for ack timeout",
+   "class": "X"
+  },
+  {
+   "i": 194,
+   "url": "https://github.com/apache/pulsar/issues/14704",
+   "title": "DeadLetterPolicy should not allow Redelivery Count to be set to 0",
+   "class": "X"
+  },
+  {
+   "i": 195,
+   "url": "https://github.com/apache/pulsar/issues/4055",
+   "title": "could not determine kind of name for C.pulsar_configure_set_negative_ack_redelivery_delay_ms",
+   "class": "X"
+  },
+  {
+   "i": 196,
+   "url": "https://github.com/apache/pulsar/issues/7460",
+   "title": "Using 2.6.0 client with 2.5 cluster or older will lead to data loss for batched messages on redelivery",
+   "class": "X"
+  },
+  {
+   "i": 197,
+   "url": "https://github.com/apache/pulsar/issues/6721",
+   "title": "Redelivery count is not getting updated for negatively acknowledged messages.",
+   "class": "X"
+  },
+  {
+   "i": 198,
+   "url": "https://github.com/apache/pulsar/issues/6461",
+   "title": "Redelivery of messages by negative ack happened more early on C++.",
+   "class": "X"
+  },
+  {
+   "i": 199,
+   "url": "https://github.com/apache/pulsar/issues/6073",
+   "title": "Unacked message timeout redelivery for ZeroQueueConsumer",
+   "class": "X"
+  },
+  {
+   "i": 200,
+   "url": "https://github.com/apache/pulsar/issues/5811",
+   "title": "Add redelivery count to python client",
+   "class": "X"
+  },
+  {
+   "i": 201,
+   "url": "https://github.com/apache/pulsar/issues/5676",
+   "title": "[C++ client] Expose redelivery count",
+   "class": "X"
+  },
+  {
+   "i": 202,
+   "url": "https://github.com/apache/pulsar/issues/3731",
+   "title": "[pulsar-broker: message-dispatching] Slow message redelivery for subscription with large backlog and random unack messages.",
+   "class": "X"
+  },
+  {
+   "i": 203,
+   "url": "https://github.com/apache/pulsar/issues/3059",
+   "title": "Behavior of redelivery and ackTimeout in Java client",
+   "class": "X"
+  },
+  {
+   "i": 204,
+   "url": "https://github.com/apache/pulsar/issues/3030",
+   "title": "Expose Redelivery Count By Message Properties",
+   "class": "X"
+  },
+  {
+   "i": 205,
+   "url": "https://github.com/apache/pulsar/issues/755",
+   "title": "Possible message loss on redelivery",
+   "class": "X"
+  },
+  {
+   "i": 206,
+   "url": "https://github.com/apache/pulsar/issues/398",
+   "title": "High GC Pause during message redelivery",
+   "class": "X"
+  },
+  {
+   "i": 207,
+   "url": "https://github.com/apache/pulsar/issues/18119",
+   "title": "Sending \"stop\" to a connector should be idempotent.",
+   "class": "X"
+  },
+  {
+   "i": 208,
+   "url": "https://github.com/apache/pulsar/issues/12486",
+   "title": "Python Client, JsonSchema encoding is not idempotent",
+   "class": "X"
+  },
+  {
+   "i": 209,
+   "url": "https://github.com/apache/pulsar/issues/5825",
+   "title": "Improve PulsarClusterMetadataSetup to make it idempotent",
+   "class": "X"
+  },
+  {
+   "i": 210,
+   "url": "https://github.com/nats-io/nats-server/issues/7801",
+   "title": "JetStream message duplication",
+   "class": "D"
+  },
+  {
+   "i": 211,
+   "url": "https://github.com/nats-io/nats-server/issues/7868",
+   "title": "Details on duplicate leafnode connection",
+   "class": "X"
+  },
+  {
+   "i": 212,
+   "url": "https://github.com/nats-io/nats-server/issues/3272",
+   "title": "Support duplicate handling across server restarts",
+   "class": "P"
+  },
+  {
+   "i": 213,
+   "url": "https://github.com/nats-io/nats-server/issues/7302",
+   "title": "De-duplication within the configured Duplicate Window does not refresh time last sent event time for message id",
+   "class": "X"
+  },
+  {
+   "i": 214,
+   "url": "https://github.com/nats-io/nats-server/issues/8339",
+   "title": "Duplicate delivery to non-queue subscribers when a leaf-node cluster is splayed across a supercluster",
+   "class": "D"
+  },
+  {
+   "i": 215,
+   "url": "https://github.com/nats-io/nats-server/issues/4573",
+   "title": "[JS] direct get apis include old `Nats-` headers creating duplicates",
+   "class": "X"
+  },
+  {
+   "i": 216,
+   "url": "https://github.com/nats-io/nats-server/issues/5500",
+   "title": "Duplicate Connections + Authorization Failures After Resetting Cluster Connections Leading to Lost Messages Across the Cluster [v2.10.14]",
+   "class": "X"
+  },
+  {
+   "i": 217,
+   "url": "https://github.com/nats-io/nats-server/issues/8868",
+   "title": "Restore of a V2 stream snapshot loses the Nats-Msg-Id dedupe state: a duplicate is stored and Nats-Expected-Last-Msg-Id is refused",
+   "class": "P"
+  },
+  {
+   "i": 218,
+   "url": "https://github.com/nats-io/nats-server/issues/7796",
+   "title": "JetStream sourced streams occasionally duplicate messages with identical Nats-Stream-Source",
+   "class": "P"
+  },
+  {
+   "i": 219,
+   "url": "https://github.com/nats-io/nats-server/issues/4459",
+   "title": "source stream unable to catch up if the source has duplicate msgids",
+   "class": "X"
+  },
+  {
+   "i": 220,
+   "url": "https://github.com/nats-io/nats-server/issues/4460",
+   "title": "Jetstream: Receiving duplicate message retries",
+   "class": "D"
+  },
+  {
+   "i": 221,
+   "url": "https://github.com/nats-io/nats-server/issues/5483",
+   "title": "'Duplicate Route' connection floods on implicit routes",
+   "class": "X"
+  },
+  {
+   "i": 222,
+   "url": "https://github.com/nats-io/nats-server/issues/5473",
+   "title": "Message duplication with leafnode connection",
+   "class": "D"
+  },
+  {
+   "i": 223,
+   "url": "https://github.com/nats-io/nats-server/issues/4939",
+   "title": "Leafnode connection closed: Duplicate Remote LeafNode Connection account: $G",
+   "class": "X"
+  },
+  {
+   "i": 224,
+   "url": "https://github.com/nats-io/nats-server/issues/4674",
+   "title": "Account service import duplicates MSG as HMSG with remapping subject",
+   "class": "X"
+  },
+  {
+   "i": 225,
+   "url": "https://github.com/nats-io/nats-server/issues/2447",
+   "title": "MQTT duplicated message received",
+   "class": "D"
+  },
+  {
+   "i": 226,
+   "url": "https://github.com/nats-io/nats-server/issues/3570",
+   "title": "jetstream $MQTT_rmsgs contain duplicate messages",
+   "class": "D"
+  },
+  {
+   "i": 227,
+   "url": "https://github.com/nats-io/nats-server/issues/2694",
+   "title": "Duplicate messages due to overlapping leafnode connections",
+   "class": "D"
+  },
+  {
+   "i": 228,
+   "url": "https://github.com/nats-io/nats-server/issues/1585",
+   "title": "Duplication of messages with redundant leaf-node connections",
+   "class": "D"
+  },
+  {
+   "i": 229,
+   "url": "https://github.com/nats-io/nats-server/issues/3191",
+   "title": "Duplicates message received while consuming with leafnode connection",
+   "class": "D"
+  },
+  {
+   "i": 230,
+   "url": "https://github.com/nats-io/nats-server/issues/1722",
+   "title": "Duplicate message occurs when configuring leaf nodes between clusters",
+   "class": "D"
+  },
+  {
+   "i": 231,
+   "url": "https://github.com/nats-io/nats-server/issues/1872",
+   "title": "Combining accounts, clustering and leafnodes results in message duplication",
+   "class": "D"
+  },
+  {
+   "i": 232,
+   "url": "https://github.com/nats-io/nats-server/issues/3006",
+   "title": "JetStream memory stream potentially duplicates/redelivers messages during restart",
+   "class": "C"
+  },
+  {
+   "i": 233,
+   "url": "https://github.com/nats-io/nats-server/issues/3254",
+   "title": "NATS Server Jetstream report has duplicates and wrong output",
+   "class": "X"
+  },
+  {
+   "i": 234,
+   "url": "https://github.com/nats-io/nats-server/issues/2921",
+   "title": "Jetstream workqueue duplicate window is not cleared for message when ack'ed",
+   "class": "X"
+  },
+  {
+   "i": 235,
+   "url": "https://github.com/nats-io/nats-server/issues/3057",
+   "title": "Error recreating stream \"STORE\": stream mirrors do not make use of a de-duplication window (10052)",
+   "class": "X"
+  },
+  {
+   "i": 236,
+   "url": "https://github.com/nats-io/nats-server/issues/3645",
+   "title": "Duplicate detections triggers on `*Nats-Msg-Id` in the header not on an exact `Nats-Msg-Id` match",
+   "class": "X"
+  },
+  {
+   "i": 237,
+   "url": "https://github.com/nats-io/nats-server/issues/3758",
+   "title": "Duplicates on Jetstream work queue using push consumers",
+   "class": "D"
+  },
+  {
+   "i": 238,
+   "url": "https://github.com/nats-io/nats-server/issues/3082",
+   "title": "Duplicate Server Name Detection",
+   "class": "X"
+  },
+  {
+   "i": 239,
+   "url": "https://github.com/nats-io/nats-server/issues/2658",
+   "title": "Stream Info response received for duplicate Stream create",
+   "class": "X"
+  },
+  {
+   "i": 240,
+   "url": "https://github.com/nats-io/nats-server/issues/1551",
+   "title": "Router connection closed: Duplicate Route",
+   "class": "X"
+  },
+  {
+   "i": 241,
+   "url": "https://github.com/nats-io/nats-server/issues/463",
+   "title": "gnatsd-server delivers duplicate messages",
+   "class": "D"
+  },
+  {
+   "i": 242,
+   "url": "https://github.com/nats-io/nats-server/issues/274",
+   "title": "Detected duplicate remote route error that shouldn't happen?",
+   "class": "X"
+  },
+  {
+   "i": 243,
+   "url": "https://github.com/nats-io/nats-server/issues/859",
+   "title": "Is it OK to send SUB with same topic twice?",
+   "class": "X"
+  },
+  {
+   "i": 244,
+   "url": "https://github.com/nats-io/nats-server/issues/1619",
+   "title": "JetStream: AddConsumer() causes first message to be redelivered twice",
+   "class": "C"
+  },
+  {
+   "i": 245,
+   "url": "https://github.com/nats-io/nats-server/issues/1310",
+   "title": "pub traced message can be traced twice sometimes",
+   "class": "X"
+  },
+  {
+   "i": 246,
+   "url": "https://github.com/nats-io/nats-server/issues/22",
+   "title": "Published messages are sent to consumers twice, once, or zero times when sent through certain members",
+   "class": "D"
+  },
+  {
+   "i": 247,
+   "url": "https://github.com/nats-io/nats-server/issues/8789",
+   "title": "R1 pull consumer stuck after server stall: message redelivered every AckWait, client ACKs ignored until server restart",
+   "class": "C"
+  },
+  {
+   "i": 248,
+   "url": "https://github.com/nats-io/nats-server/issues/8836",
+   "title": "AckPolicy all: after the ack of a redelivered message, acks of messages delivered before it are ignored and those messages are redelivered",
+   "class": "C"
+  },
+  {
+   "i": 249,
+   "url": "https://github.com/nats-io/nats-server/issues/6874",
+   "title": "Unexpected number of `Redelivered Messages` for consumer",
+   "class": "X"
+  },
+  {
+   "i": 250,
+   "url": "https://github.com/nats-io/nats-server/issues/2572",
+   "title": "JS: `num_redelivered` shows zero",
+   "class": "X"
+  },
+  {
+   "i": 251,
+   "url": "https://github.com/nats-io/nats-server/issues/3559",
+   "title": "opt_start_time causing previously purged messages to be redelivered from source on server stop/start",
+   "class": "C"
+  },
+  {
+   "i": 252,
+   "url": "https://github.com/nats-io/nats-server/issues/4288",
+   "title": "Manual redelivery message on push jetstream",
+   "class": "X"
+  },
+  {
+   "i": 253,
+   "url": "https://github.com/nats-io/nats-server/issues/6036",
+   "title": "Redelivery of already acknowledged messages during node reboot",
+   "class": "C"
+  },
+  {
+   "i": 254,
+   "url": "https://github.com/nats-io/nats-server/issues/6538",
+   "title": "Jetstream Interest Policy losing unacked messages after max redelivery when viewing messages [v2.10.25]",
+   "class": "X"
+  },
+  {
+   "i": 255,
+   "url": "https://github.com/nats-io/nats-server/issues/2729",
+   "title": "Introduce delay before redelivery of nacked messages",
+   "class": "X"
+  },
+  {
+   "i": 256,
+   "url": "https://github.com/nats-io/nats-server/issues/2876",
+   "title": "Non idempotent behavior with subscription",
+   "class": "X"
+  },
+  {
+   "i": 257,
+   "url": "https://github.com/nats-io/nats-server/issues/2527",
+   "title": "Should programmatically adding a stream be idempotent?",
+   "class": "X"
+  },
+  {
+   "i": 258,
+   "url": "https://github.com/confluentinc/librdkafka/issues/5698",
+   "title": "seek() overridden by stale END offset query from assign()",
+   "class": "R"
+  },
+  {
+   "i": 259,
+   "url": "https://github.com/confluentinc/librdkafka/issues/3619",
+   "title": "Highlevel consumer seek method takes more than 600ms for seeking end of the partition",
+   "class": "X"
+  },
+  {
+   "i": 260,
+   "url": "https://github.com/confluentinc/librdkafka/issues/3959",
+   "title": "assign->seek return Local: Erroneous state",
+   "class": "R"
+  },
+  {
+   "i": 261,
+   "url": "https://github.com/confluentinc/librdkafka/issues/3471",
+   "title": "Kafka consumer `seek` (before `pause`) doesn't work",
+   "class": "R"
+  },
+  {
+   "i": 262,
+   "url": "https://github.com/confluentinc/librdkafka/issues/2256",
+   "title": "Issue in seek operation, offset moved to beginning at times.",
+   "class": "R"
+  },
+  {
+   "i": 263,
+   "url": "https://github.com/confluentinc/librdkafka/issues/2965",
+   "title": "Using seek to consume messages backwards",
+   "class": "R"
+  },
+  {
+   "i": 264,
+   "url": "https://github.com/confluentinc/librdkafka/issues/3038",
+   "title": "rd_kafka_seek to high watermark doesn't work",
+   "class": "X"
+  },
+  {
+   "i": 265,
+   "url": "https://github.com/confluentinc/librdkafka/issues/2783",
+   "title": "how to seek to end with high level consumer",
+   "class": "X"
+  },
+  {
+   "i": 266,
+   "url": "https://github.com/confluentinc/librdkafka/issues/2238",
+   "title": "seek reset to OFFSET_END for invalid offset and returns no error",
+   "class": "R"
+  },
+  {
+   "i": 267,
+   "url": "https://github.com/confluentinc/librdkafka/issues/1925",
+   "title": "Seek with high-level consumer",
+   "class": "R"
+  },
+  {
+   "i": 268,
+   "url": "https://github.com/confluentinc/librdkafka/issues/1001",
+   "title": "Seek support in the new C++ Consumer",
+   "class": "R"
+  },
+  {
+   "i": 269,
+   "url": "https://github.com/confluentinc/librdkafka/issues/699",
+   "title": "Is there a seek in the c++ legacy consumer?",
+   "class": "R"
+  },
+  {
+   "i": 270,
+   "url": "https://github.com/confluentinc/librdkafka/issues/276",
+   "title": "Offset seek API",
+   "class": "R"
+  },
+  {
+   "i": 271,
+   "url": "https://github.com/confluentinc/librdkafka/issues/3511",
+   "title": "Look up the offsets for the given partitions by timestamp",
+   "class": "R"
+  },
+  {
+   "i": 272,
+   "url": "https://github.com/confluentinc/librdkafka/issues/1957",
+   "title": "\u3010Consumer\u3011look up offsets for the given partitions by timestamp",
+   "class": "R"
+  },
+  {
+   "i": 273,
+   "url": "https://github.com/confluentinc/librdkafka/issues/1907",
+   "title": "Look up the offsets for the given partitions by timestamp.",
+   "class": "R"
+  },
+  {
+   "i": 274,
+   "url": "https://github.com/confluentinc/librdkafka/issues/4755",
+   "title": "Add support for offsetsForTimes in mock handlers",
+   "class": "X"
+  },
+  {
+   "i": 275,
+   "url": "https://github.com/confluentinc/librdkafka/issues/3528",
+   "title": "offsetsForTimes failed with Local: All broker connections are down",
+   "class": "R"
+  },
+  {
+   "i": 276,
+   "url": "https://github.com/confluentinc/librdkafka/issues/1956",
+   "title": "offsetsForTimes returns ERROR('Local: Timed out')",
+   "class": "R"
+  },
+  {
+   "i": 277,
+   "url": "https://github.com/confluentinc/librdkafka/issues/3295",
+   "title": "offsetsForTimes fails with 'Local: Unknown partition'",
+   "class": "R"
+  },
+  {
+   "i": 278,
+   "url": "https://github.com/confluentinc/librdkafka/issues/3186",
+   "title": "offsetsForTimes() and assign()",
+   "class": "R"
+  },
+  {
+   "i": 279,
+   "url": "https://github.com/confluentinc/librdkafka/issues/1786",
+   "title": "Initial messages delayed after running offsetsForTimes",
+   "class": "R"
+  },
+  {
+   "i": 280,
+   "url": "https://github.com/confluentinc/librdkafka/issues/1917",
+   "title": "offsetsForTimes  returns ERROR('Local: Timed out')",
+   "class": "R"
+  },
+  {
+   "i": 281,
+   "url": "https://github.com/confluentinc/librdkafka/issues/1190",
+   "title": "offsetsForTimes failing for some TopicPartitions",
+   "class": "R"
+  },
+  {
+   "i": 282,
+   "url": "https://github.com/confluentinc/librdkafka/issues/952",
+   "title": "Possible race condition when calling offsetsForTimes in a rebalance_cb implementation",
+   "class": "R"
+  },
+  {
+   "i": 283,
+   "url": "https://github.com/confluentinc/confluent-kafka-go/issues/406",
+   "title": "StoreOffset after Seek does not have effect on the next message retrieved by Poll",
+   "class": "R"
+  },
+  {
+   "i": 284,
+   "url": "https://github.com/confluentinc/confluent-kafka-go/issues/1051",
+   "title": "Seeking guidance :: TopicPartitioner does not respect the partition settings; instead using the zero value of kafka.Message.TopicPartition.Partition",
+   "class": "X"
+  },
+  {
+   "i": 285,
+   "url": "https://github.com/confluentinc/confluent-kafka-go/issues/902",
+   "title": "Add SeekPartitions wrapper for rd_kafka_seek_partitions function to support seeking multiple partitions at a time",
+   "class": "R"
+  },
+  {
+   "i": 286,
+   "url": "https://github.com/confluentinc/confluent-kafka-go/issues/888",
+   "title": "Consumer.Seek or Consumer.Assign having issues",
+   "class": "R"
+  },
+  {
+   "i": 287,
+   "url": "https://github.com/confluentinc/confluent-kafka-go/issues/121",
+   "title": "Seek function not working",
+   "class": "R"
+  },
+  {
+   "i": 288,
+   "url": "https://github.com/confluentinc/confluent-kafka-go/issues/14",
+   "title": "Allow users to search offsets by timestamp on partitions",
+   "class": "R"
+  },
+  {
+   "i": 289,
+   "url": "https://github.com/confluentinc/confluent-kafka-go/issues/797",
+   "title": "OffsetsForTimes always get  Offset -1",
+   "class": "R"
+  },
+  {
+   "i": 290,
+   "url": "https://github.com/confluentinc/confluent-kafka-go/issues/312",
+   "title": "OffsetsForTimes",
+   "class": "R"
+  },
+  {
+   "i": 291,
+   "url": "https://github.com/confluentinc/confluent-kafka-go/issues/35",
+   "title": "offsetsForTimes - Is this supported in the library",
+   "class": "R"
+  },
+  {
+   "i": 292,
+   "url": "https://github.com/confluentinc/confluent-kafka-go/issues/175",
+   "title": "Resume results in reprocessing messages",
+   "class": "C"
+  },
+  {
+   "i": 293,
+   "url": "https://github.com/confluentinc/confluent-kafka-go/issues/192",
+   "title": "Reprocessed messages after a Pause and Resume",
+   "class": "C"
+  },
+  {
+   "i": 294,
+   "url": "https://github.com/confluentinc/confluent-kafka-go/issues/209",
+   "title": "Partition offset rewinds during rebalances",
+   "class": "C"
+  },
+  {
+   "i": 295,
+   "url": "https://github.com/confluentinc/confluent-kafka-python/issues/1323",
+   "title": "Implement `timeout` option for `seek`",
+   "class": "R"
+  },
+  {
+   "i": 296,
+   "url": "https://github.com/confluentinc/confluent-kafka-python/issues/1669",
+   "title": "assign() does NOT work inside on_assign-Callback if assignor is configured/seek() does NOT work inside on_assign-Callback",
+   "class": "R"
+  },
+  {
+   "i": 297,
+   "url": "https://github.com/confluentinc/confluent-kafka-python/issues/1270",
+   "title": "Use function consume  lost message after call seek",
+   "class": "R"
+  },
+  {
+   "i": 298,
+   "url": "https://github.com/confluentinc/confluent-kafka-python/issues/1571",
+   "title": "Position query reports offset as invalid after seek",
+   "class": "R"
+  },
+  {
+   "i": 299,
+   "url": "https://github.com/confluentinc/confluent-kafka-python/issues/1443",
+   "title": "Use seek to manually manage offset, consumer lose some messages",
+   "class": "R"
+  },
+  {
+   "i": 300,
+   "url": "https://github.com/confluentinc/confluent-kafka-python/issues/373",
+   "title": "seek - needs poll",
+   "class": "R"
+  },
+  {
+   "i": 301,
+   "url": "https://github.com/confluentinc/confluent-kafka-python/issues/528",
+   "title": "consumer.seek(TopicPartition(...)) raises KafkaException: KafkaError{code=_INV ...",
+   "class": "R"
+  },
+  {
+   "i": 302,
+   "url": "https://github.com/confluentinc/confluent-kafka-python/issues/164",
+   "title": "Expose seek functionality",
+   "class": "R"
+  },
+  {
+   "i": 303,
+   "url": "https://github.com/confluentinc/confluent-kafka-python/issues/95",
+   "title": "there is no consumer.seek() function like java client",
+   "class": "R"
+  },
+  {
+   "i": 304,
+   "url": "https://github.com/confluentinc/confluent-kafka-python/issues/1178",
+   "title": "Consumer.offsets_for_times() returns the same offset for different timestamps",
+   "class": "R"
+  },
+  {
+   "i": 305,
+   "url": "https://github.com/confluentinc/confluent-kafka-python/issues/934",
+   "title": "how to get offset by timestamp?",
+   "class": "R"
+  },
+  {
+   "i": 306,
+   "url": "https://github.com/confluentinc/confluent-kafka-python/issues/247",
+   "title": "`offsetsForTimes` support",
+   "class": "R"
+  },
+  {
+   "i": 307,
+   "url": "https://github.com/confluentinc/confluent-kafka-python/issues/672",
+   "title": "rewind capability",
+   "class": "R"
+  },
+  {
+   "i": 308,
+   "url": "https://github.com/IBM/sarama/issues/728",
+   "title": "Seeking to an offset on a partition that is already being consumed",
+   "class": "R"
+  },
+  {
+   "i": 309,
+   "url": "https://github.com/IBM/sarama/issues/2845",
+   "title": "How to reset partition's offset of topic for consumer group by timestamp, use the timestamp instead of the specify offset",
+   "class": "R"
+  },
+  {
+   "i": 310,
+   "url": "https://github.com/IBM/sarama/issues/831",
+   "title": "Get offset by timestamp, kafka 0.10",
+   "class": "R"
+  },
+  {
+   "i": 311,
+   "url": "https://github.com/IBM/sarama/issues/809",
+   "title": "offsetsForTimes - Is this supported in sarama ?",
+   "class": "R"
+  },
+  {
+   "i": 312,
+   "url": "https://github.com/IBM/sarama/issues/780",
+   "title": "MarkOffset rewind",
+   "class": "R"
+  },
+  {
+   "i": 313,
+   "url": "https://github.com/segmentio/kafka-go/issues/896",
+   "title": "Restarting Consumer replays consumed messages when GroupID is set",
+   "class": "C"
+  },
+  {
+   "i": 314,
+   "url": "https://github.com/segmentio/kafka-go/issues/787",
+   "title": "ReadBatch honor Seek / newest producers first",
+   "class": "R"
+  },
+  {
+   "i": 315,
+   "url": "https://github.com/segmentio/kafka-go/issues/558",
+   "title": "Seek return error at second time",
+   "class": "R"
+  },
+  {
+   "i": 316,
+   "url": "https://github.com/tulios/kafkajs/issues/585",
+   "title": "OffsetManager should use and expose resolveOffsets for tracking fetched offsets, to allow seeking behaviour to work correctly",
+   "class": "R"
+  },
+  {
+   "i": 317,
+   "url": "https://github.com/tulios/kafkajs/issues/1348",
+   "title": "Fail seeking after 1.16.0",
+   "class": "R"
+  },
+  {
+   "i": 318,
+   "url": "https://github.com/tulios/kafkajs/issues/653",
+   "title": "seek consumer to timstamp, ie offsetsForTimes functionality?",
+   "class": "R"
+  },
+  {
+   "i": 319,
+   "url": "https://github.com/tulios/kafkajs/issues/395",
+   "title": "Consumer.seek commits an offset, causing possible data and metadata loss",
+   "class": "R"
+  },
+  {
+   "i": 320,
+   "url": "https://github.com/tulios/kafkajs/issues/98",
+   "title": "Calling `seek` within `eachMessage` does not abort the current batch",
+   "class": "R"
+  },
+  {
+   "i": 321,
+   "url": "https://github.com/tulios/kafkajs/issues/1065",
+   "title": "Fetch topic offsets by timestamp - when timestamp out of range",
+   "class": "R"
+  },
+  {
+   "i": 322,
+   "url": "https://github.com/tulios/kafkajs/issues/946",
+   "title": "Throwing error out of eachBatch/eachMessage causes concurrent partitions to reprocess their offset",
+   "class": "C"
+  },
+  {
+   "i": 323,
+   "url": "https://github.com/redpanda-data/redpanda/issues/11045",
+   "title": "Prevent a new RP node replaying an old controller log from entering a decommission state",
+   "class": "X"
+  },
+  {
+   "i": 324,
+   "url": "https://github.com/redpanda-data/redpanda/issues/1450",
+   "title": "storage: warning while replaying logs on startup",
+   "class": "X"
+  },
+  {
+   "i": 325,
+   "url": "https://github.com/redpanda-data/redpanda/issues/2340",
+   "title": "refactor: generalize validation of raft configuration changes on replay",
+   "class": "X"
+  },
+  {
+   "i": 326,
+   "url": "https://github.com/redpanda-data/redpanda/issues/4082",
+   "title": "Prevent drain manager from flapping states on controller log replay",
+   "class": "X"
+  },
+  {
+   "i": 327,
+   "url": "https://github.com/redpanda-data/redpanda/issues/13614",
+   "title": "Broker becomes leader after restart before STM replay has finished",
+   "class": "X"
+  },
+  {
+   "i": 328,
+   "url": "https://github.com/redpanda-data/redpanda/issues/23955",
+   "title": "[v24.1.x] `archival`: bump offset if seeking undershoots",
+   "class": "X"
+  },
+  {
+   "i": 329,
+   "url": "https://github.com/redpanda-data/redpanda/issues/23956",
+   "title": "[v24.2.x] `archival`: bump offset if seeking undershoots",
+   "class": "X"
+  },
+  {
+   "i": 330,
+   "url": "https://github.com/redpanda-data/redpanda/issues/16612",
+   "title": "Incorrect seek() handling in 23.1.20",
+   "class": "R"
+  },
+  {
+   "i": 331,
+   "url": "https://github.com/redpanda-data/redpanda/issues/6234",
+   "title": "rpk group seek to future timestamp returns -1",
+   "class": "R"
+  },
+  {
+   "i": 332,
+   "url": "https://github.com/redpanda-data/redpanda/issues/6604",
+   "title": "storage: fix CreateTime handling in timestamp seek, max offset handling in timequery",
+   "class": "R"
+  },
+  {
+   "i": 333,
+   "url": "https://github.com/redpanda-data/redpanda/issues/5277",
+   "title": "Wrong error message for rpk seek on non-empty group",
+   "class": "R"
+  },
+  {
+   "i": 334,
+   "url": "https://github.com/apache/pulsar/issues/26374",
+   "title": "[Bug] Pending-ack replay hot-loops on read failures it does not classify, monopolizing a transaction replay thread",
+   "class": "X"
+  },
+  {
+   "i": 335,
+   "url": "https://github.com/apache/pulsar/issues/26368",
+   "title": "[Bug] Transaction pending-ack replay loop can spin forever, blocking every subscription on the same executor thread",
+   "class": "X"
+  },
+  {
+   "i": 336,
+   "url": "https://github.com/apache/pulsar/issues/23845",
+   "title": "[Bug] Key_Shared subscription doesn't always deliver messages from the replay queue after a consumer disconnects and leaves a backlog unless new messages are produced",
+   "class": "X"
+  },
+  {
+   "i": 337,
+   "url": "https://github.com/apache/pulsar/issues/23205",
+   "title": "[feat] Add topic stats and metrics for observing message replay behavior and Key_Shared filtering/blocking behavior",
+   "class": "X"
+  },
+  {
+   "i": 338,
+   "url": "https://github.com/apache/pulsar/issues/23003",
+   "title": "[Bug][broker] MessageDeduplication replay timeout would cause topic loading stuck and become unavailable",
+   "class": "X"
+  },
+  {
+   "i": 339,
+   "url": "https://github.com/apache/pulsar/issues/19814",
+   "title": "[Bug] [txn] Consumer can receive txn aborted message when readType is replay",
+   "class": "X"
+  },
+  {
+   "i": 340,
+   "url": "https://github.com/apache/pulsar/issues/27768",
+   "title": "[Bug] Java multi-topic consumer can discard buffered messages on an invalid seek position",
+   "class": "R"
+  },
+  {
+   "i": 341,
+   "url": "https://github.com/apache/pulsar/issues/23917",
+   "title": "[Bug] readNext() hangs if you configure a Pulsar Reader with MessageId.earliest and seek() before reading",
+   "class": "R"
+  },
+  {
+   "i": 342,
+   "url": "https://github.com/apache/pulsar/issues/27695",
+   "title": "[Bug] Java multi-topic consumer can discard a replacement partition consumer\u2019s messages during seek",
+   "class": "R"
+  },
+  {
+   "i": 343,
+   "url": "https://github.com/apache/pulsar/issues/27165",
+   "title": "[Bug] Seeking one partition drops the other partitions' buffered messages",
+   "class": "R"
+  },
+  {
+   "i": 344,
+   "url": "https://github.com/apache/pulsar/issues/26727",
+   "title": "[Bug] Return flow-control permit when client seek by messageID",
+   "class": "R"
+  },
+  {
+   "i": 345,
+   "url": "https://github.com/apache/pulsar/issues/20703",
+   "title": "Seek for Websocket Consumer API",
+   "class": "R"
+  },
+  {
+   "i": 346,
+   "url": "https://github.com/apache/pulsar/issues/10671",
+   "title": "Race condition with Reader.seek()",
+   "class": "R"
+  },
+  {
+   "i": 347,
+   "url": "https://github.com/apache/pulsar/issues/10630",
+   "title": "Seek fails with partitioned topics and SubscriptionInitialPosition.Earliest",
+   "class": "R"
+  },
+  {
+   "i": 348,
+   "url": "https://github.com/apache/pulsar/issues/16757",
+   "title": "PIP 194 : Pulsar client: seek command add epoch",
+   "class": "R"
+  },
+  {
+   "i": 349,
+   "url": "https://github.com/apache/pulsar/issues/10488",
+   "title": "Add ability to seek from current position in Reader interface",
+   "class": "R"
+  },
+  {
+   "i": 350,
+   "url": "https://github.com/apache/pulsar/issues/6847",
+   "title": "Reader skips over large block of messages after calling `seek`",
+   "class": "R"
+  },
+  {
+   "i": 351,
+   "url": "https://github.com/apache/pulsar/issues/22208",
+   "title": "[Bug] Messages lost if a multi-topics consumer does not receive all messages after seek",
+   "class": "R"
+  },
+  {
+   "i": 352,
+   "url": "https://github.com/apache/pulsar/issues/24047",
+   "title": "[Improve] Correct the anti-intuitive behavior of `seek` when `startMessageInclusive()` is configured",
+   "class": "R"
+  },
+  {
+   "i": 353,
+   "url": "https://github.com/apache/pulsar/issues/26304",
+   "title": "[Bug] Durable cursor reset (seek / reset-cursor) can be silently discarded while reporting success when another mark-delete is queued after it",
+   "class": "R"
+  },
+  {
+   "i": 354,
+   "url": "https://github.com/apache/pulsar/issues/25653",
+   "title": "Implement seek on admin API (remove from data API)",
+   "class": "R"
+  },
+  {
+   "i": 355,
+   "url": "https://github.com/apache/pulsar/issues/25279",
+   "title": "[Bug][compaction] Compaction phase 2 always fails with ConnectException because seek races with consumer disconnect",
+   "class": "X"
+  },
+  {
+   "i": 356,
+   "url": "https://github.com/apache/pulsar/issues/22129",
+   "title": "Optimise seeking by timestamp",
+   "class": "R"
+  },
+  {
+   "i": 357,
+   "url": "https://github.com/apache/pulsar/issues/23910",
+   "title": "[Bug] Seek on a timestamp causes the subscription to be resetted to the earliest position.",
+   "class": "R"
+  },
+  {
+   "i": 358,
+   "url": "https://github.com/apache/pulsar/issues/23501",
+   "title": "[Bug] Reader.hasMessageAvailable return wrong value after seeking by timestamp with startMessageIdInclusive",
+   "class": "R"
+  },
+  {
+   "i": 359,
+   "url": "https://github.com/apache/pulsar/issues/19671",
+   "title": "[Bug] Java Client's Seek Logic Not Threadsafe",
+   "class": "R"
+  },
+  {
+   "i": 360,
+   "url": "https://github.com/apache/pulsar/issues/7796",
+   "title": "`Reader#hasMessageAvailable` give wrong value after `Reader#seek`",
+   "class": "R"
+  },
+  {
+   "i": 361,
+   "url": "https://github.com/apache/pulsar/issues/6556",
+   "title": "java-client:2.4.0 consumer seek by time no use, still consume from earliest message",
+   "class": "R"
+  },
+  {
+   "i": 362,
+   "url": "https://github.com/apache/pulsar/issues/17186",
+   "title": "[feature request] C++ and Python support inclusive seek",
+   "class": "R"
+  },
+  {
+   "i": 363,
+   "url": "https://github.com/apache/pulsar/issues/16761",
+   "title": "[C++] getLastMessageIdAsync returns ResultNotConnected after seek",
+   "class": "R"
+  },
+  {
+   "i": 364,
+   "url": "https://github.com/apache/pulsar/issues/16431",
+   "title": "support seek by MessageId in MultiTopicsConsumerImpl",
+   "class": "R"
+  },
+  {
+   "i": 365,
+   "url": "https://github.com/apache/pulsar/issues/7775",
+   "title": "seeking on a timestamp, blocks the reader",
+   "class": "R"
+  },
+  {
+   "i": 366,
+   "url": "https://github.com/apache/pulsar/issues/12234",
+   "title": "[PIP 101] Add seek by index feature for consumer",
+   "class": "R"
+  },
+  {
+   "i": 367,
+   "url": "https://github.com/apache/pulsar/issues/9873",
+   "title": "admin getMessageById vs api seek+readnext Performance difference",
+   "class": "R"
+  },
+  {
+   "i": 368,
+   "url": "https://github.com/apache/pulsar/issues/3643",
+   "title": "[client] Support seek at partitioned topic",
+   "class": "R"
+  },
+  {
+   "i": 369,
+   "url": "https://github.com/apache/pulsar/issues/5073",
+   "title": "java-client: Consumer closed after using seek(timestamp)",
+   "class": "R"
+  },
+  {
+   "i": 370,
+   "url": "https://github.com/apache/pulsar/issues/6344",
+   "title": "[Reader] seek to batch messageId went wrong in 2.5.0",
+   "class": "R"
+  },
+  {
+   "i": 371,
+   "url": "https://github.com/apache/pulsar/issues/5541",
+   "title": "Python API: seek(eventtime)",
+   "class": "R"
+  },
+  {
+   "i": 372,
+   "url": "https://github.com/apache/pulsar/issues/3446",
+   "title": "Support Time Index to support seeking based on time in reader interface.",
+   "class": "R"
+  },
+  {
+   "i": 373,
+   "url": "https://github.com/apache/pulsar/issues/26113",
+   "title": "[Bug] Geo-replication can silently drop a message when a head-of-queue send failure rewinds the cursor after later pipelined messages already persisted",
+   "class": "X"
+  },
+  {
+   "i": 374,
+   "url": "https://github.com/nats-io/nats-server/issues/8738",
+   "title": "R3 interest stream: followers pause quorum (applied 100k behind commit) and catch-up loops on snapshot replay at ~1.4k msg/s on idle hardware after cluster restart (2.14.6)",
+   "class": "X"
+  },
+  {
+   "i": 375,
+   "url": "https://github.com/nats-io/nats-server/issues/5072",
+   "title": "Replaying messages on a topic  stream with a lot of message is very slow if they are at the end of the stream",
+   "class": "R"
+  },
+  {
+   "i": 376,
+   "url": "https://github.com/nats-io/nats-server/issues/7353",
+   "title": "JetStream timestamp seek: make `GetSeqFromTime` O(log n) and fix nil-mid deletion edge case",
+   "class": "R"
+  },
+  {
+   "i": 377,
+   "url": "https://github.com/nats-io/nats-server/issues/4379",
+   "title": "Seeking Guidance on Configuring JetStream and MQTT in NATS",
+   "class": "X"
+  }
+ ]
+}

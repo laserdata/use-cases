@@ -1,0 +1,58 @@
+Live-event fan-out: representative public issues (title-match GitHub search, 10 streaming repos, run 2026-12-03).
+Every issue below is classified on-topic in github_classified.csv (counts in issue_counts.json); numbers quoted from the issue bodies.
+
+== 1. fanout (many consumers / groups / subscribers on the same data) ==
+- "`nats: context deadline exceeded` error when reaching a large number of consumers around 50-60K consumers." (2024-07)
+  https://github.com/nats-io/nats-server/issues/5609
+  > "when the number of consumers increases to a threshold ranging from 50-60K consumers, I constantly get the error `nats: context deadline exceeded`"
+- "Redpanda crashes when high number of consumers are killed" (2022-06)
+  https://github.com/redpanda-data/redpanda/issues/5056
+  > "there were 20K consumers - 4k consumers each in 5CG"
+- "Out of Memory with many consumers" (2019-12)
+  https://github.com/apache/pulsar/issues/5896
+  > "4 producers and many consumers (1000s) we are getting out of memory errors"
+- "Slow backlog draining with high fanout topics" (2021-10)
+  https://github.com/apache/pulsar/issues/12257
+  > "msgRateIn : 6K, msgRateOut: 4.5K, local-backlog: 3M"
+- "Key value store access degrades with many consumers doing updates"
+  https://github.com/nats-io/nats-server/issues/3693
+  > "1 thread to publish + 1 thread to consume - total time about 4 seconds ... 1 thread to publish + 4 threads to consume - total time about 10 seconds"
+
+== 2. tail_latency_spike (latency / lag spikes, slow consumers) ==
+- "Intermittent Message Latency in Consumer" (2025-12)
+  https://github.com/confluentinc/librdkafka/issues/5284
+  > "most messages are received within about 10ms, but occasionally messages are delayed by more than 1 second"
+- "Latency spikes after updating 2.7.4 => 2.8.4"
+  https://github.com/nats-io/nats-server/issues/3322
+  > "95% latency grew from 100 to 130 ms, 99% latency from 160 to 380 ms"
+- "Continuous throughput of messages results in semi-random latency spikes"
+  https://github.com/confluentinc/librdkafka/issues/1862
+  > "I need to consume all these messages within a timely manner (eg, max 75 ms) after production"
+- "Performance degradation with slow consumers [v2.9.X, v2.10.X]" (2024-05)
+  https://github.com/nats-io/nats-server/issues/5394
+  > "about 30% degradation of the incoming messages when the slow consumer connected, and about 50% after the second one"
+- "Slow consumer causes messages delay in other clients"
+  https://github.com/nats-io/nats-server/issues/2631
+- "[performance] Intermittent Pub Latency Spikes"
+  https://github.com/apache/pulsar/issues/15792
+  > "max latency spikes > 200ms"
+
+== 3. reconnect (reconnect waves; messages lost, stuck or out of order after reconnect) ==
+- "[Bug][broker] Key_Shared delivers a key's message after a newer one when consumers reconnect ..."
+  https://github.com/apache/pulsar/issues/26867
+  > "1,000 msg/s, 30 topics, 20 Key_Shared subscriptions per topic, each consumed by 10 pods ... 6,000 consumers"
+- "[Bug] Broker runs out of heap when Key_Shared consumers reconnect after their connections vanish silently"
+  https://github.com/apache/pulsar/issues/26862
+  > "keeps the old consumers registered until its keep-alive finds the old connections dead, 30–60 s later"
+- "[Bug] Shared subscription throughput can remain 30–40% lower after frequent consumer reconnects"
+  https://github.com/apache/pulsar/issues/26288
+- "[Bug] Subscription consumption stuck on consumer reconnect" (2023-09)
+  https://github.com/apache/pulsar/issues/21199
+  > "5 subscriptions, each has 12 consumers"
+- "lose messages when consumer reconnect" (2019-10)
+  https://github.com/confluentinc/confluent-kafka-go/issues/381
+- "are subscriptions lost on reconnect?" (2016-02)
+  https://github.com/nats-io/nats-server/issues/193
+- "[Bug] PIP-379 Key_Shared implementation can deliver messages out-of-order ..."
+  https://github.com/apache/pulsar/issues/23870
+  > "There are message ordering issues in 25%-40% of the test runs"

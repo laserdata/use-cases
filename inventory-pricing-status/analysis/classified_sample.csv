@@ -1,0 +1,303 @@
+source,id,url,title,matched_by,label
+github,https://github.com/redpanda-data/redpanda/issues/3531,https://github.com/redpanda-data/redpanda/issues/3531,Assert failure: (../../../src/v/raft/consensus.cc:2100) 'lstats.committed_offset >= _flushed_offset',view_rebuild,unrelated
+github,https://github.com/apache/pulsar/issues/10671,https://github.com/apache/pulsar/issues/10671,Race condition with Reader.seek(),view_rebuild,view_rebuild
+github,https://github.com/redpanda-data/redpanda/issues/17994,https://github.com/redpanda-data/redpanda/issues/17994,CI Failure (`TooManyBuckets`) in `ManyPartitionsTest.test_many_partitions_tiered_storage`,view_rebuild,unrelated
+github,https://github.com/tulios/kafkajs/issues/794,https://github.com/tulios/kafkajs/issues/794,"What does ""No active topic partitions"" mean?",spike_lag,unrelated
+github,https://github.com/redpanda-data/redpanda/issues/3376,https://github.com/redpanda-data/redpanda/issues/3376,assert - Assert failure: (../../../src/v/archival/service.cc:530) '_as.abort_requested() || _gate.is_closed()' Upload loop is not stopped properly,view_rebuild,unrelated
+github,https://github.com/redpanda-data/redpanda/issues/3052,https://github.com/redpanda-data/redpanda/issues/3052,New cloud defaults,spike_lag,unrelated
+github,https://github.com/apache/pulsar/issues/19665,https://github.com/apache/pulsar/issues/19665,PIP-252: Configurable compact topic retention,view_rebuild,unrelated
+github,https://github.com/apache/pulsar/issues/25861,https://github.com/apache/pulsar/issues/25861,[Bug] Geo-replication V2 dedup watermark can be lost after target topic reload,view_rebuild,unrelated
+github,https://github.com/apache/pulsar/issues/10167,https://github.com/apache/pulsar/issues/10167,consumer stucked after adding new  consumers to the KEY_SHARED subscriptions,key_order,unrelated
+github,https://github.com/redpanda-data/redpanda/issues/30871,https://github.com/redpanda-data/redpanda/issues/30871,[v25.2.x] k/s/group_manager: fix inflated consumer group lag after log truncation,spike_lag,unrelated
+github,https://github.com/redpanda-data/redpanda/issues/3038,https://github.com/redpanda-data/redpanda/issues/3038,Support 5-items wide deduplication window for the idempotent producers,key_order,unrelated
+github,https://github.com/IBM/sarama/issues/1840,https://github.com/IBM/sarama/issues/1840,Consume and ack messages in parallel out of order,key_order,unrelated
+github,https://github.com/IBM/sarama/issues/848,https://github.com/IBM/sarama/issues/848,Stop at end of topic/partition,view_rebuild,view_rebuild
+github,https://github.com/redpanda-data/redpanda/issues/15201,https://github.com/redpanda-data/redpanda/issues/15201,assertion in controller log flush,view_rebuild,unrelated
+github,https://github.com/confluentinc/confluent-kafka-go/issues/1350,https://github.com/confluentinc/confluent-kafka-go/issues/1350,Frequent broker disconnection [DUPLICATED],spike_lag,unrelated
+github,https://github.com/apache/pulsar/issues/9352,https://github.com/apache/pulsar/issues/9352,New Subscription mode: key_block,key_order,unrelated
+github,https://github.com/redpanda-data/redpanda/issues/4327,https://github.com/redpanda-data/redpanda/issues/4327,Consumer group indefinite rebalance with 7k members,view_rebuild,unrelated
+github,https://github.com/apache/pulsar/issues/8282,https://github.com/apache/pulsar/issues/8282,Topic compaction fails with S3 tiered storage,view_rebuild,unrelated
+github,https://github.com/apache/pulsar/issues/6995,https://github.com/apache/pulsar/issues/6995,Decouple original topic and compacted topic retention policies,view_rebuild,unrelated
+github,https://github.com/redpanda-data/redpanda/issues/13183,https://github.com/redpanda-data/redpanda/issues/13183,CI Failure (More than one metric matched 'successful_uploads') in `CloudStorageCompactionTest.test_read_from_replica`,view_rebuild,unrelated
+github,https://github.com/apache/pulsar/issues/23920,https://github.com/apache/pulsar/issues/23920,[Bug] Producers getting timed out intermittently,key_order,unrelated
+github,https://github.com/twmb/franz-go/issues/1047,https://github.com/twmb/franz-go/issues/1047,minimize memory usage for kadm Lag function,spike_lag,unrelated
+github,https://github.com/IBM/sarama/issues/2135,https://github.com/IBM/sarama/issues/2135,"Why is there three partitions and one consumer under the distribution strategy of the balancestrategyrange of the consumergroup? At this time, the consumer is always assigned the same partition",spike_lag,unrelated
+github,https://github.com/nats-io/nats-server/issues/4855,https://github.com/nats-io/nats-server/issues/4855,Enable ordered delivery and processing of messages per stream by NATS in a seamless way to the applications,key_order,key_order
+github,https://github.com/strimzi/strimzi-kafka-operator/issues/9847,https://github.com/strimzi/strimzi-kafka-operator/issues/9847,Strimzi mirrormaker2 consumer offset not getting synced properly.,spike_lag,unrelated
+github,https://github.com/segmentio/kafka-go/issues/439,https://github.com/segmentio/kafka-go/issues/439,Back to back-offset commits occur out of order,key_order,key_order
+github,https://github.com/apache/pulsar/issues/14882,https://github.com/apache/pulsar/issues/14882,Compaction stop on topic __transaction_buffer_snapshot,view_rebuild,unrelated
+github,https://github.com/confluentinc/confluent-kafka-python/issues/11,https://github.com/confluentinc/confluent-kafka-python/issues/11,Auto Offset Reset for existing Consumer Group,view_rebuild,unrelated
+github,https://github.com/confluentinc/confluent-kafka-python/issues/1275,https://github.com/confluentinc/confluent-kafka-python/issues/1275,How to correctly handle a message.error() for a corrupted message vs retryable error ?,key_order,unrelated
+github,https://github.com/apache/pulsar/issues/15100,https://github.com/apache/pulsar/issues/15100,"[Go, Functions] Panic while goInstance.ackInputMessage",key_order,unrelated
+github,https://github.com/apache/pulsar/issues/4077,https://github.com/apache/pulsar/issues/4077,PIP-34 New subscription type Key_Shared,key_order,unrelated
+github,https://github.com/segmentio/kafka-go/issues/365,https://github.com/segmentio/kafka-go/issues/365, the kafka reader is reading before the first offset ,spike_lag,unrelated
+github,https://github.com/IBM/sarama/issues/2619,https://github.com/IBM/sarama/issues/2619,AsyncProducer produces messages in out-of-order when retries happen,key_order,key_order
+github,https://github.com/tulios/kafkajs/issues/598,https://github.com/tulios/kafkajs/issues/598,KafkaJSProtocolError: The broker received an out of order sequence number,key_order,key_order
+github,https://github.com/redpanda-data/redpanda/issues/9127,https://github.com/redpanda-data/redpanda/issues/9127,[v22.3.4] Segfault (possibly during segment removal?),view_rebuild,unrelated
+github,https://github.com/twmb/franz-go/issues/1474,https://github.com/twmb/franz-go/issues/1474,share acks sent out of offset order with transaction markers (INVALID_REQUEST),key_order,unrelated
+github,https://github.com/redpanda-data/redpanda/issues/17711,https://github.com/redpanda-data/redpanda/issues/17711,Add descriptions of loggers in CLI output,view_rebuild,unrelated
+github,https://github.com/apache/pulsar/issues/6841,https://github.com/apache/pulsar/issues/6841,autoSkipNonRecoverableData config in broker.conf does not work ,view_rebuild,unrelated
+github,https://github.com/apache/pulsar/issues/12482,https://github.com/apache/pulsar/issues/12482,[Transaction]Offload Transaction Data,key_order,unrelated
+github,https://github.com/confluentinc/librdkafka/issues/4146,https://github.com/confluentinc/librdkafka/issues/4146,Producer perf differences with acks=all and different max.in.flight values,spike_lag,unrelated
+github,https://github.com/confluentinc/librdkafka/issues/2588,https://github.com/confluentinc/librdkafka/issues/2588,rd_kafka_query_watermark_offsets API hang forever,view_rebuild,unrelated
+github,https://github.com/confluentinc/confluent-kafka-go/issues/1319,https://github.com/confluentinc/confluent-kafka-go/issues/1319,[Question] The best way to efficiently produce messages while ensuring their order,key_order,key_order
+github,https://github.com/confluentinc/confluent-kafka-go/issues/511,https://github.com/confluentinc/confluent-kafka-go/issues/511,Programmatically Resetting Offset Not Committing,spike_lag,view_rebuild
+github,https://github.com/apache/pulsar/issues/26843,https://github.com/apache/pulsar/issues/26843,[Bug] V5 checkpoint consumer groups don't preserve per-key order across segment splits and merges,key_order,key_order
+github,https://github.com/apache/pulsar/issues/15380,https://github.com/apache/pulsar/issues/15380,"[Doc] Terminology? Message Key, Partition Key, Ordering Key",key_order,unrelated
+github,https://github.com/redpanda-data/redpanda/issues/21628,https://github.com/redpanda-data/redpanda/issues/21628,"CI Failure (key symptom) in `ManyPartitionsTest.test_many_partitions_compacted`
+",view_rebuild,unrelated
+github,https://github.com/IBM/sarama/issues/992,https://github.com/IBM/sarama/issues/992,Sarama errors connection when Kafka broker replies come out of order,key_order,unrelated
+github,https://github.com/apache/pulsar/issues/23245,https://github.com/apache/pulsar/issues/23245,[Bug] Topic compaction causes subscription backlog growth,view_rebuild,unrelated
+github,https://github.com/confluentinc/confluent-kafka-go/issues/830,https://github.com/confluentinc/confluent-kafka-go/issues/830,Local: Fatal error - For Messages Sent From Idempotent  Producer,key_order,unrelated
+github,https://github.com/IBM/sarama/issues/1893,https://github.com/IBM/sarama/issues/1893,MarkOffset then exiting with AutoCommit false still commits offset,spike_lag,unrelated
+github,https://github.com/confluentinc/confluent-kafka-go/issues/85,https://github.com/confluentinc/confluent-kafka-go/issues/85,could not determine kind of name for ...,key_order,unrelated
+github,https://github.com/confluentinc/confluent-kafka-javascript/issues/222,https://github.com/confluentinc/confluent-kafka-javascript/issues/222,EachBatch called on the same partition at the same time,key_order,key_order
+github,https://github.com/tulios/kafkajs/issues/375,https://github.com/tulios/kafkajs/issues/375," The group is rebalancing, re-joining",key_order,unrelated
+github,https://github.com/apache/pulsar/issues/25279,https://github.com/apache/pulsar/issues/25279,[Bug][compaction] Compaction phase 2 always fails with ConnectException because seek races with consumer disconnect,view_rebuild,unrelated
+github,https://github.com/redpanda-data/redpanda/issues/18672,https://github.com/redpanda-data/redpanda/issues/18672,"CI Failure (key symptom) in `ManyPartitionsTest.test_many_partitions_tiered_storage`
+",view_rebuild,unrelated
+github,https://github.com/confluentinc/confluent-kafka-javascript/issues/326,https://github.com/confluentinc/confluent-kafka-javascript/issues/326,CPU spike when using eachMessage,key_order,unrelated
+github,https://github.com/nats-io/nats-server/issues/3948,https://github.com/nats-io/nats-server/issues/3948,JetStream latency spikes with DiscardOld,spike_lag,spike_lag
+github,https://github.com/confluentinc/confluent-kafka-go/issues/126,https://github.com/confluentinc/confluent-kafka-go/issues/126,Receive ProduceResponse only after timed out ,key_order,unrelated
+github,https://github.com/confluentinc/confluent-kafka-python/issues/970,https://github.com/confluentinc/confluent-kafka-python/issues/970,Consumer.consume() stops returning messages,spike_lag,unrelated
+github,https://github.com/apache/pulsar/issues/12267,https://github.com/apache/pulsar/issues/12267,[PIP 102] Pulsar Watermarking,key_order+view_rebuild,unrelated
+github,https://github.com/segmentio/kafka-go/issues/646,https://github.com/segmentio/kafka-go/issues/646,Partition changes picked up but not subscribed to?,view_rebuild,unrelated
+github,https://github.com/apache/pulsar/issues/19007,https://github.com/apache/pulsar/issues/19007,[Bug] TableView does not support reading from encrypted topics,view_rebuild,view_rebuild
+github,https://github.com/nats-io/nats-server/issues/4480,https://github.com/nats-io/nats-server/issues/4480,Frequent leader election,spike_lag,unrelated
+github,https://github.com/confluentinc/librdkafka/issues/4956,https://github.com/confluentinc/librdkafka/issues/4956,gzip and snappy compression not working when min Produce RPC version is set to 3 on broker side,view_rebuild,unrelated
+github,https://github.com/confluentinc/librdkafka/issues/831,https://github.com/confluentinc/librdkafka/issues/831,Producer message order,key_order,key_order
+github,https://github.com/tulios/kafkajs/issues/562,https://github.com/tulios/kafkajs/issues/562,"Consumer offset ""stuck"" on log compacted messages",view_rebuild,view_rebuild
+github,https://github.com/twmb/franz-go/issues/915,https://github.com/twmb/franz-go/issues/915,Idempotency enabled + maxProduceInflight <=5 not allowed,key_order,unrelated
+github,https://github.com/confluentinc/librdkafka/issues/333,https://github.com/confluentinc/librdkafka/issues/333,How to retrieve topic name from rd_kafka_message_t on producer client.,key_order,unrelated
+github,https://github.com/redpanda-data/redpanda/issues/369,https://github.com/redpanda-data/redpanda/issues/369,Failure in `test_recreated_topic_does_not_lose_data` (AddressSanitizer),view_rebuild,unrelated
+github,https://github.com/redpanda-data/redpanda/issues/3552,https://github.com/redpanda-data/redpanda/issues/3552,Idempotency doesn't work with compaction,view_rebuild,unrelated
+github,https://github.com/IBM/sarama/issues/2982,https://github.com/IBM/sarama/issues/2982,Consumer group doesn't fetch correctly,spike_lag,unrelated
+github,https://github.com/IBM/sarama/issues/2243,https://github.com/IBM/sarama/issues/2243,BalanceStrategyRange does not behave like Java / librdkafka,key_order,unrelated
+github,https://github.com/redpanda-data/redpanda/issues/9525,https://github.com/redpanda-data/redpanda/issues/9525,storage: clamp local.retention.target.bytes to 2x segment size for compacted topics,view_rebuild,unrelated
+github,https://github.com/apache/pulsar/issues/26229,https://github.com/apache/pulsar/issues/26229,[Bug] Admin API getMessageById returns 500 Internal Server Error when message properties exceed response header default 8KB limit,key_order,unrelated
+github,https://github.com/redpanda-data/redpanda/issues/6377,https://github.com/redpanda-data/redpanda/issues/6377,Implement re-uploading logic,view_rebuild,unrelated
+github,https://github.com/confluentinc/librdkafka/issues/5586,https://github.com/confluentinc/librdkafka/issues/5586,OffsetFetch request-level NOT_COORDINATOR leaves partition in .queried; fetcher never starts and never retries,spike_lag,unrelated
+github,https://github.com/redpanda-data/redpanda/issues/1976,https://github.com/redpanda-data/redpanda/issues/1976,"storage: ""Detected corrupt or missing index"" under low memory conditions",view_rebuild,unrelated
+github,https://github.com/confluentinc/librdkafka/issues/1907,https://github.com/confluentinc/librdkafka/issues/1907,Look up the offsets for the given partitions by timestamp.,view_rebuild,view_rebuild
+github,https://github.com/redpanda-data/redpanda/issues/1793,https://github.com/redpanda-data/redpanda/issues/1793,Periodic read stalls when reading from compacted topic with very high cardinality,view_rebuild,view_rebuild
+github,https://github.com/confluentinc/confluent-kafka-go/issues/405,https://github.com/confluentinc/confluent-kafka-go/issues/405,Commit message failure due to continuous re-balancing of groups,view_rebuild,unrelated
+github,https://github.com/redpanda-data/redpanda/issues/6433,https://github.com/redpanda-data/redpanda/issues/6433,Adjacent segment merging for segments in S3,view_rebuild,unrelated
+github,https://github.com/nats-io/nats-server/issues/8884,https://github.com/nats-io/nats-server/issues/8884,"Rotating the JetStream encryption key with prev_encryption_key re-keys blocks lazily, never re-keys consumers, and a later boot deletes unconverted blocks",key_order,unrelated
+github,https://github.com/confluentinc/librdkafka/issues/546,https://github.com/confluentinc/librdkafka/issues/546,Change default partitioner to consistent?,key_order,key_order
+github,https://github.com/apache/pulsar/issues/15070,https://github.com/apache/pulsar/issues/15070,Reader unusable: Exclusive consumer is already connected,view_rebuild,unrelated
+github,https://github.com/confluentinc/confluent-kafka-python/issues/670,https://github.com/confluentinc/confluent-kafka-python/issues/670,How to capture record-lag-max metric   for consumer?,spike_lag,unrelated
+github,https://github.com/redpanda-data/redpanda/issues/1601,https://github.com/redpanda-data/redpanda/issues/1601,rpk wasm deploy: upsert as default behavior,view_rebuild,unrelated
+github,https://github.com/confluentinc/librdkafka/issues/4783,https://github.com/confluentinc/librdkafka/issues/4783,cooperative-sticky `performReassignments` can get stuck in an infinite loop,view_rebuild,unrelated
+github,https://github.com/apache/pulsar/issues/26304,https://github.com/apache/pulsar/issues/26304,[Bug] Durable cursor reset (seek / reset-cursor) can be silently discarded while reporting success when another mark-delete is queued after it,view_rebuild,view_rebuild
+github,https://github.com/redpanda-data/redpanda/issues/4261,https://github.com/redpanda-data/redpanda/issues/4261,The broker received an out of order sequence number.,key_order,key_order
+github,https://github.com/tulios/kafkajs/issues/1072,https://github.com/tulios/kafkajs/issues/1072,"Consumer offset ""stuck"" on certain partitions",view_rebuild,unrelated
+github,https://github.com/tulios/kafkajs/issues/1435,https://github.com/tulios/kafkajs/issues/1435,Intermittent Connection Timeouts with Lambda Producer using IAM Auth,spike_lag,unrelated
+github,https://github.com/apache/pulsar/issues/2003,https://github.com/apache/pulsar/issues/2003,Improve documentation of `RedeliverUnacknowledgedMessages`,key_order,unrelated
+github,https://github.com/apache/pulsar/issues/6751,https://github.com/apache/pulsar/issues/6751,org.apache.bookkeeper.proto.WriteEntryProcessor - Attempt to write to fenced ledger,view_rebuild,unrelated
+github,https://github.com/apache/pulsar/issues/24967,https://github.com/apache/pulsar/issues/24967,[Bug] Nondeterministic Ordering in SchemaInfoTest,key_order,unrelated
+github,https://github.com/twmb/franz-go/issues/796,https://github.com/twmb/franz-go/issues/796,Want to delete the consumer group after processing records from kafka,spike_lag,unrelated
+github,https://github.com/confluentinc/confluent-kafka-python/issues/999,https://github.com/confluentinc/confluent-kafka-python/issues/999,How to integrate the sasl_ssl configuration of Java client to the python client,key_order,unrelated
+github,https://github.com/confluentinc/confluent-kafka-go/issues/330,https://github.com/confluentinc/confluent-kafka-go/issues/330,Find the match between sent and acknowledged messages in producer,key_order,unrelated
+github,https://github.com/confluentinc/librdkafka/issues/2755,https://github.com/confluentinc/librdkafka/issues/2755,Statistics - Event Hubs - Duplicate partition keys under a single topic,spike_lag,unrelated
+github,https://github.com/apache/pulsar/issues/8077,https://github.com/apache/pulsar/issues/8077,ERROR org.apache.bookkeeper.replication.ReplicationWorker - UnavailableException while replicating fragments,view_rebuild,unrelated
+github,https://github.com/nats-io/nats-server/issues/8738,https://github.com/nats-io/nats-server/issues/8738,R3 interest stream: followers pause quorum (applied 100k behind commit) and catch-up loops on snapshot replay at ~1.4k msg/s on idle hardware after cluster restart (2.14.6),spike_lag,unrelated
+stackoverflow,63704988,https://stackoverflow.com/q/63704988,How to remove a Kafka consumer group from a specific topic?,spike_lag,unrelated
+stackoverflow,48667706,https://stackoverflow.com/q/48667706,Kafka Streams Application Updates,key_order,unrelated
+stackoverflow,73634196,https://stackoverflow.com/q/73634196,Kafka starts throwing replication factor error as soon as spring boot app connects to it,view_rebuild,unrelated
+stackoverflow,52991177,https://stackoverflow.com/q/52991177,Can we have sequential processing of messages with Kafka Streams API?,key_order,key_order
+stackoverflow,62177611,https://stackoverflow.com/q/62177611,Polling consumer group lag over HTTP in Kafka,spike_lag,unrelated
+stackoverflow,47495299,https://stackoverflow.com/q/47495299,"Left joining a KStream on another Kstream, but only with &quot;latest&quot; results",key_order,unrelated
+stackoverflow,77464981,https://stackoverflow.com/q/77464981,"My Kafka Topic has three partitions. I cyclic read from all partitions the newest data coming from source, but one reading cycle takes too long. Why?",key_order,key_order
+stackoverflow,47314769,https://stackoverflow.com/q/47314769,How to query Kafka topic for records in a partition with timestamp inside interval?,view_rebuild,view_rebuild
+stackoverflow,76373973,https://stackoverflow.com/q/76373973,How does ksqlDB recreate a table created from a Topic?,view_rebuild,view_rebuild
+stackoverflow,79593774,https://stackoverflow.com/q/79593774,Who guarantees per-partition ordering in Kafka Producer with enable.idempotence=true? Producer or Broker?,key_order,key_order
+stackoverflow,69866354,https://stackoverflow.com/q/69866354,How can you maintain ordering at the consumer level in Kafka?,key_order,key_order
+stackoverflow,71656011,https://stackoverflow.com/q/71656011,Kafka streams changelog consumption rate drops during state rebuilding,view_rebuild+spike_lag,view_rebuild
+stackoverflow,66812162,https://stackoverflow.com/q/66812162,How to delete dynamically created consumer groups in spring boot app,spike_lag,unrelated
+stackoverflow,70996183,https://stackoverflow.com/q/70996183,Can offsets be skipped(almost 12000 in some cases) for a particular partition in the kafka broker?,spike_lag,unrelated
+stackoverflow,77432402,https://stackoverflow.com/q/77432402,Kafka Connect SMT with cache value lookup,view_rebuild,unrelated
+stackoverflow,71177953,https://stackoverflow.com/q/71177953,ksqldb nested SELECT without specifying fields or column renaming,view_rebuild,unrelated
+stackoverflow,64139084,https://stackoverflow.com/q/64139084,Kafka message delivery semantic,key_order,unrelated
+stackoverflow,69705926,https://stackoverflow.com/q/69705926,How can I consume message from kafka in order?,key_order,key_order
+stackoverflow,69827093,https://stackoverflow.com/q/69827093,Partitions processing stuck until state store is rebuilt during rebalancing in Kafka Streams,view_rebuild,view_rebuild
+stackoverflow,74363204,https://stackoverflow.com/q/74363204,KTable &amp; LogAndContinueExceptionHandler,view_rebuild,unrelated
+stackoverflow,66122481,https://stackoverflow.com/q/66122481,Force Kafka client to stop reading messages from a topic,key_order,unrelated
+stackoverflow,50281620,https://stackoverflow.com/q/50281620,Can a single keyed message be read from a Kafka compact topic?,view_rebuild,view_rebuild
+stackoverflow,73555649,https://stackoverflow.com/q/73555649,How to avoid Kafka latency spikes caused by log segment flush,spike_lag,spike_lag
+stackoverflow,74096096,https://stackoverflow.com/q/74096096,Camel and Kafka manual commit : java.util.ConcurrentModificationException,key_order,unrelated
+stackoverflow,69523027,https://stackoverflow.com/q/69523027,Kafka Not Deleting Old Records,view_rebuild,unrelated
+stackoverflow,59897203,https://stackoverflow.com/q/59897203,How to create Asynchronous Camel-kafka consumer?,spike_lag,unrelated
+stackoverflow,55748728,https://stackoverflow.com/q/55748728,"Get latest values from a topic on consumer start, then continue normally",view_rebuild,view_rebuild
+stackoverflow,51563337,https://stackoverflow.com/q/51563337,How to split one Kafka topic into multiple smaller Kafka topics?,key_order,unrelated
+stackoverflow,79893341,https://stackoverflow.com/q/79893341,Spring Kafka ordering breaking even with same partition key,key_order,key_order
+stackoverflow,56153486,https://stackoverflow.com/q/56153486,What happens when a GlobalKTable is loaded from a topic with the same key in different topics?,view_rebuild,view_rebuild
+stackoverflow,73959217,https://stackoverflow.com/q/73959217,error handling when consume as a batch in kafka,key_order,unrelated
+stackoverflow,68252713,https://stackoverflow.com/q/68252713,How to perform windowed aggregations on top of windowed aggregations,view_rebuild,unrelated
+stackoverflow,70971002,https://stackoverflow.com/q/70971002,My Kafka streaming application just exit with code 0 doing nothing,key_order,unrelated
+stackoverflow,62202029,https://stackoverflow.com/q/62202029,Read kafka topic to the end using reactive api,view_rebuild,view_rebuild
+stackoverflow,47403761,https://stackoverflow.com/q/47403761,How to create concurrent message listener for Kafka topic with 1 partition,key_order,unrelated
+stackoverflow,68329998,https://stackoverflow.com/q/68329998,Kafka/Streams Consumer Scaling Architecture,spike_lag,unrelated
+stackoverflow,75576565,https://stackoverflow.com/q/75576565,Kafka increasing consumer lag,spike_lag,spike_lag
+stackoverflow,78751560,https://stackoverflow.com/q/78751560,How to read messages in MessagePack format from Kafka and insert them to Clickhouse,view_rebuild,unrelated
+stackoverflow,64856495,https://stackoverflow.com/q/64856495,Kafka Streams: event-time skew when processing messages from different partitions,key_order,key_order
+stackoverflow,55722333,https://stackoverflow.com/q/55722333,Spring Cloud Stream Kafka Stream not writing to destination topic after join,key_order,unrelated
+stackoverflow,61233737,https://stackoverflow.com/q/61233737,How to ensure for Kafka Streams when listening to topics with multiple partitions that all related data is processed?,key_order,key_order
+stackoverflow,71770711,https://stackoverflow.com/q/71770711,Kafka consumer with multiple topics - strategy,key_order,unrelated
+stackoverflow,77609422,https://stackoverflow.com/q/77609422,offset is higher than number of produced records,spike_lag,unrelated
+stackoverflow,76850018,https://stackoverflow.com/q/76850018,How does key rebalancing in state store work in Kafka Streams with scaling out of partitions?,view_rebuild,view_rebuild
+stackoverflow,56509553,https://stackoverflow.com/q/56509553,Kafka Streams (Suppress): Restarting the Topology,key_order,unrelated
+stackoverflow,75771044,https://stackoverflow.com/q/75771044,How can I enforce a custom order of messages in Pulsar?,key_order,key_order
+stackoverflow,47685901,https://stackoverflow.com/q/47685901,"Kafka broker request queue spikes, causing Streams timeout exception",key_order,spike_lag
+stackoverflow,73802455,https://stackoverflow.com/q/73802455,Kafka Streams Health Indicator with a restoring state store,view_rebuild,view_rebuild
+stackoverflow,62135235,https://stackoverflow.com/q/62135235,Healthcheck not working at all when using docker-compose (My service do not wait for Kafka to be started before launching),key_order,unrelated
+stackoverflow,59623957,https://stackoverflow.com/q/59623957,Kafka state-store on different scaled instances,key_order+view_rebuild,view_rebuild
+stackoverflow,50659129,https://stackoverflow.com/q/50659129,Kafka Streams: InvalidStateStoreException,view_rebuild,view_rebuild
+stackoverflow,76018375,https://stackoverflow.com/q/76018375,"Has anyone gotten Activiti 7.x series working with Kafka, in a docker environment? Or Helm",key_order,unrelated
+stackoverflow,51443656,https://stackoverflow.com/q/51443656,What happens if you delete Kafka snapshot files?,view_rebuild,unrelated
+stackoverflow,76088572,https://stackoverflow.com/q/76088572,Integration Test Issues for Kafka Consumer,key_order,unrelated
+stackoverflow,59441341,https://stackoverflow.com/q/59441341,Kafka message aggregate,view_rebuild,unrelated
+stackoverflow,63530978,https://stackoverflow.com/q/63530978,Difference between KakaConsumer.poll(timeoutMs) and KafkaConsumer.poll(Duration.ZERO),view_rebuild,unrelated
+stackoverflow,65565235,https://stackoverflow.com/q/65565235,How does Confluent Replicator&#39;s offset translation deal with clock skew?,key_order,unrelated
+stackoverflow,70320815,https://stackoverflow.com/q/70320815,Publisher which subscribes to its own topic,key_order+view_rebuild,unrelated
+stackoverflow,73947794,https://stackoverflow.com/q/73947794,"Kafka Consumer Producer API, Kafka Streams and Exactly Once Processing",key_order,unrelated
+stackoverflow,38890642,https://stackoverflow.com/q/38890642,Pausing Stream Consumption,key_order,unrelated
+stackoverflow,56326591,https://stackoverflow.com/q/56326591,Synchronize Data From Multiple Data Sources,key_order,unrelated
+stackoverflow,55182923,https://stackoverflow.com/q/55182923,Kafka Streams: how to get offset limits prior to application for reprocessing and how to stop it,view_rebuild,view_rebuild
+stackoverflow,57379155,https://stackoverflow.com/q/57379155,Consumer present in different server,key_order,unrelated
+stackoverflow,63166093,https://stackoverflow.com/q/63166093,KTable with billions unique keys,view_rebuild,view_rebuild
+stackoverflow,40404984,https://stackoverflow.com/q/40404984,Submitting offsets to kafka after storm batch,key_order,unrelated
+stackoverflow,59305669,https://stackoverflow.com/q/59305669,Kafka streams BigDecimal Serde,view_rebuild,unrelated
+stackoverflow,60766867,https://stackoverflow.com/q/60766867,Kafka Consumer Thread Subscribing Indefinitely - ReactiveKafkaConsumerTemplate,spike_lag,unrelated
+stackoverflow,79490671,https://stackoverflow.com/q/79490671,"Records are added to old Kafka log segment file using delete,compact cleanup policy",view_rebuild,unrelated
+stackoverflow,57134018,https://stackoverflow.com/q/57134018,Event Based Kafka + Scheduling Design,key_order,unrelated
+stackoverflow,60416821,https://stackoverflow.com/q/60416821,Tombstones and key store cleanup,view_rebuild,unrelated
+stackoverflow,76610640,https://stackoverflow.com/q/76610640,Pulsar send() method has low data write efficiency,key_order,unrelated
+stackoverflow,69447392,https://stackoverflow.com/q/69447392,How to create Elastic index via debezium which depends on multiple tables in a consistent manner,key_order,key_order
+stackoverflow,78292034,https://stackoverflow.com/q/78292034,Total lag is negative in Kafka,spike_lag,unrelated
+stackoverflow,77303991,https://stackoverflow.com/q/77303991,Flink Streaming Pipeline Not Committing Offsets to Kafka,spike_lag,unrelated
+stackoverflow,50011543,https://stackoverflow.com/q/50011543,"Kafka Streams persistent store error: the state store, may have migrated to another instance",view_rebuild,view_rebuild
+stackoverflow,77836210,https://stackoverflow.com/q/77836210,Kafka Streams join not working when schema is changed,key_order,unrelated
+stackoverflow,73617903,https://stackoverflow.com/q/73617903,Ensure faust consumer/agent seeks to offset 0 after rebalance,view_rebuild,view_rebuild
+stackoverflow,58670614,https://stackoverflow.com/q/58670614,Aggregate to compacted topic with unlimited retention,view_rebuild,view_rebuild
+stackoverflow,77874557,https://stackoverflow.com/q/77874557,Consumers kicked out of group - remaining consumers do not pick up unassigned partitions,spike_lag,unrelated
+stackoverflow,41548370,https://stackoverflow.com/q/41548370,Does the Kafka streams aggregation have any ordering guarantee?,key_order,key_order
+stackoverflow,70222296,https://stackoverflow.com/q/70222296,"Setting up Kafka Connect, cannot rename group ID",key_order,unrelated
+stackoverflow,65020718,https://stackoverflow.com/q/65020718,Does data in a GlobalKTable expire?,view_rebuild,unrelated
+stackoverflow,78198894,https://stackoverflow.com/q/78198894,How does kafka handle adding partitions to a compacted topic,view_rebuild,key_order
+stackoverflow,49981132,https://stackoverflow.com/q/49981132,Log compaction to keep exactly one message per key,key_order+view_rebuild,view_rebuild
+stackoverflow,61289689,https://stackoverflow.com/q/61289689,Write to websocket from Kafka KTable (GlobalKTable),view_rebuild,unrelated
+stackoverflow,52550732,https://stackoverflow.com/q/52550732,Kafka Stream Consumer Group not showing offset,spike_lag,unrelated
+stackoverflow,62718765,https://stackoverflow.com/q/62718765,Consumer &#39;group_name&#39; group is rebalancing forever,spike_lag,unrelated
+stackoverflow,55923893,https://stackoverflow.com/q/55923893,How to catch deserialization error in Kafka-Spring?,key_order,unrelated
+stackoverflow,57748378,https://stackoverflow.com/q/57748378,kafka streams do not run with dynamically generated classes,view_rebuild,unrelated
+stackoverflow,65299903,https://stackoverflow.com/q/65299903,Recommended approach to fatal technical errors during Kafka processing in a partition,key_order,unrelated
+stackoverflow,52661628,https://stackoverflow.com/q/52661628,Kafka Streams TimestampExtractor,key_order,unrelated
+stackoverflow,56259356,https://stackoverflow.com/q/56259356,Could using changelogs cause a bottleneck for the app itself?,spike_lag,unrelated
+stackoverflow,60580215,https://stackoverflow.com/q/60580215,Accumulate Events from Multiple Topics using Kafka Streams,key_order,unrelated
+stackoverflow,58763727,https://stackoverflow.com/q/58763727,Is it ok to use Apache Kafka &quot;infinite retention policy&quot; as a base for an Event sourced system with CQRS?,key_order+view_rebuild,view_rebuild
+stackoverflow,62796034,https://stackoverflow.com/q/62796034,Kafka consumer lags,spike_lag,spike_lag
+stackoverflow,79001246,https://stackoverflow.com/q/79001246,Kafka Streams: Persisting RocksDB state on shared disk across multiple instances,view_rebuild,view_rebuild
+stackoverflow,61930330,https://stackoverflow.com/q/61930330,Data pipeline &#39;MSSQL -&gt; Kafka -&gt; CH&#39; not work,view_rebuild,unrelated
+stackoverflow,60640326,https://stackoverflow.com/q/60640326,Check if StateStore is fully populated,view_rebuild,view_rebuild
+stackoverflow,66117489,https://stackoverflow.com/q/66117489,Increase or decrease Kafka partitions dynamically,spike_lag,unrelated
+stackoverflow,64184838,https://stackoverflow.com/q/64184838,Apache Flink - Partitioning the stream equally as the input Kafka topic,key_order,unrelated
+hackernews,31057579,https://news.ycombinator.com/item?id=31057579,,spike_lag,unrelated
+hackernews,47598131,https://news.ycombinator.com/item?id=47598131,,view_rebuild,unrelated
+hackernews,18566263,https://news.ycombinator.com/item?id=18566263,,spike_lag,unrelated
+hackernews,29400295,https://news.ycombinator.com/item?id=29400295,,spike_lag,unrelated
+hackernews,35158256,https://news.ycombinator.com/item?id=35158256,,key_order,unrelated
+hackernews,39311094,https://news.ycombinator.com/item?id=39311094,,view_rebuild,unrelated
+hackernews,25267884,https://news.ycombinator.com/item?id=25267884,,spike_lag,unrelated
+hackernews,33919020,https://news.ycombinator.com/item?id=33919020,,key_order,unrelated
+hackernews,39097132,https://news.ycombinator.com/item?id=39097132,,key_order,unrelated
+hackernews,19081455,https://news.ycombinator.com/item?id=19081455,,spike_lag,unrelated
+hackernews,41975168,https://news.ycombinator.com/item?id=41975168,,key_order,unrelated
+hackernews,22861378,https://news.ycombinator.com/item?id=22861378,,spike_lag,unrelated
+hackernews,10176482,https://news.ycombinator.com/item?id=10176482,,spike_lag,unrelated
+hackernews,19554577,https://news.ycombinator.com/item?id=19554577,,key_order,unrelated
+hackernews,18776405,https://news.ycombinator.com/item?id=18776405,,key_order,unrelated
+hackernews,16829461,https://news.ycombinator.com/item?id=16829461,,view_rebuild,unrelated
+hackernews,13157459,https://news.ycombinator.com/item?id=13157459,,spike_lag,unrelated
+hackernews,27820490,https://news.ycombinator.com/item?id=27820490,,spike_lag,unrelated
+hackernews,17658225,https://news.ycombinator.com/item?id=17658225,,view_rebuild,unrelated
+hackernews,12613968,https://news.ycombinator.com/item?id=12613968,,view_rebuild,view_rebuild
+hackernews,17132176,https://news.ycombinator.com/item?id=17132176,,spike_lag,unrelated
+hackernews,17182485,https://news.ycombinator.com/item?id=17182485,,key_order,unrelated
+hackernews,9813749,https://news.ycombinator.com/item?id=9813749,,spike_lag,unrelated
+hackernews,26646199,https://news.ycombinator.com/item?id=26646199,,spike_lag,unrelated
+hackernews,26045427,https://news.ycombinator.com/item?id=26045427,,spike_lag,unrelated
+hackernews,23136041,https://news.ycombinator.com/item?id=23136041,,spike_lag,unrelated
+hackernews,28796625,https://news.ycombinator.com/item?id=28796625,,key_order+view_rebuild,unrelated
+hackernews,19619961,https://news.ycombinator.com/item?id=19619961,,key_order,unrelated
+hackernews,13490669,https://news.ycombinator.com/item?id=13490669,,key_order,unrelated
+hackernews,43809083,https://news.ycombinator.com/item?id=43809083,,key_order,unrelated
+hackernews,13016896,https://news.ycombinator.com/item?id=13016896,,key_order,unrelated
+hackernews,33068761,https://news.ycombinator.com/item?id=33068761,,view_rebuild,unrelated
+hackernews,25271381,https://news.ycombinator.com/item?id=25271381,,spike_lag,unrelated
+hackernews,6673614,https://news.ycombinator.com/item?id=6673614,,key_order,unrelated
+hackernews,23221992,https://news.ycombinator.com/item?id=23221992,,view_rebuild,view_rebuild
+hackernews,25062171,https://news.ycombinator.com/item?id=25062171,,key_order,view_rebuild
+hackernews,43810100,https://news.ycombinator.com/item?id=43810100,,key_order,key_order
+hackernews,19352687,https://news.ycombinator.com/item?id=19352687,,key_order,unrelated
+hackernews,33872949,https://news.ycombinator.com/item?id=33872949,,key_order,key_order
+hackernews,47711857,https://news.ycombinator.com/item?id=47711857,,key_order,unrelated
+hackernews,37037483,https://news.ycombinator.com/item?id=37037483,,key_order,unrelated
+hackernews,23207082,https://news.ycombinator.com/item?id=23207082,,spike_lag,unrelated
+hackernews,43793292,https://news.ycombinator.com/item?id=43793292,,key_order,unrelated
+hackernews,27870295,https://news.ycombinator.com/item?id=27870295,,key_order,unrelated
+hackernews,26642170,https://news.ycombinator.com/item?id=26642170,,key_order,key_order
+hackernews,13933467,https://news.ycombinator.com/item?id=13933467,,key_order,unrelated
+hackernews,28906399,https://news.ycombinator.com/item?id=28906399,,spike_lag,unrelated
+hackernews,13999728,https://news.ycombinator.com/item?id=13999728,,view_rebuild,view_rebuild
+hackernews,17603211,https://news.ycombinator.com/item?id=17603211,,spike_lag,unrelated
+hackernews,31309028,https://news.ycombinator.com/item?id=31309028,,key_order,unrelated
+hackernews,49524346,https://news.ycombinator.com/item?id=49524346,,spike_lag,unrelated
+hackernews,29409321,https://news.ycombinator.com/item?id=29409321,,key_order,unrelated
+hackernews,15186699,https://news.ycombinator.com/item?id=15186699,,view_rebuild,unrelated
+hackernews,19410253,https://news.ycombinator.com/item?id=19410253,,key_order,unrelated
+hackernews,37600319,https://news.ycombinator.com/item?id=37600319,,key_order,unrelated
+hackernews,17377210,https://news.ycombinator.com/item?id=17377210,,key_order,unrelated
+hackernews,15429051,https://news.ycombinator.com/item?id=15429051,,spike_lag,unrelated
+hackernews,23152349,https://news.ycombinator.com/item?id=23152349,,spike_lag,unrelated
+hackernews,33070896,https://news.ycombinator.com/item?id=33070896,,spike_lag,view_rebuild
+hackernews,19939642,https://news.ycombinator.com/item?id=19939642,,key_order+spike_lag,unrelated
+hackernews,34700948,https://news.ycombinator.com/item?id=34700948,,key_order,unrelated
+hackernews,16967889,https://news.ycombinator.com/item?id=16967889,,spike_lag,unrelated
+hackernews,38777386,https://news.ycombinator.com/item?id=38777386,,key_order,unrelated
+hackernews,30175787,https://news.ycombinator.com/item?id=30175787,,spike_lag,unrelated
+hackernews,23011286,https://news.ycombinator.com/item?id=23011286,,view_rebuild,unrelated
+hackernews,26199517,https://news.ycombinator.com/item?id=26199517,,key_order,unrelated
+hackernews,36224546,https://news.ycombinator.com/item?id=36224546,,key_order,unrelated
+hackernews,23208495,https://news.ycombinator.com/item?id=23208495,,view_rebuild,unrelated
+hackernews,18602586,https://news.ycombinator.com/item?id=18602586,,key_order+spike_lag,unrelated
+hackernews,38937878,https://news.ycombinator.com/item?id=38937878,,key_order,unrelated
+hackernews,30010249,https://news.ycombinator.com/item?id=30010249,,key_order,unrelated
+hackernews,23132431,https://news.ycombinator.com/item?id=23132431,,key_order+spike_lag,unrelated
+hackernews,43796371,https://news.ycombinator.com/item?id=43796371,,key_order,unrelated
+hackernews,28298954,https://news.ycombinator.com/item?id=28298954,,key_order,unrelated
+hackernews,27291746,https://news.ycombinator.com/item?id=27291746,,view_rebuild+spike_lag,unrelated
+hackernews,25923080,https://news.ycombinator.com/item?id=25923080,,spike_lag,unrelated
+hackernews,14023434,https://news.ycombinator.com/item?id=14023434,,spike_lag,unrelated
+hackernews,45735197,https://news.ycombinator.com/item?id=45735197,,key_order,unrelated
+hackernews,27800548,https://news.ycombinator.com/item?id=27800548,,spike_lag,unrelated
+hackernews,21937363,https://news.ycombinator.com/item?id=21937363,,spike_lag,spike_lag
+hackernews,20328603,https://news.ycombinator.com/item?id=20328603,,spike_lag,unrelated
+hackernews,25348569,https://news.ycombinator.com/item?id=25348569,,spike_lag,unrelated
+hackernews,39447020,https://news.ycombinator.com/item?id=39447020,,key_order,unrelated
+hackernews,27550603,https://news.ycombinator.com/item?id=27550603,,key_order,unrelated
+hackernews,37614644,https://news.ycombinator.com/item?id=37614644,,view_rebuild,unrelated
+hackernews,13158798,https://news.ycombinator.com/item?id=13158798,,spike_lag,unrelated
+hackernews,18584405,https://news.ycombinator.com/item?id=18584405,,spike_lag,unrelated
+hackernews,15604624,https://news.ycombinator.com/item?id=15604624,,spike_lag,view_rebuild
+hackernews,30084763,https://news.ycombinator.com/item?id=30084763,,spike_lag,unrelated
+hackernews,21940061,https://news.ycombinator.com/item?id=21940061,,spike_lag,unrelated
+hackernews,35881095,https://news.ycombinator.com/item?id=35881095,,key_order,unrelated
+hackernews,14457028,https://news.ycombinator.com/item?id=14457028,,key_order+spike_lag,unrelated
+hackernews,14338536,https://news.ycombinator.com/item?id=14338536,,key_order,unrelated
+hackernews,44025183,https://news.ycombinator.com/item?id=44025183,,key_order,unrelated
+hackernews,22465523,https://news.ycombinator.com/item?id=22465523,,key_order,unrelated
+hackernews,17130937,https://news.ycombinator.com/item?id=17130937,,key_order,unrelated
+hackernews,15185888,https://news.ycombinator.com/item?id=15185888,,spike_lag,unrelated
+hackernews,38658490,https://news.ycombinator.com/item?id=38658490,,view_rebuild,unrelated
+hackernews,29401256,https://news.ycombinator.com/item?id=29401256,,key_order,unrelated
+hackernews,8683245,https://news.ycombinator.com/item?id=8683245,,spike_lag,unrelated

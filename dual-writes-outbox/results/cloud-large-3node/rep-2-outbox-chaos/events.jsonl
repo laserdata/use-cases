@@ -1,0 +1,279 @@
+{"t": 1796211029.6414802, "test": "outbox-chaos", "event": "phase", "phase": "writing"}
+{"t": 1796211038.4946554, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211043.7756891, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211055.7079918, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211071.47823, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211074.6466143, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796211074.807752, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -9}
+{"t": 1796211093.1976392, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211102.5529253, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211106.342293, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211108.3260407, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796211112.1384513, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211122.409664, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211126.1193137, "test": "outbox-chaos", "event": "writer_killed", "role": "writer-1"}
+{"t": 1796211126.1811008, "test": "outbox-chaos", "event": "process_exited", "role": "writer-1", "code": -9}
+{"t": 1796211128.1693213, "test": "writer", "event": "writer_resumed", "worker": 1, "from_id": 475265}
+{"t": 1796211137.7971098, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211143.502049, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796211143.6472993, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -9}
+{"t": 1796211150.265284, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211157.9674873, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211161.7459066, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211175.1078298, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796211175.1634078, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -9}
+{"t": 1796211182.0853755, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211186.7949498, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211200.3267434, "test": "outbox-chaos", "event": "writer_killed", "role": "writer-12"}
+{"t": 1796211200.4507542, "test": "outbox-chaos", "event": "process_exited", "role": "writer-12", "code": -9}
+{"t": 1796211202.4256177, "test": "writer", "event": "writer_resumed", "worker": 12, "from_id": 838748}
+{"t": 1796211204.3336492, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211210.8090973, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796211210.9382331, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -9}
+{"t": 1796211218.3482776, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211223.786998, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211231.9414928, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796211232.0658996, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -9}
+{"t": 1796211239.282044, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211246.19476, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211253.300101, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211260.7122247, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211263.984241, "test": "outbox-chaos", "event": "phase", "phase": "network-drop"}
+{"t": 1796211264.221293, "test": "outbox-chaos", "event": "network_drop", "addresses": 5, "seconds": 15.9}
+{"t": 1796211280.3209496, "test": "outbox-chaos", "event": "phase", "phase": "writing"}
+{"t": 1796211280.3210738, "test": "outbox-chaos", "event": "network_restored"}
+{"t": 1796211283.9670851, "test": "outbox-chaos", "event": "writer_killed", "role": "writer-10"}
+{"t": 1796211284.123268, "test": "outbox-chaos", "event": "process_exited", "role": "writer-10", "code": -9}
+{"t": 1796211285.9100876, "test": "writer", "event": "writer_resumed", "worker": 10, "from_id": 1268762}
+{"t": 1796211286.0890982, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796211286.1570504, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -9}
+{"t": 1796211294.2678988, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211302.3686452, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211306.8357842, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211313.0372715, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211321.5857034, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211332.8014734, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796211332.9339602, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -9}
+{"t": 1796211338.4915235, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211343.0217535, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211351.2629511, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211358.8917987, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796211358.9487195, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -9}
+{"t": 1796211372.3178265, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211377.9860048, "test": "outbox-chaos", "event": "writer_killed", "role": "writer-8"}
+{"t": 1796211377.9957197, "test": "outbox-chaos", "event": "process_exited", "role": "writer-8", "code": -9}
+{"t": 1796211379.5514452, "test": "writer", "event": "writer_resumed", "worker": 8, "from_id": 1739464}
+{"t": 1796211391.9143465, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211400.5161736, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211409.2338595, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211414.4250894, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796211414.4702933, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -9}
+{"t": 1796211425.4570522, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211431.5484068, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211444.5079167, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211452.1637619, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211452.2822878, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796211456.8080647, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211457.6753027, "test": "outbox-chaos", "event": "phase", "phase": "network-drop"}
+{"t": 1796211457.8698306, "test": "outbox-chaos", "event": "network_drop", "addresses": 4, "seconds": 27.8}
+{"t": 1796211485.8219104, "test": "outbox-chaos", "event": "phase", "phase": "writing"}
+{"t": 1796211485.8220413, "test": "outbox-chaos", "event": "network_restored"}
+{"t": 1796211488.0235074, "test": "consumer", "event": "consumer_recreated"}
+{"t": 1796211488.7996342, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211494.2931917, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796211494.3403852, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -9}
+{"t": 1796211494.9471736, "test": "outbox-chaos", "event": "writer_killed", "role": "writer-8"}
+{"t": 1796211495.1244795, "test": "outbox-chaos", "event": "process_exited", "role": "writer-8", "code": -9}
+{"t": 1796211496.749778, "test": "writer", "event": "writer_resumed", "worker": 8, "from_id": 2308488}
+{"t": 1796211509.4597445, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211515.6102123, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211519.7365491, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211521.135297, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796211521.1872203, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -9}
+{"t": 1796211530.8593643, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211542.1557424, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211548.0880086, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211553.2620876, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796211553.4159644, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -9}
+{"t": 1796211559.1314378, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211566.0080688, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211572.581953, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211573.5794234, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796211577.4121068, "test": "outbox-chaos", "event": "writer_killed", "role": "writer-5"}
+{"t": 1796211577.545969, "test": "outbox-chaos", "event": "process_exited", "role": "writer-5", "code": -9}
+{"t": 1796211578.8613608, "test": "writer", "event": "writer_resumed", "worker": 5, "from_id": 2735909}
+{"t": 1796211583.1180665, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211590.0482545, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211599.133984, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211608.6828363, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211613.7360213, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211618.816303, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796211618.9552083, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -9}
+{"t": 1796211634.230432, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211647.147644, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211647.9710052, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796211652.4134848, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211662.8005626, "test": "outbox-chaos", "event": "writer_killed", "role": "writer-3"}
+{"t": 1796211662.8098965, "test": "outbox-chaos", "event": "process_exited", "role": "writer-3", "code": -9}
+{"t": 1796211663.0290487, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211665.5714731, "test": "writer", "event": "writer_resumed", "worker": 3, "from_id": 3152595}
+{"t": 1796211671.5911844, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211672.927583, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796211673.0656567, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -9}
+{"t": 1796211678.6310527, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211684.7660866, "test": "outbox-chaos", "event": "phase", "phase": "network-drop"}
+{"t": 1796211684.9211268, "test": "outbox-chaos", "event": "network_drop", "addresses": 4, "seconds": 18.1}
+{"t": 1796211703.2069535, "test": "outbox-chaos", "event": "phase", "phase": "writing"}
+{"t": 1796211703.2070827, "test": "outbox-chaos", "event": "network_restored"}
+{"t": 1796211716.7273092, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796211716.8092096, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -9}
+{"t": 1796211723.5703425, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211733.1588807, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211743.3580883, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796211743.4842703, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -9}
+{"t": 1796211752.6183813, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211762.696522, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211769.8281596, "test": "outbox-chaos", "event": "writer_killed", "role": "writer-10"}
+{"t": 1796211770.0081587, "test": "outbox-chaos", "event": "process_exited", "role": "writer-10", "code": -9}
+{"t": 1796211771.316201, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211771.553017, "test": "writer", "event": "writer_resumed", "worker": 10, "from_id": 3663338}
+{"t": 1796211779.3221786, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211794.8555527, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211800.1199882, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796211800.1577954, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -9}
+{"t": 1796211809.9598742, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211822.4754531, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211825.5418322, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796211825.7330375, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -9}
+{"t": 1796211840.151085, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211848.1747584, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211854.093263, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211860.3001752, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796211860.432235, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -9}
+{"t": 1796211864.5739048, "test": "outbox-chaos", "event": "writer_killed", "role": "writer-4"}
+{"t": 1796211864.5818791, "test": "outbox-chaos", "event": "process_exited", "role": "writer-4", "code": -9}
+{"t": 1796211865.9796355, "test": "writer", "event": "writer_resumed", "worker": 4, "from_id": 4160708}
+{"t": 1796211867.2785206, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211872.3710098, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211879.7389505, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211880.9580522, "test": "outbox-chaos", "event": "phase", "phase": "network-drop"}
+{"t": 1796211881.1420805, "test": "outbox-chaos", "event": "network_drop", "addresses": 4, "seconds": 29.3}
+{"t": 1796211890.9658792, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796211891.1351857, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -9}
+{"t": 1796211910.6884744, "test": "outbox-chaos", "event": "phase", "phase": "writing"}
+{"t": 1796211910.6886108, "test": "outbox-chaos", "event": "network_restored"}
+{"t": 1796211911.087172, "test": "consumer", "event": "consumer_recreated"}
+{"t": 1796211940.2230868, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796211940.295023, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -9}
+{"t": 1796211949.6875026, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796211955.0192947, "test": "outbox-chaos", "event": "writer_killed", "role": "writer-14"}
+{"t": 1796211955.0536578, "test": "outbox-chaos", "event": "process_exited", "role": "writer-14", "code": -9}
+{"t": 1796211956.477444, "test": "writer", "event": "writer_resumed", "worker": 14, "from_id": 4597390}
+{"t": 1796211977.3459096, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796211977.467339, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -9}
+{"t": 1796212015.0980034, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796212015.2745485, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -9}
+{"t": 1796212030.0053065, "test": "outbox-chaos", "event": "writer_killed", "role": "writer-1"}
+{"t": 1796212030.0168905, "test": "outbox-chaos", "event": "process_exited", "role": "writer-1", "code": -9}
+{"t": 1796212032.1949441, "test": "writer", "event": "writer_resumed", "worker": 1, "from_id": 4891393}
+{"t": 1796212034.1448576, "test": "outbox-chaos", "event": "phase", "phase": "network-drop"}
+{"t": 1796212034.409776, "test": "outbox-chaos", "event": "network_drop", "addresses": 4, "seconds": 26.2}
+{"t": 1796212060.798383, "test": "outbox-chaos", "event": "phase", "phase": "writing"}
+{"t": 1796212060.7985141, "test": "outbox-chaos", "event": "network_restored"}
+{"t": 1796212064.368724, "test": "consumer", "event": "consumer_recreated"}
+{"t": 1796212067.8249311, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796212067.8716154, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -9}
+{"t": 1796212079.9752853, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212090.1437984, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212094.7268353, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212107.6692278, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212108.825569, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796212128.2282138, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212129.3479016, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796212136.7487671, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212144.8693662, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212147.1171808, "test": "outbox-chaos", "event": "writer_killed", "role": "writer-5"}
+{"t": 1796212147.133068, "test": "outbox-chaos", "event": "process_exited", "role": "writer-5", "code": -9}
+{"t": 1796212150.333357, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212150.3767793, "test": "writer", "event": "writer_resumed", "worker": 5, "from_id": 5431045}
+{"t": 1796212161.3801682, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796212161.5074282, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -9}
+{"t": 1796212168.5759368, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212172.7657166, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212186.0947046, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212198.3742764, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212199.058388, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796212208.2195492, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212218.5700839, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212223.2850857, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212227.5589292, "test": "outbox-chaos", "event": "writer_killed", "role": "writer-15"}
+{"t": 1796212227.7495728, "test": "outbox-chaos", "event": "process_exited", "role": "writer-15", "code": -9}
+{"t": 1796212229.1662004, "test": "writer", "event": "writer_resumed", "worker": 15, "from_id": 5892623}
+{"t": 1796212231.483033, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796212231.6766775, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -9}
+{"t": 1796212238.849394, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212252.8921812, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212260.0368903, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212263.4220889, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796212263.5735428, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -9}
+{"t": 1796212270.395612, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212279.4619994, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212285.281329, "test": "outbox-chaos", "event": "phase", "phase": "network-drop"}
+{"t": 1796212285.4520547, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796212285.4652894, "test": "outbox-chaos", "event": "network_drop", "addresses": 4, "seconds": 19.4}
+{"t": 1796212285.4858012, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -9}
+{"t": 1796212302.1280563, "test": "outbox-chaos", "event": "writer_killed", "role": "writer-13"}
+{"t": 1796212302.1602197, "test": "outbox-chaos", "event": "process_exited", "role": "writer-13", "code": -9}
+{"t": 1796212304.6665754, "test": "writer", "event": "writer_resumed", "worker": 13, "from_id": 6346717}
+{"t": 1796212305.086597, "test": "outbox-chaos", "event": "phase", "phase": "writing"}
+{"t": 1796212305.0867023, "test": "outbox-chaos", "event": "network_restored"}
+{"t": 1796212312.8713968, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212318.1816242, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212323.0758502, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212326.9107072, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212331.4364944, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796212331.581309, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -9}
+{"t": 1796212336.2560377, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212341.547061, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212361.1719732, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212373.8234518, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212375.044215, "test": "outbox-chaos", "event": "writer_killed", "role": "writer-2"}
+{"t": 1796212375.2174664, "test": "outbox-chaos", "event": "process_exited", "role": "writer-2", "code": -9}
+{"t": 1796212376.7466764, "test": "writer", "event": "writer_resumed", "worker": 2, "from_id": 6697106}
+{"t": 1796212382.9743652, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212389.7770977, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796212389.7964494, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -9}
+{"t": 1796212397.9780586, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212404.2884307, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212412.746708, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212414.5256512, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796212414.559544, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -9}
+{"t": 1796212420.1791618, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212427.533154, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212430.671088, "test": "writer", "event": "writer_done", "worker": 9, "committed": 433299, "rolled_back": 4201}
+{"t": 1796212430.7471523, "test": "writer", "event": "writer_done", "worker": 7, "committed": 433301, "rolled_back": 4199}
+{"t": 1796212430.7685037, "test": "writer", "event": "writer_done", "worker": 11, "committed": 433303, "rolled_back": 4197}
+{"t": 1796212430.9754384, "test": "writer", "event": "writer_done", "worker": 0, "committed": 432602, "rolled_back": 4898}
+{"t": 1796212431.0850677, "test": "writer", "event": "writer_done", "worker": 6, "committed": 433297, "rolled_back": 4203}
+{"t": 1796212433.9555335, "test": "writer", "event": "writer_done", "worker": 4, "committed": 175757, "rolled_back": 1699}
+{"t": 1796212434.6912754, "test": "writer", "event": "writer_done", "worker": 12, "committed": 381384, "rolled_back": 3695}
+{"t": 1796212435.0535202, "test": "writer", "event": "writer_done", "worker": 3, "committed": 237768, "rolled_back": 2695}
+{"t": 1796212435.0541012, "test": "writer", "event": "writer_done", "worker": 8, "committed": 290405, "rolled_back": 2815}
+{"t": 1796212435.3261166, "test": "writer", "event": "writer_done", "worker": 13, "committed": 40437, "rolled_back": 394}
+{"t": 1796212436.0212905, "test": "outbox-chaos", "event": "relay_killed"}
+{"t": 1796212436.1769154, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -9}
+{"t": 1796212437.0025654, "test": "writer", "event": "writer_done", "worker": 14, "committed": 148724, "rolled_back": 1440}
+{"t": 1796212437.3262212, "test": "writer", "event": "writer_done", "worker": 2, "committed": 18718, "rolled_back": 213}
+{"t": 1796212438.8877382, "test": "writer", "event": "writer_done", "worker": 10, "committed": 206538, "rolled_back": 2004}
+{"t": 1796212450.6449702, "test": "writer", "event": "writer_done", "worker": 15, "committed": 68550, "rolled_back": 662}
+{"t": 1796212453.9168556, "test": "writer", "event": "writer_done", "worker": 1, "committed": 130309, "rolled_back": 1479}
+{"t": 1796212455.0544467, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212460.370765, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212463.2943246, "test": "outbox-chaos", "event": "writer_killed", "role": "writer-5"}
+{"t": 1796212463.343183, "test": "outbox-chaos", "event": "process_exited", "role": "writer-5", "code": -9}
+{"t": 1796212465.736349, "test": "writer", "event": "writer_resumed", "worker": 5, "from_id": 6995605}
+{"t": 1796212466.6166806, "test": "writer", "event": "writer_done", "worker": 5, "committed": 273, "rolled_back": 2}
+{"t": 1796212467.1690335, "test": "outbox-chaos", "event": "phase", "phase": "draining"}
+{"t": 1796212467.1691256, "test": "outbox-chaos", "event": "writers_done", "relay_kills": 39, "writer_kills": 16, "network_drops": 6, "network_drop_seconds": 136.6134763776283}
+{"t": 1796212467.719866, "test": "outbox-chaos", "event": "process_exited", "role": "relay", "code": -6}
+{"t": 1796212480.4185288, "test": "outbox-chaos", "event": "outbox_drained", "pending": 0}

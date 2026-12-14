@@ -1,0 +1,46 @@
+{
+  "method": "Step 2 of the rebuilt issue analysis: relevance check of the de-duplicated hits (collect_hits.py).\n\nA keyword hit is not an incident: many hits mention a phrase in passing. This script draws a seeded\nrandom sample from the unique hits of each source and writes the text a person needs to classify them\nto the scratch file given with --excerpts (never committed: it holds issue bodies and comment text).\nEach sampled hit is then classified by hand in classified_sample.csv:\n\n  relevant = 1 when the issue or comment reports, asks about or explains one of the three problems:\n    key_order      records for one key delivered or processed out of order (retries, rebalances,\n                   several partitions, parallel consumers)\n    burst_lag      consumers falling behind, lag or end-to-end latency rising under load or a burst\n    restart_state  a restarted or rebalanced consumer losing, resetting or rewinding its position\n                   (records re-read or skipped), or slow / lost rebuild of the state it held\n  relevant = 0 otherwise (the phrase appears in passing, a different bug, a feature request about\n                   something else, a release note, a general opinion with no problem in it)\n\nThe relevant share of each sample, applied to that source's unique hits, gives the estimate the post\nquotes (issue_counts_classified.json, written by --summarise), rounded down to the nearest 10.\n\nUsage: python3 analysis/classify_sample.py --excerpts <scratch file>   -> sample + excerpts\n       python3 analysis/classify_sample.py --summarise                 -> issue_counts_classified.json",
+  "seed": 20261203,
+  "pulled": "2026-12-03",
+  "sources": {
+    "github": {
+      "unique_hits": 1842,
+      "sample": 150,
+      "relevant_in_sample": 39,
+      "relevant_share": 0.26,
+      "share_95ci": [
+        0.19,
+        0.33
+      ],
+      "estimated_relevant": 470,
+      "estimated_relevant_low_95": 349,
+      "relevant_by_problem_in_sample": {
+        "burst_lag": 9,
+        "restart_state": 21,
+        "key_order": 9
+      }
+    },
+    "hackernews": {
+      "unique_hits": 1106,
+      "sample": 120,
+      "relevant_in_sample": 5,
+      "relevant_share": 0.042,
+      "share_95ci": [
+        0.006,
+        0.077
+      ],
+      "estimated_relevant": 40,
+      "estimated_relevant_low_95": 6,
+      "relevant_by_problem_in_sample": {
+        "burst_lag": 3,
+        "key_order": 2
+      }
+    }
+  },
+  "post": {
+    "github": 470,
+    "hackernews": null,
+    "stackoverflow": null,
+    "note": "Sources under 100 on-topic items are left out as low volume. Stack Overflow left out: the Stack Exchange API throttled this IP, so its hits could not be collected and checked."
+  }
+}

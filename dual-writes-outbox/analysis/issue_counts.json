@@ -1,0 +1,38 @@
+{
+ "github": {
+  "raw_hits": 348,
+  "unique": 337,
+  "relevant": 46,
+  "by_label": {
+   "yes: a retried publish stored twice, or the producer/server dedup that should prevent it": 17,
+   "no: consumer side, broker replication or storage, migration, configuration or performance question": 291,
+   "yes: a published event lost on the producer path (crash, restart, disconnect, timeout, unflushed buffer)": 28,
+   "yes: outbox relay not publishing committed rows": 1
+  },
+  "relevant_by_problem": {
+   "duplicate on retry": 17,
+   "lost on publish": 28,
+   "outbox": 1
+  }
+ },
+ "hackernews": {
+  "raw_hits": 237,
+  "unique": 197,
+  "relevant": 118,
+  "by_label": {
+   "no: job post": 12,
+   "no: off topic": 20,
+   "yes: database write and event publish kept consistent (outbox / dual write)": 118,
+   "no: dual write between databases or storage, not a database write plus an event": 47
+  }
+ },
+ "stackoverflow": {
+  "raw_hits": 55,
+  "used": false,
+  "why": "not deduplicated (API throttled); 55 or fewer reads as low volume"
+ },
+ "analysed": 534,
+ "on_topic": 164,
+ "sentence_short": "534 public GitHub issues and Hacker News comments from other open-source streaming projects and found about 164",
+ "sentence_long": "337 GitHub issues and 197 Hacker News comments about events lost or stored twice on their way into the stream, in other open-source streaming projects; about 164 of them describe these problems"
+}

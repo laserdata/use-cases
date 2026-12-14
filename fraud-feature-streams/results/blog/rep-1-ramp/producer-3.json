@@ -1,0 +1,20 @@
+{
+  "index": 3,
+  "partitions": [
+    3
+  ],
+  "sent": 1204467,
+  "acked": 1204467,
+  "failed": [],
+  "seconds": 600.0,
+  "backpressure_s": 0.0,
+  "max_schedule_lag_ms": 0.0,
+  "send_ack_ms": {
+    "p50": 2.03,
+    "p99": 3.21,
+    "p999": 8.05,
+    "max": 226.28
+  },
+  "batches": 26433,
+  "mean_batch": 45.57
+}

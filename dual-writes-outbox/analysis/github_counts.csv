@@ -1,0 +1,41 @@
+repo,query_key,query,count
+confluentinc/librdkafka,outbox,repo:confluentinc/librdkafka is:issue outbox,0
+confluentinc/librdkafka,dual_write,"repo:confluentinc/librdkafka is:issue ""dual write"" OR ""dual-write"" OR ""dual writes""",0
+confluentinc/librdkafka,duplicate_on_retry,"repo:confluentinc/librdkafka is:issue ""duplicate messages"" retry",5
+confluentinc/librdkafka,lost_messages,"repo:confluentinc/librdkafka is:issue ""lost messages"" OR ""message loss"" OR ""messages lost""",49
+confluentinc/confluent-kafka-go,outbox,repo:confluentinc/confluent-kafka-go is:issue outbox,0
+confluentinc/confluent-kafka-go,dual_write,"repo:confluentinc/confluent-kafka-go is:issue ""dual write"" OR ""dual-write"" OR ""dual writes""",0
+confluentinc/confluent-kafka-go,duplicate_on_retry,"repo:confluentinc/confluent-kafka-go is:issue ""duplicate messages"" retry",2
+confluentinc/confluent-kafka-go,lost_messages,"repo:confluentinc/confluent-kafka-go is:issue ""lost messages"" OR ""message loss"" OR ""messages lost""",10
+confluentinc/confluent-kafka-python,outbox,repo:confluentinc/confluent-kafka-python is:issue outbox,0
+confluentinc/confluent-kafka-python,dual_write,"repo:confluentinc/confluent-kafka-python is:issue ""dual write"" OR ""dual-write"" OR ""dual writes""",1
+confluentinc/confluent-kafka-python,duplicate_on_retry,"repo:confluentinc/confluent-kafka-python is:issue ""duplicate messages"" retry",2
+confluentinc/confluent-kafka-python,lost_messages,"repo:confluentinc/confluent-kafka-python is:issue ""lost messages"" OR ""message loss"" OR ""messages lost""",21
+IBM/sarama,outbox,repo:IBM/sarama is:issue outbox,0
+IBM/sarama,dual_write,"repo:IBM/sarama is:issue ""dual write"" OR ""dual-write"" OR ""dual writes""",0
+IBM/sarama,duplicate_on_retry,"repo:IBM/sarama is:issue ""duplicate messages"" retry",4
+IBM/sarama,lost_messages,"repo:IBM/sarama is:issue ""lost messages"" OR ""message loss"" OR ""messages lost""",13
+segmentio/kafka-go,outbox,repo:segmentio/kafka-go is:issue outbox,0
+segmentio/kafka-go,dual_write,"repo:segmentio/kafka-go is:issue ""dual write"" OR ""dual-write"" OR ""dual writes""",0
+segmentio/kafka-go,duplicate_on_retry,"repo:segmentio/kafka-go is:issue ""duplicate messages"" retry",0
+segmentio/kafka-go,lost_messages,"repo:segmentio/kafka-go is:issue ""lost messages"" OR ""message loss"" OR ""messages lost""",19
+tulios/kafkajs,outbox,repo:tulios/kafkajs is:issue outbox,0
+tulios/kafkajs,dual_write,"repo:tulios/kafkajs is:issue ""dual write"" OR ""dual-write"" OR ""dual writes""",0
+tulios/kafkajs,duplicate_on_retry,"repo:tulios/kafkajs is:issue ""duplicate messages"" retry",4
+tulios/kafkajs,lost_messages,"repo:tulios/kafkajs is:issue ""lost messages"" OR ""message loss"" OR ""messages lost""",10
+strimzi/strimzi-kafka-operator,outbox,repo:strimzi/strimzi-kafka-operator is:issue outbox,3
+strimzi/strimzi-kafka-operator,dual_write,"repo:strimzi/strimzi-kafka-operator is:issue ""dual write"" OR ""dual-write"" OR ""dual writes""",3
+strimzi/strimzi-kafka-operator,duplicate_on_retry,"repo:strimzi/strimzi-kafka-operator is:issue ""duplicate messages"" retry",0
+strimzi/strimzi-kafka-operator,lost_messages,"repo:strimzi/strimzi-kafka-operator is:issue ""lost messages"" OR ""message loss"" OR ""messages lost""",8
+redpanda-data/redpanda,outbox,repo:redpanda-data/redpanda is:issue outbox,1
+redpanda-data/redpanda,dual_write,"repo:redpanda-data/redpanda is:issue ""dual write"" OR ""dual-write"" OR ""dual writes""",0
+redpanda-data/redpanda,duplicate_on_retry,"repo:redpanda-data/redpanda is:issue ""duplicate messages"" retry",1
+redpanda-data/redpanda,lost_messages,"repo:redpanda-data/redpanda is:issue ""lost messages"" OR ""message loss"" OR ""messages lost""",2
+apache/pulsar,outbox,repo:apache/pulsar is:issue outbox,1
+apache/pulsar,dual_write,"repo:apache/pulsar is:issue ""dual write"" OR ""dual-write"" OR ""dual writes""",1
+apache/pulsar,duplicate_on_retry,"repo:apache/pulsar is:issue ""duplicate messages"" retry",12
+apache/pulsar,lost_messages,"repo:apache/pulsar is:issue ""lost messages"" OR ""message loss"" OR ""messages lost""",57
+nats-io/nats-server,outbox,repo:nats-io/nats-server is:issue outbox,3
+nats-io/nats-server,dual_write,"repo:nats-io/nats-server is:issue ""dual write"" OR ""dual-write"" OR ""dual writes""",0
+nats-io/nats-server,duplicate_on_retry,"repo:nats-io/nats-server is:issue ""duplicate messages"" retry",13
+nats-io/nats-server,lost_messages,"repo:nats-io/nats-server is:issue ""lost messages"" OR ""message loss"" OR ""messages lost""",103

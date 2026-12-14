@@ -1,0 +1,4 @@
+{"t": 1796216949.1829975, "test": "delay-5000", "event": "meter_start", "recorded": 0}
+{"t": 1796216952.1757123, "test": "delay-5000", "event": "emitter_start", "start_seq": 0, "restarted": false}
+{"t": 1796217253.981176, "test": "delay-5000", "event": "emitter_done", "pid": 30842, "start_seq": 0, "restarted": false, "sends": 36000, "send_failures": 0, "retried_batches": 0, "resent_batches": 0, "resent_events": 0, "max_behind_schedule_s": 0.13, "seconds": 300.0, "achieved_rate": 5000, "send_p50_ms": 1.3, "send_p99_ms": 1.93, "events_total": 1500000, "rate": 5000, "planned_seconds": 300, "resend_rate": 0.0, "partitions": 12, "tenants": 1000, "retention_ms": 604800000}
+{"t": 1796217254.1678326, "test": "delay-5000", "event": "meter_done", "recorded": 1500000}

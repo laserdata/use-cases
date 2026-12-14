@@ -1,0 +1,215 @@
+{
+  "test": "burst",
+  "partitions": 4,
+  "producers": 4,
+  "workers": 4,
+  "readers": 4,
+  "retention_ms": 604800000.0,
+  "max_wait_ms": 1000.0,
+  "schedule": [
+    [
+      0.0,
+      3000.0
+    ],
+    [
+      300.0,
+      6000.0
+    ],
+    [
+      360.0,
+      3000.0
+    ]
+  ],
+  "duration_s": 720.0,
+  "payments_sent": 2361474,
+  "send_failed": 0,
+  "decisions": 2361474,
+  "declined": 48379,
+  "missing_decisions": 0,
+  "duplicate_decisions": 0,
+  "drain_payments": 21480,
+  "drain_past_limit": 14320,
+  "drain_approved_past_limit": 0,
+  "drain_stale_counts": 0,
+  "read_errors": {},
+  "producer_send_ack_ms": [
+    {
+      "p50": 1.78,
+      "p99": 2.61,
+      "p999": 4.01,
+      "max": 66.59
+    },
+    {
+      "p50": 1.78,
+      "p99": 2.6,
+      "p999": 3.89,
+      "max": 52.51
+    },
+    {
+      "p50": 1.77,
+      "p99": 2.36,
+      "p999": 2.98,
+      "max": 227.32
+    },
+    {
+      "p50": 1.76,
+      "p99": 2.64,
+      "p999": 3.9,
+      "max": 65.84
+    }
+  ],
+  "producer_mean_batch": [
+    18.29,
+    18.29,
+    18.3,
+    18.3
+  ],
+  "producer_max_schedule_lag_ms": [
+    0.0,
+    0.3,
+    0.1,
+    0.0
+  ],
+  "phases": {
+    "warmup": {
+      "end_to_end": {
+        "n": 181633,
+        "p50": 36.38,
+        "p99": 47.12,
+        "p999": 140.77,
+        "max": 255.3
+      },
+      "to_features": {
+        "n": 181633,
+        "p50": 13.72,
+        "p99": 24.19,
+        "p999": 25.42,
+        "max": 227.43
+      },
+      "to_app": {
+        "n": 181633,
+        "p50": 22.56,
+        "p99": 23.95,
+        "p999": 37.85,
+        "max": 230.72
+      }
+    },
+    "steady": {
+      "end_to_end": {
+        "n": 727201,
+        "p50": 36.38,
+        "p99": 47.12,
+        "p999": 96.45,
+        "max": 254.9
+      },
+      "to_features": {
+        "n": 727201,
+        "p50": 13.86,
+        "p99": 24.19,
+        "p999": 45.28,
+        "max": 231.79
+      },
+      "to_app": {
+        "n": 727201,
+        "p50": 22.56,
+        "p99": 23.95,
+        "p999": 29.22,
+        "max": 230.68
+      }
+    },
+    "burst": {
+      "end_to_end": {
+        "n": 361759,
+        "p50": 39.0,
+        "p99": 49.52,
+        "p999": 150.93,
+        "max": 255.09
+      },
+      "to_features": {
+        "n": 361759,
+        "p50": 15.77,
+        "p99": 25.68,
+        "p999": 127.44,
+        "max": 232.5
+      },
+      "to_app": {
+        "n": 361759,
+        "p50": 23.71,
+        "p99": 25.17,
+        "p999": 28.93,
+        "max": 119.82
+      }
+    },
+    "after-burst": {
+      "end_to_end": {
+        "n": 181839,
+        "p50": 37.11,
+        "p99": 47.59,
+        "p999": 52.57,
+        "max": 253.0
+      },
+      "to_features": {
+        "n": 181839,
+        "p50": 14.13,
+        "p99": 24.68,
+        "p999": 26.19,
+        "max": 229.6
+      },
+      "to_app": {
+        "n": 181839,
+        "p50": 22.79,
+        "p99": 24.19,
+        "p999": 28.36,
+        "max": 38.64
+      }
+    },
+    "replay": {
+      "end_to_end": {
+        "n": 909042,
+        "p50": 36.74,
+        "p99": 47.59,
+        "p999": 135.28,
+        "max": 254.41
+      },
+      "to_features": {
+        "n": 909042,
+        "p50": 13.99,
+        "p99": 24.43,
+        "p999": 99.37,
+        "max": 230.67
+      },
+      "to_app": {
+        "n": 909042,
+        "p50": 22.79,
+        "p99": 24.19,
+        "p999": 36.74,
+        "max": 162.04
+      }
+    }
+  },
+  "replay": {
+    "rate_limit": 6000.0,
+    "started_s": 421.0,
+    "read": 2361474,
+    "history_records": 1455616,
+    "catch_up_seconds": 243.8,
+    "history_records_per_s": 5970,
+    "duplicates": 0,
+    "errors": {}
+  },
+  "replay_missing": 0,
+  "aborted": null,
+  "linger_ms": 20.0,
+  "read_mode": "direct",
+  "min_count": 1,
+  "poll_retry_ms": 1000.0,
+  "commit_ms": 5000.0,
+  "max_batch": 100,
+  "checks": {
+    "every_payment_acknowledged": true,
+    "every_payment_one_decision": true,
+    "drained_cards_declined_past_limit": true,
+    "replay_read_every_payment_once": true
+  },
+  "pass": true
+}

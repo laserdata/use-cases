@@ -1,0 +1,27 @@
+{
+  "cluster": "LaserData Cloud, cluster mode, 3 nodes", "cluster_region": "us-central1.gcp",
+  "laser_sdk": "0.9.1",
+  "python": "3.12.3",
+  "client_host_cpu": "Intel(R) Xeon(R) CPU @ 2.80GHz", "client_cores": 16,
+  "client_zone": "us-central1-a",
+  "client_machine": "n2-standard-16",
+  "test": "ramp", "scale": 1, "drivers": 50000, "rush_x": 2.5, "rush_at": 600, "rush_for": 300,
+  "restart_at": 1080, "restart_delay_s": 2, "replay_at": 1200,
+  "schedule": "0:50000,120:100000,240:150000,360:200000,480:250000", "duration_s": 600, "partitions": 8, "gateways": 4,
+  "dispatchers": 8, "linger_ms": 40, "max_batch": 1000, "max_wait_ms": 1000,
+  "min_count": 1, "commit_ms": 1000, "rebuild_s": 30, "budget_ms": 500,
+  "drivers_x": 1, "replay_rate": 0,
+  "started": "2026-12-03T11:05:29Z"
+}
+created mobility/pings: 8 partitions, retention 6 h
+{"index": 2, "partitions": [2, 6], "drivers": 62500, "sent": 4499977, "acked": 4499977, "failed": [], "seconds": 600.0, "backpressure_s": 0.0, "max_schedule_lag_s": 0.0, "send_ack_ms": {"p50": 1.9, "p99": 2.96, "p999": 6.17, "max": 155.15}, "batches": 28104, "batches_per_s": 46.8, "mean_batch": 160.12}
+{"index": 1, "partitions": [1, 5], "drivers": 62500, "sent": 4499986, "acked": 4499986, "failed": [], "seconds": 600.0, "backpressure_s": 0.0, "max_schedule_lag_s": 0.0, "send_ack_ms": {"p50": 1.83, "p99": 2.88, "p999": 6.17, "max": 211.23}, "batches": 28091, "batches_per_s": 46.8, "mean_batch": 160.19}
+{"index": 0, "partitions": [0, 4], "drivers": 62500, "sent": 4499989, "acked": 4499989, "failed": [], "seconds": 600.0, "backpressure_s": 0.0, "max_schedule_lag_s": 0.0, "send_ack_ms": {"p50": 1.9, "p99": 2.99, "p999": 6.38, "max": 154.82}, "batches": 28086, "batches_per_s": 46.8, "mean_batch": 160.22}
+{"index": 3, "partitions": [3, 7], "drivers": 62500, "sent": 4499969, "acked": 4499969, "failed": [], "seconds": 600.0, "backpressure_s": 0.0, "max_schedule_lag_s": 0.0, "send_ack_ms": {"p50": 1.9, "p99": 3.01, "p999": 6.66, "max": 155.05}, "batches": 28082, "batches_per_s": 46.8, "mean_batch": 160.24}
+{"pings_sent": 17999921, "missing": 0, "duplicates": 0, "send_failed": 0, "drivers": 250000, "wrong_last_ping": 0, "wrong_position": 0, "batches_per_s": 187.3, "aborted": null, "checks": {"every_ping_acknowledged": true, "every_ping_applied_once": true, "per_driver_order_kept": true, "latest_position_matches_last_ping": true, "p99_within_budget": false}, "pass": false}
+  drivers-50000  {'n': 1199843, 'p50': 27.26, 'p99': 44.39, 'p999': 46.19, 'max': 255.83}
+  drivers-100000 {'n': 2399829, 'p50': 32.93, 'p99': 46.19, 'p999': 56.36, 'max': 252.59}
+  drivers-150000 {'n': 3599872, 'p50': 39.0, 'p99': 55.25, 'p999': 168.39, 'max': 216.84}
+  drivers-200000 {'n': 4799859, 'p50': 2730.79, 'p99': 5875.35, 'p999': 6299.17, 'max': 6331.27}
+  drivers-250000 {'n': 6000518, 'p50': 22737.4, 'p99': 40493.05, 'p999': 42072.68, 'max': 42072.68}
+status 1

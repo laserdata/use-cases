@@ -1,0 +1,6 @@
+_src/
+__pycache__/
+*.pyc
+results/**/bits-*.bin
+cluster.env
+*.env

@@ -1,0 +1,10 @@
+{
+  "rate_limit": 6000.0,
+  "started_s": 420.6,
+  "read": 2361474,
+  "history_records": 1454195,
+  "catch_up_seconds": 243.6,
+  "history_records_per_s": 5968,
+  "duplicates": 0,
+  "errors": {}
+}

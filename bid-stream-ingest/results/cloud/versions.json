@@ -1,0 +1,8 @@
+{
+  "server": "Laser Streams 0.10.4",
+  "server_source": "LaserData Cloud console, deployment details page, read during the runs on 2026-12-03 (the console reports the build as Iggy 0.10.4)",
+  "client_sdk": "Laser SDK 0.9.1 for Python (laser-sdk on PyPI)",
+  "client_sdk_source": "env.json laser_sdk in every run folder; requirements.txt",
+  "client_language": "Python 3.12.3",
+  "client_language_source": "env.json python in every run folder"
+}

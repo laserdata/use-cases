@@ -1,0 +1,5 @@
+query,count
+"""transactional outbox""",57
+"""outbox pattern""",108
+"""dual write""",46
+"""dual writes""",26

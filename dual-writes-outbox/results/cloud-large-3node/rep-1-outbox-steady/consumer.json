@@ -1,0 +1,15 @@
+{
+  "orders_planned": 7000000,
+  "events_received": 6930006,
+  "distinct_orders": 6930006,
+  "duplicates": 0,
+  "out_of_range": 0,
+  "end_to_end_delay_ms": {
+    "p50": 262200,
+    "p90": 353260,
+    "p99": 374210,
+    "max": 378517.6
+  },
+  "errors": {},
+  "recreations": 0
+}

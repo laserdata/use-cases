@@ -1,0 +1,40 @@
+{
+  "nodes": 3,
+  "samples": 4992,
+  "t_start": 1796205657.532,
+  "t_end": 1796210648.665,
+  "cpu_max_pct": 19.9,
+  "cpu_median_pct": 9.0,
+  "under_replicated_max": 0,
+  "below_quorum_max": 0,
+  "restarts": 0,
+  "per_node": {
+    "1": {
+      "cpu_max_pct": 16.1,
+      "disk_growth_gib": 2.64,
+      "written_gib": 4.94,
+      "role_end": "leader"
+    },
+    "2": {
+      "cpu_max_pct": 19.9,
+      "disk_growth_gib": 3.11,
+      "written_gib": 4.94,
+      "role_end": "follower"
+    },
+    "3": {
+      "cpu_max_pct": 17.1,
+      "disk_growth_gib": 2.64,
+      "written_gib": 4.94,
+      "role_end": "follower"
+    }
+  },
+  "cpu_max_pct_in": {
+    "usage events sent": 19.9
+  },
+  "source": "results/cloud-metering/rep-1-billing",
+  "faults": {
+    "meter killed": 5,
+    "gateway killed": 1,
+    "network to cluster cut": 2
+  }
+}

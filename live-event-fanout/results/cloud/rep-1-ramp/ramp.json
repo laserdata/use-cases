@@ -1,0 +1,139 @@
+{
+  "test": "ramp",
+  "pass": true,
+  "checks": {
+    "none_missing": true,
+    "none_repeated_after_catch_up": true,
+    "match_versions_in_order": true,
+    "no_send_errors": true
+  },
+  "updates": 205380,
+  "readers": 200,
+  "deliveries_expected": 33326045,
+  "deliveries": 33326045,
+  "counts": {
+    "delivered": 33326045,
+    "reread": 0,
+    "unexpected_repeat": 0,
+    "missing": 0,
+    "version_out_of_order": 0,
+    "errors": 0,
+    "rebuilds": 0
+  },
+  "unfinished_readers": [],
+  "not_from_first": [],
+  "producer": {
+    "batches": 66323,
+    "batches_per_s": 91.5,
+    "send_p50_ms": 4.01,
+    "send_p99_ms": 9.47,
+    "send_max_ms": 747.94,
+    "max_behind_schedule_s": 1.505,
+    "partitions": 2,
+    "matches": 200,
+    "tick_ms": 20.0,
+    "seconds": 724.9
+  },
+  "latency_ms": {
+    "all_live": {
+      "n": 32814492,
+      "p50": 10.7,
+      "p90": 17.77,
+      "p99": 165.07,
+      "p999": 291.06,
+      "max": 1380.27
+    },
+    "phases": {
+      "join": {
+        "n": 511098,
+        "p50": 7.78,
+        "p90": 17.08,
+        "p99": 43.51,
+        "p999": 811.11,
+        "max": 1670.33
+      },
+      "readers-100": {
+        "n": 1637592,
+        "p50": 5.49,
+        "p90": 8.68,
+        "p99": 10.91,
+        "p999": 28.08,
+        "max": 739.35
+      },
+      "readers-200": {
+        "n": 3280500,
+        "p50": 7.86,
+        "p90": 12.3,
+        "p99": 17.42,
+        "p999": 97.42,
+        "max": 1380.27
+      },
+      "rate-300": {
+        "n": 7200000,
+        "p50": 9.31,
+        "p90": 13.05,
+        "p99": 23.02,
+        "p999": 68.77,
+        "max": 265.49
+      },
+      "rate-750": {
+        "n": 18000000,
+        "p50": 12.54,
+        "p90": 17.59,
+        "p99": 28.36,
+        "p999": 54.7,
+        "max": 238.06
+      },
+      "rate-1500": {
+        "n": 1476000,
+        "p50": 94.55,
+        "p90": 211.69,
+        "p99": 327.97,
+        "p999": 392.3,
+        "max": 449.32
+      },
+      "readers-48": {
+        "n": 788400,
+        "p50": 4.2,
+        "p90": 6.7,
+        "p99": 7.55,
+        "p999": 9.68,
+        "max": 216.9
+      },
+      "readers-24": {
+        "n": 432000,
+        "p50": 3.48,
+        "p90": 5.6,
+        "p99": 6.44,
+        "p999": 9.31,
+        "max": 212.39
+      }
+    },
+    "catchup": {
+      "n": 455,
+      "p50": 29.81,
+      "p90": 388.42,
+      "p99": 1244.23,
+      "p999": 1675.38,
+      "max": 1675.38
+    }
+  },
+  "reconnect": {
+    "events": [],
+    "readers_resumed": 0,
+    "back_on_live_updates_s_max": null,
+    "back_on_live_updates_s": []
+  },
+  "client_cpu_pct_of_vm_max": 85.2,
+  "client_cpu_pct_of_vm_by_phase": {
+    "join": 0,
+    "readers-100": 8.3,
+    "readers-200": 28.7,
+    "rate-300": 29.9,
+    "rate-750": 57.8,
+    "rate-1500": 85.2,
+    "readers-48": 3.4,
+    "readers-24": 1.5
+  },
+  "abort": "gateway 7: p99 over 100 ms for 5 s in a row"
+}

@@ -1,0 +1,33 @@
+== "latency spike" OR "high latency" OR "p99" OR "tail latency" OR "end-to-end latency"
+59c nats-server #941 2019-04 Performance issues with locks and sublist cache
+60c librdkafka #31 2013-11 producer message queue persistance on disk
+55c nats-server #2384 2021-07 Jetstream: transactional batch publish messages
+49c librdkafka #1067 2017-02 Windows Kafka Performance issue 
+42c redpanda #18300 2024-05 CI Failure (p99 or p999 latency exceeds threshold) in `OMBValidationTest.test_common_workload`
+39c confluent-kafka-go #203 2018-06 Crash on message retry enqueue
+38c confluent-kafka-go #344 2019-06 Kafka consumer gets stuck after exceeding max.poll.interval.ms
+35c librdkafka #1666 2018-02 Produce queue latency delay in librdkafka
+35c pulsar #110 2016-11 100% CPU Usage on Bookies
+34c librdkafka #2912 2020-05 Random latency spikes when producing messages
+== "duplicate messages" OR "message loss" OR "lost messages" OR "messages lost"
+55c pulsar #22709 2024-05 [Bug] Acknowledgements lost on bookies and brokers restart resulting in messages not being delivered
+51c nats-server #5122 2024-02 nats str backup fails with "backup timed out after receiving no data for a long period" just after a few seconds [v2.10.11]
+51c nats-server #2732 2021-12 Consumer stopped working after errPartialCache (nats-server oom-killed)
+49c librdkafka #1067 2017-02 Windows Kafka Performance issue 
+48c librdkafka #768 2016-08 Multiple Subscribe for the same topics
+44c nats-server #3612 2022-11 "Dangling" messages on stream
+42c nats-server #3116 2022-05 MQTT support should be horizontal scalable
+42c nats-server #2356 2021-07 Suggest repair actions for JetStream cluster consumer NO quorum issue
+40c nats-server #2043 2021-03 Message Group / Sequential Convoy pattern
+39c nats-server #4648 2023-10 JetStream memory leak? [v2.10.2, v2.10.18]
+== "offsetsForTimes" OR "seek to timestamp" OR "replay messages" OR "reprocess" OR "rewind"
+37c pulsar #7682 2020-07 Stuck consumer: terminate called after throwing an instance of 'std::bad_alloc'
+35c librdkafka #601 2016-04 Consumer group support
+26c pulsar #23845 2025-01 [Bug] Key_Shared subscription doesn't always deliver messages from the replay queue after a consumer disconnects and leaves a backlog unless new messages are produced
+26c pulsar #5454 2019-10 mysql JDBC Sink - consumer error
+24c kafka-go #123 2018-10 Way to get batch messages and commit if the batch is successful
+23c nats-server #4121 2023-05 Ability to reset consumer start sequence
+21c sarama #1570 2020-01 commit offset manually when using consumer group 
+19c redpanda #4261 2022-04 The broker received an out of order sequence number.
+18c nats-server #5049 2024-02 Include payload in term advisories
+18c librdkafka #137 2014-08 Event callbacks

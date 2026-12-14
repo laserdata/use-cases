@@ -1,0 +1,37 @@
+{
+  "cluster_region": "us-central1.gcp",
+  "laser_sdk": "0.9.1",
+  "python": "3.12.3",
+  "client_cores": 8, "client_zone": "us-central1-a", "client_machine": "n2-standard-8",
+  "test": "smoke", "scale": 0.1, "rate": 2000, "partitions": 2,
+  "before_s": 600, "stopped_s": 7200, "after_s": 2400,
+  "expiry_ms": 600000, "max_topic_bytes": 2147483648,
+  "started": "2026-12-02T09:46:06Z"
+}
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Traceback (most recent call last):
+  File "/opt/fp/kit/footprint/smoke.py", line 37, in <module>
+    sys.exit(asyncio.run(main()))
+             ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/runners.py", line 194, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/opt/fp/kit/footprint/smoke.py", line 8, in main
+    laser = await c.connect()
+            ^^^^^^^^^^^^^^^^^
+  File "/opt/fp/kit/footprint/common.py", line 41, in connect
+    return await ls.Laser.connect(CONNECTION)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+laser_sdk.TimeoutError: timed out waiting for the Iggy server to accept the connection
+status 1

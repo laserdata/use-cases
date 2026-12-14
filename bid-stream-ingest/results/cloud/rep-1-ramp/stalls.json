@@ -1,0 +1,64 @@
+{
+  "late_replies": 968,
+  "episodes": 5,
+  "longest_episode_s": 0.203,
+  "max_round_trip_ms": 278.8,
+  "gap_between_episodes_s": {
+    "min": 2.1,
+    "max": 12.7
+  },
+  "episodes_mostly_to_bidder": 5,
+  "episodes_mostly_to_exchange": 0,
+  "list": [
+    {
+      "first_s": 2.601,
+      "last_s": 2.795,
+      "replies": 187,
+      "max_ms": 269.6,
+      "hop": [
+        187,
+        0
+      ]
+    },
+    {
+      "first_s": 8.931,
+      "last_s": 9.131,
+      "replies": 192,
+      "max_ms": 277.3,
+      "hop": [
+        192,
+        0
+      ]
+    },
+    {
+      "first_s": 11.277,
+      "last_s": 11.473,
+      "replies": 194,
+      "max_ms": 278.7,
+      "hop": [
+        194,
+        0
+      ]
+    },
+    {
+      "first_s": 24.211,
+      "last_s": 24.409,
+      "replies": 194,
+      "max_ms": 278.8,
+      "hop": [
+        194,
+        0
+      ]
+    },
+    {
+      "first_s": 28.785,
+      "last_s": 28.989,
+      "replies": 201,
+      "max_ms": 276.6,
+      "hop": [
+        201,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"index": 3, "life": 1, "life_start_ns": 1796295930276739537, "partitions": [3], "applied": 2249983, "rebuild_applied": 0, "rebuild_seconds": null, "drivers_at_head": null, "stored_at_start": {}, "window_gap": {}, "duplicates": 0, "reread": 0, "out_of_range": 0, "order_violations": 0, "gaps": 0, "order_examples": [], "drivers": 31250, "errors": {}, "rides": 12740, "unmatched": 2}

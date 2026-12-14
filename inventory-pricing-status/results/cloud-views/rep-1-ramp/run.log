@@ -1,0 +1,27 @@
+{
+  "cluster": "LaserData Cloud, cluster mode, 3 nodes", "cluster_region": "us-central1.gcp",
+  "laser_sdk": "0.9.1",
+  "python": "3.12.3",
+  "client_host_cpu": "Architecture:                            x86_64", "client_cores": 16,
+  "client_zone": "us-central1-a",
+  "client_machine": "n2-standard-16",
+  "test": "ramp", "scale": 1, "rate": 3000, "spike_x": 5, "spike_at": 300, "spike_for": 120,
+  "schedule": "0:3000,120:6000,240:9000,360:12000,480:15000,600:20000,720:30000", "restarts": "", "restart_delay_s": 5,
+  "catalog_partitions": 2, "order_partitions": 1,
+  "linger_ms": 20, "max_batch": 100, "max_wait_ms": 1000, "min_count": 1, "rebuild_rate": 50000,
+  "started": "2026-12-05T10:39:06Z"
+}
+created commerce: catalog (2 partitions) and orders (1), message expiry 3 days
+{'index': 2, 'topic': 'orders', 'partition': 0, 'sent': 708182, 'acked': 708182, 'failed': [], 'seconds': 505.2, 'backpressure_s': 0.0, 'max_schedule_lag_ms': 5.8, 'send_ack_ms': {'p50': 1.6, 'p99': 2.09, 'p999': 5.17, 'max': 11.81}, 'batches': 22219, 'mean_batch': 31.87, 'batches_per_s': 44.0, 'batches_per_s_peak': 46, 'orders_opened': 159116}
+{'index': 0, 'topic': 'catalog', 'partition': 0, 'sent': 1591162, 'acked': 1591162, 'failed': [], 'seconds': 505.2, 'backpressure_s': 0.0, 'max_schedule_lag_ms': 1.0, 'send_ack_ms': {'p50': 1.85, 'p99': 2.62, 'p999': 7.31, 'max': 11.97}, 'batches': 23199, 'mean_batch': 68.59, 'batches_per_s': 45.9, 'batches_per_s_peak': 62, 'orders_opened': None}
+{'index': 1, 'topic': 'catalog', 'partition': 1, 'sent': 1591161, 'acked': 1591161, 'failed': [], 'seconds': 505.2, 'backpressure_s': 0.0, 'max_schedule_lag_ms': 0.0, 'send_ack_ms': {'p50': 1.94, 'p99': 2.6, 'p999': 7.78, 'max': 9.12}, 'batches': 23147, 'mean_batch': 68.74, 'batches_per_s': 45.8, 'batches_per_s_peak': 61, 'orders_opened': None}
+{"changes_sent": 3890505, "send_failed": 0, "batches_per_s": 135.7, "aborted": "view-storefront-p1: 10 s p99 224.7 ms over 100 ms at second 502", "checks": {"every_change_acknowledged": true, "every_view_matches_truth": true, "none_missing_none_repeated": true, "per_key_order_kept": true, "every_restart_caught_up": true}, "pass": true}
+  pricing     missing 0 dup 0 older 0 gaps 0 mismatched 0/892933 incarnations 2
+  storefront  missing 0 dup 0 older 0 gaps 0 mismatched 0/892933 incarnations 2
+  tracker     missing 0 dup 0 older 0 gaps 0 mismatched 0/159116 incarnations 1
+  rate-3000        change->view {'n': 628180, 'p50': 15.31, 'p99': 24.92, 'p999': 28.65, 'max': 32.12}
+  rate-6000        change->view {'n': 1276182, 'p50': 17.25, 'p99': 25.68, 'p999': 30.71, 'max': 37.32}
+  rate-9000        change->view {'n': 1924317, 'p50': 19.05, 'p99': 26.99, 'p999': 35.31, 'max': 42.79}
+  rate-12000       change->view {'n': 2571932, 'p50': 30.41, 'p99': 46.19, 'p999': 56.92, 'max': 68.94}
+  rate-15000       change->view {'n': 672217, 'p50': 32.28, 'p99': 85.6, 'p999': 222.49, 'max': 243.65}
+status 0

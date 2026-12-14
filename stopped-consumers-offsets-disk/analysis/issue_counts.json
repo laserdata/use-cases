@@ -1,0 +1,58 @@
+{
+  "pulled": "2026-12-02",
+  "status": "partial: Stack Overflow API throttled this IP (throttle_violation, ~20 h); rerun issue_counts.py to fill it (cached queries are reused)",
+  "github": {
+    "position_lost": {
+      "confluentinc/librdkafka": 49,
+      "confluentinc/confluent-kafka-go": 5,
+      "confluentinc/confluent-kafka-python": 9,
+      "IBM/sarama": 12,
+      "segmentio/kafka-go": 2,
+      "tulios/kafkajs": 16,
+      "strimzi/strimzi-kafka-operator": 11,
+      "redpanda-data/redpanda": 47,
+      "apache/pulsar": 0,
+      "nats-io/nats-server": 0
+    },
+    "unread_deleted": {
+      "confluentinc/librdkafka": 5,
+      "confluentinc/confluent-kafka-go": 4,
+      "confluentinc/confluent-kafka-python": 5,
+      "IBM/sarama": 7,
+      "segmentio/kafka-go": 4,
+      "tulios/kafkajs": 2,
+      "strimzi/strimzi-kafka-operator": 3,
+      "redpanda-data/redpanda": 3,
+      "apache/pulsar": 1,
+      "nats-io/nats-server": 7
+    },
+    "disk_full": {
+      "confluentinc/librdkafka": 4,
+      "confluentinc/confluent-kafka-go": 2,
+      "confluentinc/confluent-kafka-python": 2,
+      "IBM/sarama": 2,
+      "segmentio/kafka-go": 0,
+      "tulios/kafkajs": 0,
+      "strimzi/strimzi-kafka-operator": 28,
+      "redpanda-data/redpanda": 163,
+      "apache/pulsar": 38,
+      "nats-io/nats-server": 32
+    }
+  },
+  "github_by_theme": {
+    "position_lost": 151,
+    "unread_deleted": 41,
+    "disk_full": 271
+  },
+  "hackernews": {
+    "position_lost": 12,
+    "unread_deleted": 4,
+    "disk_full": 40
+  },
+  "stackoverflow": null,
+  "totals": {
+    "github_issues": 463,
+    "hackernews_comments_unique": 55,
+    "stackoverflow_questions": null
+  }
+}

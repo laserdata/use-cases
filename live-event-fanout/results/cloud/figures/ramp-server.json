@@ -1,0 +1,59 @@
+{
+  "nodes": 3,
+  "samples": 847,
+  "t_start": 1796295803.01,
+  "t_end": 1796296649.632,
+  "cpu_max_pct": 96.2,
+  "cpu_median_pct": 11.1,
+  "under_replicated_max": 0,
+  "below_quorum_max": 0,
+  "restarts": 0,
+  "per_node": {
+    "1": {
+      "cpu_max_pct": 92.2,
+      "disk_growth_gib": 1.18,
+      "written_gib": 0.9,
+      "role_end": "leader"
+    },
+    "2": {
+      "cpu_max_pct": 96.2,
+      "disk_growth_gib": 0.3,
+      "written_gib": 0.9,
+      "role_end": "follower"
+    },
+    "3": {
+      "cpu_max_pct": 43.5,
+      "disk_growth_gib": 0.31,
+      "written_gib": 0.9,
+      "role_end": "follower"
+    }
+  },
+  "cpu_max_pct_in": {
+    "300/s": 71.6,
+    "750/s": 73.8,
+    "1,500/s": 69.7
+  },
+  "source": "results/cloud/rep-1-ramp",
+  "load_window": {
+    "t_start": 1796295878.009,
+    "t_end": 1796296601.632,
+    "samples": 724,
+    "cpu_max_pct": 96.2,
+    "under_replicated_max": 0,
+    "below_quorum_max": 0,
+    "restarts": 0
+  },
+  "setup_window": {
+    "t_start": 1796295866.011,
+    "t_end": 1796295875.633,
+    "samples": 12,
+    "cpu_max_pct": 38.6,
+    "under_replicated_max": 0,
+    "below_quorum_max": 0,
+    "restarts": 0
+  },
+  "faults": {
+    "readers reconnected": 0,
+    "reconnect wave": 0
+  }
+}

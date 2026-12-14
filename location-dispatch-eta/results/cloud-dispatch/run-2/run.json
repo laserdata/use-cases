@@ -1,0 +1,366 @@
+{
+  "test": "run",
+  "partitions": 8,
+  "gateways": 4,
+  "dispatchers": 8,
+  "retention_ms": 21600000.0,
+  "ping_interval_s": 5.0,
+  "budget_ms": 500.0,
+  "schedule": [
+    [
+      0.0,
+      50000
+    ],
+    [
+      600.0,
+      125000
+    ],
+    [
+      900.0,
+      50000
+    ]
+  ],
+  "duration_s": 1500.0,
+  "linger_ms": 40.0,
+  "max_batch": 1000,
+  "commit_ms": 1000.0,
+  "rebuild_s": 30.0,
+  "pings_sent": 19499984,
+  "send_failed": 0,
+  "missing": 0,
+  "duplicates": 0,
+  "drivers": 125000,
+  "wrong_last_ping": 0,
+  "wrong_position": 0,
+  "drivers_offline_before_restart_not_held": 75000,
+  "drivers_checked": 50000,
+  "batches": 282089,
+  "batches_per_s": 188.0,
+  "mean_batch": 69.1,
+  "gateway_send_ack_ms": [
+    {
+      "p50": 1.67,
+      "p99": 2.38,
+      "p999": 2.91,
+      "max": 202.95
+    },
+    {
+      "p50": 1.57,
+      "p99": 2.27,
+      "p999": 2.82,
+      "max": 212.86
+    },
+    {
+      "p50": 1.63,
+      "p99": 2.35,
+      "p999": 2.88,
+      "max": 201.69
+    },
+    {
+      "p50": 1.67,
+      "p99": 2.36,
+      "p999": 2.84,
+      "max": 202.65
+    }
+  ],
+  "gateway_max_schedule_lag_s": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "gateway_backpressure_s": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "read_errors": {},
+  "phases": {
+    "warmup": {
+      "n": 599856,
+      "p50": 27.53,
+      "p99": 44.39,
+      "p999": 45.28,
+      "max": 50.77
+    },
+    "steady": {
+      "n": 5399992,
+      "p50": 27.26,
+      "p99": 44.83,
+      "p999": 63.51,
+      "max": 253.63
+    },
+    "rush-hour": {
+      "n": 7499773,
+      "p50": 36.02,
+      "p99": 80.63,
+      "p999": 97.42,
+      "max": 215.6
+    },
+    "after-rush": {
+      "n": 1794629,
+      "p50": 27.81,
+      "p99": 72.27,
+      "p999": 92.69,
+      "max": 214.22
+    },
+    "after-restart": {
+      "n": 1146046,
+      "p50": 27.26,
+      "p99": 44.83,
+      "p999": 61.64,
+      "max": 258.29
+    },
+    "during-replay": {
+      "n": 3000132,
+      "p50": 27.53,
+      "p99": 45.73,
+      "p999": 64.78,
+      "max": 254.36
+    }
+  },
+  "all_live": {
+    "n": 19440428,
+    "p50": 31.65,
+    "p99": 71.56,
+    "p999": 91.77,
+    "max": 258.29
+  },
+  "rides": 237454,
+  "rides_unmatched": 214,
+  "position_age_ms": {
+    "n": 237240,
+    "p50": 2730.79,
+    "p99": 156706.62,
+    "p999": 180130.22,
+    "max": 184470.46
+  },
+  "eta_min": {
+    "n": 237240,
+    "p50": 0.36,
+    "p99": 1.05,
+    "p999": 1.39,
+    "max": 7.22
+  },
+  "restart": {
+    "killed_at_s": 1080.0,
+    "processes_killed": 8,
+    "down_seconds_max": 2.11,
+    "rebuild_seconds_max": 4.13,
+    "rebuild_pings": 273520,
+    "drivers_online": 50000,
+    "drivers_restored": 50000,
+    "window_gaps": 0,
+    "reread_after_restart": 4746,
+    "backlog": {
+      "n": 54810,
+      "p50": 1564.2,
+      "p99": 4581.42,
+      "p999": 4815.11,
+      "max": 4841.54
+    }
+  },
+  "replay": {
+    "from_s": 600.0,
+    "to_s": 900.0,
+    "rate_limit": 0.0,
+    "started_s": 1201.7,
+    "seek_seconds": 0.07,
+    "read": 7600000,
+    "in_window": 7499773,
+    "seconds": 26.9,
+    "per_s": 282478,
+    "missing": 0,
+    "duplicates": 0
+  },
+  "lives": [
+    {
+      "index": 0,
+      "life": 1,
+      "applied": 1912316,
+      "rebuild_seconds": null,
+      "drivers_at_head": null,
+      "duplicates": 0,
+      "reread": 0,
+      "order_violations": 0,
+      "gaps": 0
+    },
+    {
+      "index": 0,
+      "life": 2,
+      "applied": 525183,
+      "rebuild_seconds": 2.55,
+      "drivers_at_head": 6250,
+      "duplicates": 0,
+      "reread": 0,
+      "order_violations": 0,
+      "gaps": 0
+    },
+    {
+      "index": 1,
+      "life": 1,
+      "applied": 1911604,
+      "rebuild_seconds": null,
+      "drivers_at_head": null,
+      "duplicates": 0,
+      "reread": 0,
+      "order_violations": 0,
+      "gaps": 0
+    },
+    {
+      "index": 1,
+      "life": 2,
+      "applied": 525895,
+      "rebuild_seconds": 3.56,
+      "drivers_at_head": 6250,
+      "duplicates": 0,
+      "reread": 830,
+      "order_violations": 0,
+      "gaps": 0
+    },
+    {
+      "index": 2,
+      "life": 1,
+      "applied": 1911337,
+      "rebuild_seconds": null,
+      "drivers_at_head": null,
+      "duplicates": 0,
+      "reread": 0,
+      "order_violations": 0,
+      "gaps": 0
+    },
+    {
+      "index": 2,
+      "life": 2,
+      "applied": 526161,
+      "rebuild_seconds": 3.46,
+      "drivers_at_head": 6250,
+      "duplicates": 0,
+      "reread": 1077,
+      "order_violations": 0,
+      "gaps": 0
+    },
+    {
+      "index": 3,
+      "life": 1,
+      "applied": 1912268,
+      "rebuild_seconds": null,
+      "drivers_at_head": null,
+      "duplicates": 0,
+      "reread": 0,
+      "order_violations": 0,
+      "gaps": 0
+    },
+    {
+      "index": 3,
+      "life": 2,
+      "applied": 525230,
+      "rebuild_seconds": 4.09,
+      "drivers_at_head": 6250,
+      "duplicates": 0,
+      "reread": 186,
+      "order_violations": 0,
+      "gaps": 0
+    },
+    {
+      "index": 4,
+      "life": 1,
+      "applied": 1911112,
+      "rebuild_seconds": null,
+      "drivers_at_head": null,
+      "duplicates": 0,
+      "reread": 0,
+      "order_violations": 0,
+      "gaps": 0
+    },
+    {
+      "index": 4,
+      "life": 2,
+      "applied": 526387,
+      "rebuild_seconds": 3.25,
+      "drivers_at_head": 6250,
+      "duplicates": 0,
+      "reread": 1207,
+      "order_violations": 0,
+      "gaps": 0
+    },
+    {
+      "index": 5,
+      "life": 1,
+      "applied": 1912152,
+      "rebuild_seconds": null,
+      "drivers_at_head": null,
+      "duplicates": 0,
+      "reread": 0,
+      "order_violations": 0,
+      "gaps": 0
+    },
+    {
+      "index": 5,
+      "life": 2,
+      "applied": 525345,
+      "rebuild_seconds": 4.13,
+      "drivers_at_head": 6250,
+      "duplicates": 0,
+      "reread": 155,
+      "order_violations": 0,
+      "gaps": 0
+    },
+    {
+      "index": 6,
+      "life": 1,
+      "applied": 1912047,
+      "rebuild_seconds": null,
+      "drivers_at_head": null,
+      "duplicates": 0,
+      "reread": 0,
+      "order_violations": 0,
+      "gaps": 0
+    },
+    {
+      "index": 6,
+      "life": 2,
+      "applied": 525451,
+      "rebuild_seconds": 3.14,
+      "drivers_at_head": 6250,
+      "duplicates": 0,
+      "reread": 322,
+      "order_violations": 0,
+      "gaps": 0
+    },
+    {
+      "index": 7,
+      "life": 1,
+      "applied": 1911414,
+      "rebuild_seconds": null,
+      "drivers_at_head": null,
+      "duplicates": 0,
+      "reread": 0,
+      "order_violations": 0,
+      "gaps": 0
+    },
+    {
+      "index": 7,
+      "life": 2,
+      "applied": 526082,
+      "rebuild_seconds": 2.96,
+      "drivers_at_head": 6250,
+      "duplicates": 0,
+      "reread": 969,
+      "order_violations": 0,
+      "gaps": 0
+    }
+  ],
+  "aborted": null,
+  "checks": {
+    "every_ping_acknowledged": true,
+    "every_ping_applied_once": true,
+    "per_driver_order_kept": true,
+    "latest_position_matches_last_ping": true,
+    "p99_within_budget": true,
+    "restart_restored_every_driver": true,
+    "replay_read_window_once": true
+  },
+  "pass": true
+}

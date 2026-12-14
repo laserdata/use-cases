@@ -1,0 +1,672 @@
+{
+  "pulled": "2026-12-02",
+  "github": {
+    "offline_loss_or_block": {
+      "unique": 829,
+      "per_repo": {
+        "confluentinc/librdkafka": 333,
+        "confluentinc/confluent-kafka-go": 54,
+        "confluentinc/confluent-kafka-python": 88,
+        "IBM/sarama": 48,
+        "segmentio/kafka-go": 16,
+        "tulios/kafkajs": 27,
+        "strimzi/strimzi-kafka-operator": 38,
+        "redpanda-data/redpanda": 45,
+        "apache/pulsar": 137,
+        "nats-io/nats-server": 43
+      }
+    },
+    "catch_up_after_reconnect": {
+      "unique": 469,
+      "per_repo": {
+        "confluentinc/librdkafka": 71,
+        "confluentinc/confluent-kafka-go": 13,
+        "confluentinc/confluent-kafka-python": 17,
+        "IBM/sarama": 30,
+        "segmentio/kafka-go": 13,
+        "tulios/kafkajs": 24,
+        "strimzi/strimzi-kafka-operator": 8,
+        "redpanda-data/redpanda": 10,
+        "apache/pulsar": 177,
+        "nats-io/nats-server": 106
+      }
+    },
+    "edge_intermittent_small_hw": {
+      "unique": 62,
+      "per_repo": {
+        "confluentinc/librdkafka": 7,
+        "confluentinc/confluent-kafka-go": 3,
+        "confluentinc/confluent-kafka-python": 5,
+        "IBM/sarama": 2,
+        "segmentio/kafka-go": 1,
+        "tulios/kafkajs": 1,
+        "strimzi/strimzi-kafka-operator": 2,
+        "redpanda-data/redpanda": 13,
+        "apache/pulsar": 10,
+        "nats-io/nats-server": 18
+      }
+    }
+  },
+  "stackoverflow": {},
+  "hackernews": {
+    "offline_loss_or_block": 7,
+    "catch_up_after_reconnect": 47,
+    "edge_intermittent_small_hw": 38
+  },
+  "queries": [
+    {
+      "source": "github",
+      "theme": "offline_loss_or_block",
+      "query": "repo:confluentinc/librdkafka is:issue \"all brokers down\" OR \"all brokers are down\" OR \"broker unavailable\" OR \"brokers unavailable\" OR \"cluster unreachable\" OR \"server unreachable\"",
+      "total_count": 152,
+      "fetched": 152
+    },
+    {
+      "source": "github",
+      "theme": "offline_loss_or_block",
+      "query": "repo:confluentinc/librdkafka is:issue \"network outage\" OR \"network down\" OR \"lost connection\" OR \"connection lost\" OR \"network partition\" OR \"broker is down\"",
+      "total_count": 156,
+      "fetched": 156
+    },
+    {
+      "source": "github",
+      "theme": "offline_loss_or_block",
+      "query": "repo:confluentinc/librdkafka is:issue \"queue full\" OR \"buffer full\" OR \"Local: Queue full\" OR \"QUEUE_FULL\" OR \"buffer exhausted\" OR \"BufferExhaustedException\"",
+      "total_count": 94,
+      "fetched": 94
+    },
+    {
+      "source": "github",
+      "theme": "offline_loss_or_block",
+      "query": "repo:confluentinc/confluent-kafka-go is:issue \"all brokers down\" OR \"all brokers are down\" OR \"broker unavailable\" OR \"brokers unavailable\" OR \"cluster unreachable\" OR \"server unreachable\"",
+      "total_count": 22,
+      "fetched": 22
+    },
+    {
+      "source": "github",
+      "theme": "offline_loss_or_block",
+      "query": "repo:confluentinc/confluent-kafka-go is:issue \"network outage\" OR \"network down\" OR \"lost connection\" OR \"connection lost\" OR \"network partition\" OR \"broker is down\"",
+      "total_count": 24,
+      "fetched": 24
+    },
+    {
+      "source": "github",
+      "theme": "offline_loss_or_block",
+      "query": "repo:confluentinc/confluent-kafka-go is:issue \"queue full\" OR \"buffer full\" OR \"Local: Queue full\" OR \"QUEUE_FULL\" OR \"buffer exhausted\" OR \"BufferExhaustedException\"",
+      "total_count": 16,
+      "fetched": 16
+    },
+    {
+      "source": "github",
+      "theme": "offline_loss_or_block",
+      "query": "repo:confluentinc/confluent-kafka-python is:issue \"all brokers down\" OR \"all brokers are down\" OR \"broker unavailable\" OR \"brokers unavailable\" OR \"cluster unreachable\" OR \"server unreachable\"",
+      "total_count": 42,
+      "fetched": 42
+    },
+    {
+      "source": "github",
+      "theme": "offline_loss_or_block",
+      "query": "repo:confluentinc/confluent-kafka-python is:issue \"network outage\" OR \"network down\" OR \"lost connection\" OR \"connection lost\" OR \"network partition\" OR \"broker is down\"",
+      "total_count": 41,
+      "fetched": 41
+    },
+    {
+      "source": "github",
+      "theme": "offline_loss_or_block",
+      "query": "repo:confluentinc/confluent-kafka-python is:issue \"queue full\" OR \"buffer full\" OR \"Local: Queue full\" OR \"QUEUE_FULL\" OR \"buffer exhausted\" OR \"BufferExhaustedException\"",
+      "total_count": 22,
+      "fetched": 22
+    },
+    {
+      "source": "github",
+      "theme": "offline_loss_or_block",
+      "query": "repo:IBM/sarama is:issue \"all brokers down\" OR \"all brokers are down\" OR \"broker unavailable\" OR \"brokers unavailable\" OR \"cluster unreachable\" OR \"server unreachable\"",
+      "total_count": 14,
+      "fetched": 14
+    },
+    {
+      "source": "github",
+      "theme": "offline_loss_or_block",
+      "query": "repo:IBM/sarama is:issue \"network outage\" OR \"network down\" OR \"lost connection\" OR \"connection lost\" OR \"network partition\" OR \"broker is down\"",
+      "total_count": 31,
+      "fetched": 31
+    },
+    {
+      "source": "github",
+      "theme": "offline_loss_or_block",
+      "query": "repo:IBM/sarama is:issue \"queue full\" OR \"buffer full\" OR \"Local: Queue full\" OR \"QUEUE_FULL\" OR \"buffer exhausted\" OR \"BufferExhaustedException\"",
+      "total_count": 8,
+      "fetched": 8
+    },
+    {
+      "source": "github",
+      "theme": "offline_loss_or_block",
+      "query": "repo:segmentio/kafka-go is:issue \"all brokers down\" OR \"all brokers are down\" OR \"broker unavailable\" OR \"brokers unavailable\" OR \"cluster unreachable\" OR \"server unreachable\"",
+      "total_count": 3,
+      "fetched": 3
+    },
+    {
+      "source": "github",
+      "theme": "offline_loss_or_block",
+      "query": "repo:segmentio/kafka-go is:issue \"network outage\" OR \"network down\" OR \"lost connection\" OR \"connection lost\" OR \"network partition\" OR \"broker is down\"",
+      "total_count": 11,
+      "fetched": 11
+    },
+    {
+      "source": "github",
+      "theme": "offline_loss_or_block",
+      "query": "repo:segmentio/kafka-go is:issue \"queue full\" OR \"buffer full\" OR \"Local: Queue full\" OR \"QUEUE_FULL\" OR \"buffer exhausted\" OR \"BufferExhaustedException\"",
+      "total_count": 2,
+      "fetched": 2
+    },
+    {
+      "source": "github",
+      "theme": "offline_loss_or_block",
+      "query": "repo:tulios/kafkajs is:issue \"all brokers down\" OR \"all brokers are down\" OR \"broker unavailable\" OR \"brokers unavailable\" OR \"cluster unreachable\" OR \"server unreachable\"",
+      "total_count": 4,
+      "fetched": 4
+    },
+    {
+      "source": "github",
+      "theme": "offline_loss_or_block",
+      "query": "repo:tulios/kafkajs is:issue \"network outage\" OR \"network down\" OR \"lost connection\" OR \"connection lost\" OR \"network partition\" OR \"broker is down\"",
+      "total_count": 21,
+      "fetched": 21
+    },
+    {
+      "source": "github",
+      "theme": "offline_loss_or_block",
+      "query": "repo:tulios/kafkajs is:issue \"queue full\" OR \"buffer full\" OR \"Local: Queue full\" OR \"QUEUE_FULL\" OR \"buffer exhausted\" OR \"BufferExhaustedException\"",
+      "total_count": 4,
+      "fetched": 4
+    },
+    {
+      "source": "github",
+      "theme": "offline_loss_or_block",
+      "query": "repo:strimzi/strimzi-kafka-operator is:issue \"all brokers down\" OR \"all brokers are down\" OR \"broker unavailable\" OR \"brokers unavailable\" OR \"cluster unreachable\" OR \"server unreachable\"",
+      "total_count": 14,
+      "fetched": 14
+    },
+    {
+      "source": "github",
+      "theme": "offline_loss_or_block",
+      "query": "repo:strimzi/strimzi-kafka-operator is:issue \"network outage\" OR \"network down\" OR \"lost connection\" OR \"connection lost\" OR \"network partition\" OR \"broker is down\"",
+      "total_count": 24,
+      "fetched": 24
+    },
+    {
+      "source": "github",
+      "theme": "offline_loss_or_block",
+      "query": "repo:strimzi/strimzi-kafka-operator is:issue \"queue full\" OR \"buffer full\" OR \"Local: Queue full\" OR \"QUEUE_FULL\" OR \"buffer exhausted\" OR \"BufferExhaustedException\"",
+      "total_count": 2,
+      "fetched": 2
+    },
+    {
+      "source": "github",
+      "theme": "offline_loss_or_block",
+      "query": "repo:redpanda-data/redpanda is:issue \"all brokers down\" OR \"all brokers are down\" OR \"broker unavailable\" OR \"brokers unavailable\" OR \"cluster unreachable\" OR \"server unreachable\"",
+      "total_count": 17,
+      "fetched": 17
+    },
+    {
+      "source": "github",
+      "theme": "offline_loss_or_block",
+      "query": "repo:redpanda-data/redpanda is:issue \"network outage\" OR \"network down\" OR \"lost connection\" OR \"connection lost\" OR \"network partition\" OR \"broker is down\"",
+      "total_count": 23,
+      "fetched": 23
+    },
+    {
+      "source": "github",
+      "theme": "offline_loss_or_block",
+      "query": "repo:redpanda-data/redpanda is:issue \"queue full\" OR \"buffer full\" OR \"Local: Queue full\" OR \"QUEUE_FULL\" OR \"buffer exhausted\" OR \"BufferExhaustedException\"",
+      "total_count": 5,
+      "fetched": 5
+    },
+    {
+      "source": "github",
+      "theme": "offline_loss_or_block",
+      "query": "repo:apache/pulsar is:issue \"all brokers down\" OR \"all brokers are down\" OR \"broker unavailable\" OR \"brokers unavailable\" OR \"cluster unreachable\" OR \"server unreachable\"",
+      "total_count": 46,
+      "fetched": 46
+    },
+    {
+      "source": "github",
+      "theme": "offline_loss_or_block",
+      "query": "repo:apache/pulsar is:issue \"network outage\" OR \"network down\" OR \"lost connection\" OR \"connection lost\" OR \"network partition\" OR \"broker is down\"",
+      "total_count": 57,
+      "fetched": 57
+    },
+    {
+      "source": "github",
+      "theme": "offline_loss_or_block",
+      "query": "repo:apache/pulsar is:issue \"queue full\" OR \"buffer full\" OR \"Local: Queue full\" OR \"QUEUE_FULL\" OR \"buffer exhausted\" OR \"BufferExhaustedException\"",
+      "total_count": 42,
+      "fetched": 42
+    },
+    {
+      "source": "github",
+      "theme": "offline_loss_or_block",
+      "query": "repo:nats-io/nats-server is:issue \"all brokers down\" OR \"all brokers are down\" OR \"broker unavailable\" OR \"brokers unavailable\" OR \"cluster unreachable\" OR \"server unreachable\"",
+      "total_count": 4,
+      "fetched": 4
+    },
+    {
+      "source": "github",
+      "theme": "offline_loss_or_block",
+      "query": "repo:nats-io/nats-server is:issue \"network outage\" OR \"network down\" OR \"lost connection\" OR \"connection lost\" OR \"network partition\" OR \"broker is down\"",
+      "total_count": 36,
+      "fetched": 36
+    },
+    {
+      "source": "github",
+      "theme": "offline_loss_or_block",
+      "query": "repo:nats-io/nats-server is:issue \"queue full\" OR \"buffer full\" OR \"Local: Queue full\" OR \"QUEUE_FULL\" OR \"buffer exhausted\" OR \"BufferExhaustedException\"",
+      "total_count": 5,
+      "fetched": 5
+    },
+    {
+      "source": "github",
+      "theme": "catch_up_after_reconnect",
+      "query": "repo:confluentinc/librdkafka is:issue \"after reconnect\" OR \"after reconnecting\" OR \"after reconnection\" OR \"after network outage\" OR \"after network recovery\" OR \"network is restored\"",
+      "total_count": 23,
+      "fetched": 23
+    },
+    {
+      "source": "github",
+      "theme": "catch_up_after_reconnect",
+      "query": "repo:confluentinc/librdkafka is:issue \"duplicate messages\" OR \"duplicated messages\" OR \"messages duplicated\" OR \"missing messages\" OR \"messages out of order\" OR \"out of order messages\"",
+      "total_count": 49,
+      "fetched": 49
+    },
+    {
+      "source": "github",
+      "theme": "catch_up_after_reconnect",
+      "query": "repo:confluentinc/confluent-kafka-go is:issue \"after reconnect\" OR \"after reconnecting\" OR \"after reconnection\" OR \"after network outage\" OR \"after network recovery\" OR \"network is restored\"",
+      "total_count": 3,
+      "fetched": 3
+    },
+    {
+      "source": "github",
+      "theme": "catch_up_after_reconnect",
+      "query": "repo:confluentinc/confluent-kafka-go is:issue \"duplicate messages\" OR \"duplicated messages\" OR \"messages duplicated\" OR \"missing messages\" OR \"messages out of order\" OR \"out of order messages\"",
+      "total_count": 11,
+      "fetched": 11
+    },
+    {
+      "source": "github",
+      "theme": "catch_up_after_reconnect",
+      "query": "repo:confluentinc/confluent-kafka-python is:issue \"after reconnect\" OR \"after reconnecting\" OR \"after reconnection\" OR \"after network outage\" OR \"after network recovery\" OR \"network is restored\"",
+      "total_count": 3,
+      "fetched": 3
+    },
+    {
+      "source": "github",
+      "theme": "catch_up_after_reconnect",
+      "query": "repo:confluentinc/confluent-kafka-python is:issue \"duplicate messages\" OR \"duplicated messages\" OR \"messages duplicated\" OR \"missing messages\" OR \"messages out of order\" OR \"out of order messages\"",
+      "total_count": 14,
+      "fetched": 14
+    },
+    {
+      "source": "github",
+      "theme": "catch_up_after_reconnect",
+      "query": "repo:IBM/sarama is:issue \"after reconnect\" OR \"after reconnecting\" OR \"after reconnection\" OR \"after network outage\" OR \"after network recovery\" OR \"network is restored\"",
+      "total_count": 8,
+      "fetched": 8
+    },
+    {
+      "source": "github",
+      "theme": "catch_up_after_reconnect",
+      "query": "repo:IBM/sarama is:issue \"duplicate messages\" OR \"duplicated messages\" OR \"messages duplicated\" OR \"missing messages\" OR \"messages out of order\" OR \"out of order messages\"",
+      "total_count": 23,
+      "fetched": 23
+    },
+    {
+      "source": "github",
+      "theme": "catch_up_after_reconnect",
+      "query": "repo:segmentio/kafka-go is:issue \"after reconnect\" OR \"after reconnecting\" OR \"after reconnection\" OR \"after network outage\" OR \"after network recovery\" OR \"network is restored\"",
+      "total_count": 2,
+      "fetched": 2
+    },
+    {
+      "source": "github",
+      "theme": "catch_up_after_reconnect",
+      "query": "repo:segmentio/kafka-go is:issue \"duplicate messages\" OR \"duplicated messages\" OR \"messages duplicated\" OR \"missing messages\" OR \"messages out of order\" OR \"out of order messages\"",
+      "total_count": 11,
+      "fetched": 11
+    },
+    {
+      "source": "github",
+      "theme": "catch_up_after_reconnect",
+      "query": "repo:tulios/kafkajs is:issue \"after reconnect\" OR \"after reconnecting\" OR \"after reconnection\" OR \"after network outage\" OR \"after network recovery\" OR \"network is restored\"",
+      "total_count": 14,
+      "fetched": 14
+    },
+    {
+      "source": "github",
+      "theme": "catch_up_after_reconnect",
+      "query": "repo:tulios/kafkajs is:issue \"duplicate messages\" OR \"duplicated messages\" OR \"messages duplicated\" OR \"missing messages\" OR \"messages out of order\" OR \"out of order messages\"",
+      "total_count": 10,
+      "fetched": 10
+    },
+    {
+      "source": "github",
+      "theme": "catch_up_after_reconnect",
+      "query": "repo:strimzi/strimzi-kafka-operator is:issue \"after reconnect\" OR \"after reconnecting\" OR \"after reconnection\" OR \"after network outage\" OR \"after network recovery\" OR \"network is restored\"",
+      "total_count": 5,
+      "fetched": 5
+    },
+    {
+      "source": "github",
+      "theme": "catch_up_after_reconnect",
+      "query": "repo:strimzi/strimzi-kafka-operator is:issue \"duplicate messages\" OR \"duplicated messages\" OR \"messages duplicated\" OR \"missing messages\" OR \"messages out of order\" OR \"out of order messages\"",
+      "total_count": 3,
+      "fetched": 3
+    },
+    {
+      "source": "github",
+      "theme": "catch_up_after_reconnect",
+      "query": "repo:redpanda-data/redpanda is:issue \"after reconnect\" OR \"after reconnecting\" OR \"after reconnection\" OR \"after network outage\" OR \"after network recovery\" OR \"network is restored\"",
+      "total_count": 2,
+      "fetched": 2
+    },
+    {
+      "source": "github",
+      "theme": "catch_up_after_reconnect",
+      "query": "repo:redpanda-data/redpanda is:issue \"duplicate messages\" OR \"duplicated messages\" OR \"messages duplicated\" OR \"missing messages\" OR \"messages out of order\" OR \"out of order messages\"",
+      "total_count": 8,
+      "fetched": 8
+    },
+    {
+      "source": "github",
+      "theme": "catch_up_after_reconnect",
+      "query": "repo:apache/pulsar is:issue \"after reconnect\" OR \"after reconnecting\" OR \"after reconnection\" OR \"after network outage\" OR \"after network recovery\" OR \"network is restored\"",
+      "total_count": 88,
+      "fetched": 88
+    },
+    {
+      "source": "github",
+      "theme": "catch_up_after_reconnect",
+      "query": "repo:apache/pulsar is:issue \"duplicate messages\" OR \"duplicated messages\" OR \"messages duplicated\" OR \"missing messages\" OR \"messages out of order\" OR \"out of order messages\"",
+      "total_count": 93,
+      "fetched": 93
+    },
+    {
+      "source": "github",
+      "theme": "catch_up_after_reconnect",
+      "query": "repo:nats-io/nats-server is:issue \"after reconnect\" OR \"after reconnecting\" OR \"after reconnection\" OR \"after network outage\" OR \"after network recovery\" OR \"network is restored\"",
+      "total_count": 25,
+      "fetched": 25
+    },
+    {
+      "source": "github",
+      "theme": "catch_up_after_reconnect",
+      "query": "repo:nats-io/nats-server is:issue \"duplicate messages\" OR \"duplicated messages\" OR \"messages duplicated\" OR \"missing messages\" OR \"messages out of order\" OR \"out of order messages\"",
+      "total_count": 82,
+      "fetched": 82
+    },
+    {
+      "source": "github",
+      "theme": "edge_intermittent_small_hw",
+      "query": "repo:confluentinc/librdkafka is:issue \"store and forward\" OR \"store-and-forward\" OR \"offline mode\" OR \"intermittent connectivity\" OR \"intermittent network\" OR \"unreliable network\"",
+      "total_count": 4,
+      "fetched": 4
+    },
+    {
+      "source": "github",
+      "theme": "edge_intermittent_small_hw",
+      "query": "repo:confluentinc/librdkafka is:issue \"edge device\" OR \"edge devices\" OR \"raspberry pi\" OR \"poor connectivity\" OR \"flaky network\" OR \"unstable network\"",
+      "total_count": 3,
+      "fetched": 3
+    },
+    {
+      "source": "github",
+      "theme": "edge_intermittent_small_hw",
+      "query": "repo:confluentinc/confluent-kafka-go is:issue \"store and forward\" OR \"store-and-forward\" OR \"offline mode\" OR \"intermittent connectivity\" OR \"intermittent network\" OR \"unreliable network\"",
+      "total_count": 1,
+      "fetched": 1
+    },
+    {
+      "source": "github",
+      "theme": "edge_intermittent_small_hw",
+      "query": "repo:confluentinc/confluent-kafka-go is:issue \"edge device\" OR \"edge devices\" OR \"raspberry pi\" OR \"poor connectivity\" OR \"flaky network\" OR \"unstable network\"",
+      "total_count": 2,
+      "fetched": 2
+    },
+    {
+      "source": "github",
+      "theme": "edge_intermittent_small_hw",
+      "query": "repo:confluentinc/confluent-kafka-python is:issue \"store and forward\" OR \"store-and-forward\" OR \"offline mode\" OR \"intermittent connectivity\" OR \"intermittent network\" OR \"unreliable network\"",
+      "total_count": 1,
+      "fetched": 1
+    },
+    {
+      "source": "github",
+      "theme": "edge_intermittent_small_hw",
+      "query": "repo:confluentinc/confluent-kafka-python is:issue \"edge device\" OR \"edge devices\" OR \"raspberry pi\" OR \"poor connectivity\" OR \"flaky network\" OR \"unstable network\"",
+      "total_count": 4,
+      "fetched": 4
+    },
+    {
+      "source": "github",
+      "theme": "edge_intermittent_small_hw",
+      "query": "repo:IBM/sarama is:issue \"store and forward\" OR \"store-and-forward\" OR \"offline mode\" OR \"intermittent connectivity\" OR \"intermittent network\" OR \"unreliable network\"",
+      "total_count": 0,
+      "fetched": 0
+    },
+    {
+      "source": "github",
+      "theme": "edge_intermittent_small_hw",
+      "query": "repo:IBM/sarama is:issue \"edge device\" OR \"edge devices\" OR \"raspberry pi\" OR \"poor connectivity\" OR \"flaky network\" OR \"unstable network\"",
+      "total_count": 2,
+      "fetched": 2
+    },
+    {
+      "source": "github",
+      "theme": "edge_intermittent_small_hw",
+      "query": "repo:segmentio/kafka-go is:issue \"store and forward\" OR \"store-and-forward\" OR \"offline mode\" OR \"intermittent connectivity\" OR \"intermittent network\" OR \"unreliable network\"",
+      "total_count": 1,
+      "fetched": 1
+    },
+    {
+      "source": "github",
+      "theme": "edge_intermittent_small_hw",
+      "query": "repo:segmentio/kafka-go is:issue \"edge device\" OR \"edge devices\" OR \"raspberry pi\" OR \"poor connectivity\" OR \"flaky network\" OR \"unstable network\"",
+      "total_count": 0,
+      "fetched": 0
+    },
+    {
+      "source": "github",
+      "theme": "edge_intermittent_small_hw",
+      "query": "repo:tulios/kafkajs is:issue \"store and forward\" OR \"store-and-forward\" OR \"offline mode\" OR \"intermittent connectivity\" OR \"intermittent network\" OR \"unreliable network\"",
+      "total_count": 0,
+      "fetched": 0
+    },
+    {
+      "source": "github",
+      "theme": "edge_intermittent_small_hw",
+      "query": "repo:tulios/kafkajs is:issue \"edge device\" OR \"edge devices\" OR \"raspberry pi\" OR \"poor connectivity\" OR \"flaky network\" OR \"unstable network\"",
+      "total_count": 1,
+      "fetched": 1
+    },
+    {
+      "source": "github",
+      "theme": "edge_intermittent_small_hw",
+      "query": "repo:strimzi/strimzi-kafka-operator is:issue \"store and forward\" OR \"store-and-forward\" OR \"offline mode\" OR \"intermittent connectivity\" OR \"intermittent network\" OR \"unreliable network\"",
+      "total_count": 1,
+      "fetched": 1
+    },
+    {
+      "source": "github",
+      "theme": "edge_intermittent_small_hw",
+      "query": "repo:strimzi/strimzi-kafka-operator is:issue \"edge device\" OR \"edge devices\" OR \"raspberry pi\" OR \"poor connectivity\" OR \"flaky network\" OR \"unstable network\"",
+      "total_count": 1,
+      "fetched": 1
+    },
+    {
+      "source": "github",
+      "theme": "edge_intermittent_small_hw",
+      "query": "repo:redpanda-data/redpanda is:issue \"store and forward\" OR \"store-and-forward\" OR \"offline mode\" OR \"intermittent connectivity\" OR \"intermittent network\" OR \"unreliable network\"",
+      "total_count": 4,
+      "fetched": 4
+    },
+    {
+      "source": "github",
+      "theme": "edge_intermittent_small_hw",
+      "query": "repo:redpanda-data/redpanda is:issue \"edge device\" OR \"edge devices\" OR \"raspberry pi\" OR \"poor connectivity\" OR \"flaky network\" OR \"unstable network\"",
+      "total_count": 9,
+      "fetched": 9
+    },
+    {
+      "source": "github",
+      "theme": "edge_intermittent_small_hw",
+      "query": "repo:apache/pulsar is:issue \"store and forward\" OR \"store-and-forward\" OR \"offline mode\" OR \"intermittent connectivity\" OR \"intermittent network\" OR \"unreliable network\"",
+      "total_count": 3,
+      "fetched": 3
+    },
+    {
+      "source": "github",
+      "theme": "edge_intermittent_small_hw",
+      "query": "repo:apache/pulsar is:issue \"edge device\" OR \"edge devices\" OR \"raspberry pi\" OR \"poor connectivity\" OR \"flaky network\" OR \"unstable network\"",
+      "total_count": 7,
+      "fetched": 7
+    },
+    {
+      "source": "github",
+      "theme": "edge_intermittent_small_hw",
+      "query": "repo:nats-io/nats-server is:issue \"store and forward\" OR \"store-and-forward\" OR \"offline mode\" OR \"intermittent connectivity\" OR \"intermittent network\" OR \"unreliable network\"",
+      "total_count": 4,
+      "fetched": 4
+    },
+    {
+      "source": "github",
+      "theme": "edge_intermittent_small_hw",
+      "query": "repo:nats-io/nats-server is:issue \"edge device\" OR \"edge devices\" OR \"raspberry pi\" OR \"poor connectivity\" OR \"flaky network\" OR \"unstable network\"",
+      "total_count": 15,
+      "fetched": 15
+    },
+    {
+      "source": "hackernews",
+      "theme": "offline_loss_or_block",
+      "query": "kafka \"broker down\"",
+      "count": 0,
+      "url": "https://hn.algolia.com/api/v1/search?tags=comment&hitsPerPage=1000&typoTolerance=false&query=kafka+%22broker+down%22&page=0"
+    },
+    {
+      "source": "hackernews",
+      "theme": "offline_loss_or_block",
+      "query": "kafka \"queue full\"",
+      "count": 0,
+      "url": "https://hn.algolia.com/api/v1/search?tags=comment&hitsPerPage=1000&typoTolerance=false&query=kafka+%22queue+full%22&page=0"
+    },
+    {
+      "source": "hackernews",
+      "theme": "offline_loss_or_block",
+      "query": "kafka \"buffer full\"",
+      "count": 0,
+      "url": "https://hn.algolia.com/api/v1/search?tags=comment&hitsPerPage=1000&typoTolerance=false&query=kafka+%22buffer+full%22&page=0"
+    },
+    {
+      "source": "hackernews",
+      "theme": "offline_loss_or_block",
+      "query": "kafka \"network outage\"",
+      "count": 0,
+      "url": "https://hn.algolia.com/api/v1/search?tags=comment&hitsPerPage=1000&typoTolerance=false&query=kafka+%22network+outage%22&page=0"
+    },
+    {
+      "source": "hackernews",
+      "theme": "offline_loss_or_block",
+      "query": "kafka \"messages lost\"",
+      "count": 1,
+      "url": "https://hn.algolia.com/api/v1/search?tags=comment&hitsPerPage=1000&typoTolerance=false&query=kafka+%22messages+lost%22&page=0"
+    },
+    {
+      "source": "hackernews",
+      "theme": "offline_loss_or_block",
+      "query": "kafka \"lost messages\"",
+      "count": 5,
+      "url": "https://hn.algolia.com/api/v1/search?tags=comment&hitsPerPage=1000&typoTolerance=false&query=kafka+%22lost+messages%22&page=0"
+    },
+    {
+      "source": "hackernews",
+      "theme": "offline_loss_or_block",
+      "query": "kafka \"data loss\" outage",
+      "count": 1,
+      "url": "https://hn.algolia.com/api/v1/search?tags=comment&hitsPerPage=1000&typoTolerance=false&query=kafka+%22data+loss%22+outage&page=0"
+    },
+    {
+      "source": "hackernews",
+      "theme": "catch_up_after_reconnect",
+      "query": "kafka \"duplicate messages\"",
+      "count": 10,
+      "url": "https://hn.algolia.com/api/v1/search?tags=comment&hitsPerPage=1000&typoTolerance=false&query=kafka+%22duplicate+messages%22&page=0"
+    },
+    {
+      "source": "hackernews",
+      "theme": "catch_up_after_reconnect",
+      "query": "kafka \"out of order\"",
+      "count": 37,
+      "url": "https://hn.algolia.com/api/v1/search?tags=comment&hitsPerPage=1000&typoTolerance=false&query=kafka+%22out+of+order%22&page=0"
+    },
+    {
+      "source": "hackernews",
+      "theme": "catch_up_after_reconnect",
+      "query": "kafka reconnect duplicates",
+      "count": 0,
+      "url": "https://hn.algolia.com/api/v1/search?tags=comment&hitsPerPage=1000&typoTolerance=false&query=%22kafka+reconnect+duplicates%22&page=0"
+    },
+    {
+      "source": "hackernews",
+      "theme": "catch_up_after_reconnect",
+      "query": "nats reconnect duplicates",
+      "count": 0,
+      "url": "https://hn.algolia.com/api/v1/search?tags=comment&hitsPerPage=1000&typoTolerance=false&query=%22nats+reconnect+duplicates%22&page=0"
+    },
+    {
+      "source": "hackernews",
+      "theme": "edge_intermittent_small_hw",
+      "query": "\"store and forward\" kafka",
+      "count": 3,
+      "url": "https://hn.algolia.com/api/v1/search?tags=comment&hitsPerPage=1000&typoTolerance=false&query=%22store+and+forward%22+kafka&page=0"
+    },
+    {
+      "source": "hackernews",
+      "theme": "edge_intermittent_small_hw",
+      "query": "\"store and forward\" mqtt",
+      "count": 1,
+      "url": "https://hn.algolia.com/api/v1/search?tags=comment&hitsPerPage=1000&typoTolerance=false&query=%22store+and+forward%22+mqtt&page=0"
+    },
+    {
+      "source": "hackernews",
+      "theme": "edge_intermittent_small_hw",
+      "query": "\"intermittent connectivity\" edge",
+      "count": 10,
+      "url": "https://hn.algolia.com/api/v1/search?tags=comment&hitsPerPage=1000&typoTolerance=false&query=%22intermittent+connectivity%22+edge&page=0"
+    },
+    {
+      "source": "hackernews",
+      "theme": "edge_intermittent_small_hw",
+      "query": "kafka \"raspberry pi\"",
+      "count": 17,
+      "url": "https://hn.algolia.com/api/v1/search?tags=comment&hitsPerPage=1000&typoTolerance=false&query=kafka+%22raspberry+pi%22&page=0"
+    },
+    {
+      "source": "hackernews",
+      "theme": "edge_intermittent_small_hw",
+      "query": "\"edge gateway\" buffer",
+      "count": 1,
+      "url": "https://hn.algolia.com/api/v1/search?tags=comment&hitsPerPage=1000&typoTolerance=false&query=%22edge+gateway%22+buffer&page=0"
+    },
+    {
+      "source": "hackernews",
+      "theme": "edge_intermittent_small_hw",
+      "query": "\"leaf node\" nats",
+      "count": 6,
+      "url": "https://hn.algolia.com/api/v1/search?tags=comment&hitsPerPage=1000&typoTolerance=false&query=%22leaf+node%22+nats&page=0"
+    }
+  ],
+  "totals": {
+    "github_issues_unique": 1292,
+    "stackoverflow_questions_unique": 0,
+    "hackernews_comments_unique": 91
+  }
+}

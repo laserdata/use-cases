@@ -1,0 +1,39 @@
+{
+  "nodes": 3,
+  "samples": 1592,
+  "t_start": 1796298205.488,
+  "t_end": 1796299795.495,
+  "cpu_max_pct": 60.6,
+  "cpu_median_pct": 8.0,
+  "under_replicated_max": 0,
+  "below_quorum_max": 0,
+  "restarts": 0,
+  "per_node": {
+    "1": {
+      "cpu_max_pct": 48.5,
+      "disk_growth_gib": 4.08,
+      "written_gib": 4.4,
+      "role_end": "follower"
+    },
+    "2": {
+      "cpu_max_pct": 33.2,
+      "disk_growth_gib": 3.61,
+      "written_gib": 4.4,
+      "role_end": "leader"
+    },
+    "3": {
+      "cpu_max_pct": 60.6,
+      "disk_growth_gib": 3.61,
+      "written_gib": 4.4,
+      "role_end": "follower"
+    }
+  },
+  "cpu_max_pct_in": {
+    "rush hour, 2.5x drivers": 11.1,
+    "rush hour replayed": 14.1
+  },
+  "source": "results/cloud-dispatch/run-1",
+  "faults": {
+    "dispatch service restarted": 1
+  }
+}

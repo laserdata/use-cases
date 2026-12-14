@@ -1,0 +1,6 @@
+_src/
+__pycache__/
+.venv/
+results/**/events-log-*.bin
+results/**/rules-app-*.bin
+results/local*/

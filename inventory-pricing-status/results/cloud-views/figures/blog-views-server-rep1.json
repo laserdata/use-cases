@@ -1,0 +1,40 @@
+{
+  "nodes": 3,
+  "samples": 1211,
+  "t_start": 1796467728.505,
+  "t_end": 1796468937.63,
+  "cpu_max_pct": 13.1,
+  "cpu_median_pct": 7.0,
+  "under_replicated_max": 0,
+  "below_quorum_max": 0,
+  "restarts": 0,
+  "per_node": {
+    "1": {
+      "cpu_max_pct": 13.1,
+      "disk_growth_gib": 1.29,
+      "written_gib": 1.79,
+      "role_end": "leader"
+    },
+    "2": {
+      "cpu_max_pct": 12.0,
+      "disk_growth_gib": 1.29,
+      "written_gib": 1.79,
+      "role_end": "follower"
+    },
+    "3": {
+      "cpu_max_pct": 13.1,
+      "disk_growth_gib": 1.29,
+      "written_gib": 1.79,
+      "role_end": "follower"
+    }
+  },
+  "cpu_max_pct_in": {
+    "5x spike": 13.1,
+    "storefront rebuild": 12.0,
+    "pricing rebuild": 13.0
+  },
+  "source": "results/cloud-views/rep-1-sale",
+  "faults": {
+    "view killed": 2
+  }
+}

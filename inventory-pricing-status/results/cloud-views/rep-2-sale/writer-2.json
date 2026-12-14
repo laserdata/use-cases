@@ -1,0 +1,22 @@
+{
+  "index": 2,
+  "topic": "orders",
+  "partition": 0,
+  "sent": 790550,
+  "acked": 790550,
+  "failed": [],
+  "seconds": 1200.0,
+  "backpressure_s": 0.0,
+  "max_schedule_lag_ms": 3.3,
+  "send_ack_ms": {
+    "p50": 1.5,
+    "p99": 1.93,
+    "p999": 2.26,
+    "max": 64.95
+  },
+  "batches": 51676,
+  "mean_batch": 15.3,
+  "batches_per_s": 43.1,
+  "batches_per_s_peak": 45,
+  "orders_opened": 161279
+}

@@ -1,0 +1,10 @@
+{
+  "index": 0,
+  "partitions": [
+    0
+  ],
+  "payments": 590369,
+  "errors": {},
+  "decision_send_failed": 0,
+  "cards": 328960
+}

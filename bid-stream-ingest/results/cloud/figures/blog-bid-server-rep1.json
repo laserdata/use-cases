@@ -1,0 +1,37 @@
+{
+  "nodes": 3,
+  "samples": 911,
+  "t_start": 1796295364.482,
+  "t_end": 1796296273.919,
+  "cpu_max_pct": 11.1,
+  "cpu_median_pct": 7.0,
+  "under_replicated_max": 0,
+  "below_quorum_max": 0,
+  "restarts": 0,
+  "per_node": {
+    "1": {
+      "cpu_max_pct": 11.1,
+      "disk_growth_gib": 2.51,
+      "written_gib": 2.87,
+      "role_end": "follower"
+    },
+    "2": {
+      "cpu_max_pct": 11.1,
+      "disk_growth_gib": 2.51,
+      "written_gib": 2.87,
+      "role_end": "follower"
+    },
+    "3": {
+      "cpu_max_pct": 8.0,
+      "disk_growth_gib": 2.41,
+      "written_gib": 2.87,
+      "role_end": "leader"
+    }
+  },
+  "cpu_max_pct_in": {
+    "3x peak": 11.1,
+    "event replay": 11.1
+  },
+  "source": "results/cloud/rep-1-peak",
+  "faults": {}
+}

@@ -1,0 +1,32 @@
+{
+  "source": "github_classified.csv",
+  "run": "2026-12-03T10:28:07Z",
+  "github_keyword_matches": 185,
+  "github_classified": 61,
+  "themes": {
+    "fanout": 16,
+    "tail_latency_spike": 23,
+    "reconnect": 22
+  },
+  "repos": 10,
+  "problems": [
+    {
+      "lead": "Delivery latency spikes under steady load.",
+      "body": "Most records reach readers within milliseconds, but some are held back for a second or more, past a live feed's deadline. One report describes records received within about 10 ms, with some delayed by more than one second.",
+      "theme": "tail_latency_spike",
+      "issues": 23
+    },
+    {
+      "lead": "Readers that reconnect at once lose or reorder records.",
+      "body": "When many readers reconnect together, records go missing, subscriptions stall, or a key's records arrive after newer ones. One report describes 6,000 consumers whose old connections stayed registered for 30 to 60 seconds after they reconnected.",
+      "theme": "reconnect",
+      "issues": 22
+    },
+    {
+      "lead": "Each added reader slows the others.",
+      "body": "Readers share the server's delivery path, so adding readers, or one that falls behind, lowers what every reader receives. One report measured about 30% less incoming throughput with one slow reader connected and about 50% with two.",
+      "theme": "fanout",
+      "issues": 16
+    }
+  ]
+}

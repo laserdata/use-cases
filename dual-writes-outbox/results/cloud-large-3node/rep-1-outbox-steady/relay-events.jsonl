@@ -1,0 +1,13 @@
+{"batch":100,"event":"start","partitions":12,"pid":17181,"t":1796205612.995132,"test":"relay"}
+{"epoch":1,"event":"partition_ready","partition":11,"pid":17181,"producer_id":2231369728,"t":1796205613.495169,"test":"relay"}
+{"epoch":1,"event":"partition_ready","partition":4,"pid":17181,"producer_id":2238709760,"t":1796205613.849452,"test":"relay"}
+{"epoch":1,"event":"partition_ready","partition":1,"pid":17181,"producer_id":2234515456,"t":1796205613.94683,"test":"relay"}
+{"epoch":1,"event":"partition_ready","partition":3,"pid":17181,"producer_id":2240806912,"t":1796205614.060096,"test":"relay"}
+{"epoch":1,"event":"partition_ready","partition":0,"pid":17181,"producer_id":2233466880,"t":1796205614.230667,"test":"relay"}
+{"epoch":1,"event":"partition_ready","partition":6,"pid":17181,"producer_id":2239758336,"t":1796205614.277084,"test":"relay"}
+{"epoch":1,"event":"partition_ready","partition":8,"pid":17181,"producer_id":2230321152,"t":1796205614.364043,"test":"relay"}
+{"epoch":1,"event":"partition_ready","partition":5,"pid":17181,"producer_id":2237661184,"t":1796205614.398513,"test":"relay"}
+{"epoch":1,"event":"partition_ready","partition":2,"pid":17181,"producer_id":2229272576,"t":1796205614.453801,"test":"relay"}
+{"epoch":1,"event":"partition_ready","partition":10,"pid":17181,"producer_id":2236612608,"t":1796205614.686234,"test":"relay"}
+{"epoch":1,"event":"partition_ready","partition":9,"pid":17181,"producer_id":2235564032,"t":1796205614.85428,"test":"relay"}
+{"epoch":1,"event":"partition_ready","partition":7,"pid":17181,"producer_id":2232418304,"t":1796205615.025024,"test":"relay"}

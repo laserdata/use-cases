@@ -1,0 +1,13 @@
+{
+  "from_s": 600.0,
+  "to_s": 900.0,
+  "rate_limit": 0.0,
+  "started_s": 1201.9,
+  "seek_seconds": 0.04,
+  "read": 7600000,
+  "in_window": 7499769,
+  "seconds": 26.2,
+  "per_s": 289880,
+  "missing": 0,
+  "duplicates": 0
+}

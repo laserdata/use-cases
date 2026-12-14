@@ -1,0 +1,8 @@
+{"t": 1796206901.5935361, "test": "stopped", "event": "setup", "partitions": 2, "expiry_ms": 600000.0, "max_topic_bytes": 2147483648, "rate": 2000.0, "before_s": 600.0, "stopped_s": 7200.0, "after_s": 3600.0, "records": 22800000}
+{"t": 1796206901.6714091, "test": "stopped", "event": "phase", "phase": "consume-live"}
+{"t": 1796207501.6514251, "test": "stopped", "event": "consumer_stopped", "received_unique": 1198701, "duplicates": 0, "last_offset_per_partition": {"0": 599399, "1": 599300}}
+{"t": 1796214701.743087, "test": "stopped", "event": "phase", "phase": "resume"}
+{"t": 1796216317.5192244, "test": "stopped", "event": "caught_up", "seconds": 1614.4}
+{"t": 1796216317.519507, "test": "stopped", "event": "phase", "phase": "caught-up"}
+{"t": 1796218302.2864373, "test": "stopped", "event": "produced", "planned": 22800000, "confirmed": 22800000, "seconds": 11400.0, "records_per_second": 2000, "errors": {}}
+{"t": 1796218364.1302207, "test": "stopped", "event": "verified", "confirmed": 22800000, "received_unique": 22800000, "duplicates": 0, "out_of_range": 0, "missing": 0, "received_before_stop": 1198701, "received_after_resume": 21601299, "resume_position": {"0": {"stored": 599399, "first_after_resume": 599400, "exact": true, "last_before_stop": 599399}, "1": {"stored": 599300, "first_after_resume": 599301, "exact": true, "last_before_stop": 599300}}, "all_resumed_exactly": true, "catch_up_seconds": 1614.4}

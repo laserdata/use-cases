@@ -1,0 +1,40 @@
+ "read_before_stop": 2000,
+ "segments_right_after_write": [
+  45.09,
+  46
+ ],
+ "segments_while_stopped_after_wait": [
+  22.55,
+  24
+ ],
+ "log_start_while_stopped": {
+  "0": 1000,
+  "1": 1000
+ },
+ "stored_offset_and_head_at_resume": {
+  "0": [
+   999,
+   10999
+  ],
+  "1": [
+   999,
+   10999
+  ]
+ },
+ "first_offset_after_resume": {
+  "0": 1000,
+  "1": 1000
+ },
+ "exact_resume": true,
+ "missing": 0,
+ "duplicates": 0,
+ "segments_after_catch_up_and_wait": [
+  2.05,
+  4
+ ],
+ "log_start_after_catch_up": {
+  "0": null,
+  "1": null
+ },
+ "delete_offset": "TransportError: Consumer group member with VSR client ID: 0 does not own partition: 0 at the current generation (rebalance in progress)."
+}

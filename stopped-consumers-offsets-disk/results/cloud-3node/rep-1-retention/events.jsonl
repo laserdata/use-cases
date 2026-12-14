@@ -1,0 +1,1 @@
+{"t": 1796218993.9647706, "test": "stopped", "event": "setup", "partitions": 2, "expiry_ms": 600000.0, "max_topic_bytes": 2147483648, "rate": 2000.0, "before_s": 600.0, "stopped_s": 7200.0, "after_s": 3600.0, "records": 22800000}

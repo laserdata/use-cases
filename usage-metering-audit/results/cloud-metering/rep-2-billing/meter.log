@@ -1,0 +1,6 @@
+kit/run.sh: line 49: 17236 Killed                  "$PY" "$M/$@"
+kit/run.sh: line 49: 18534 Killed                  "$PY" "$M/$@"
+kit/run.sh: line 49: 19701 Killed                  "$PY" "$M/$@"
+kit/run.sh: line 49: 21328 Killed                  "$PY" "$M/$@"
+kit/run.sh: line 49: 22835 Killed                  "$PY" "$M/$@"
+{'pid': 23998, 'started': 1796213661.86048, 'recorded_at_start': 5990248, 'read': 1233498, 'new': 1209752, 'repeats': 23746, 'errors': {}, 'rebuilt': 0, 'ended': 1796214261.6501906}

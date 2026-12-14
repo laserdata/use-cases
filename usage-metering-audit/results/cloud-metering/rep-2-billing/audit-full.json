@@ -1,0 +1,15 @@
+{
+  "mode": "full",
+  "minutes": "all",
+  "records_read": 14687772,
+  "copies_in_scope": 14687772,
+  "events_in_scope": 7200000,
+  "extra_copies_in_log": 7487772,
+  "tenant_minutes": 122000,
+  "units": 7199534681,
+  "mismatches_vs_billed": 122000,
+  "mismatches_vs_truth": 122000,
+  "seconds": 1440.61,
+  "records_per_s": 10196,
+  "missing_events": 0
+}

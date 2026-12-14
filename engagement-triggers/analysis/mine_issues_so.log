@@ -1,0 +1,148 @@
+so error apache-kafka consumer lag HTTP Error 400: Bad Request
+so error apache-kafka latency spike HTTP Error 400: Bad Request
+so error apache-kafka high latency HTTP Error 400: Bad Request
+so error apache-kafka end-to-end latency HTTP Error 429: Too Many Requests
+so error apache-kafka p99 latency HTTP Error 429: Too Many Requests
+so error kafka-consumer-api consumer lag HTTP Error 429: Too Many Requests
+so error kafka-consumer-api latency spike HTTP Error 429: Too Many Requests
+so error kafka-consumer-api high latency HTTP Error 429: Too Many Requests
+so error kafka-consumer-api end-to-end latency HTTP Error 429: Too Many Requests
+so error kafka-consumer-api p99 latency HTTP Error 429: Too Many Requests
+so error apache-kafka-streams consumer lag HTTP Error 429: Too Many Requests
+so error apache-kafka-streams latency spike HTTP Error 429: Too Many Requests
+so error apache-kafka-streams high latency HTTP Error 429: Too Many Requests
+so error apache-kafka-streams end-to-end latency HTTP Error 429: Too Many Requests
+so error apache-kafka-streams p99 latency HTTP Error 429: Too Many Requests
+so error apache-pulsar consumer lag HTTP Error 429: Too Many Requests
+so error apache-pulsar latency spike HTTP Error 429: Too Many Requests
+so error apache-pulsar high latency HTTP Error 429: Too Many Requests
+so error apache-pulsar end-to-end latency HTTP Error 429: Too Many Requests
+so error apache-pulsar p99 latency HTTP Error 429: Too Many Requests
+so error redpanda consumer lag HTTP Error 429: Too Many Requests
+so error redpanda latency spike HTTP Error 429: Too Many Requests
+so error redpanda high latency HTTP Error 429: Too Many Requests
+so error redpanda end-to-end latency HTTP Error 429: Too Many Requests
+so error redpanda p99 latency HTTP Error 429: Too Many Requests
+so error nats.io consumer lag HTTP Error 429: Too Many Requests
+so error nats.io latency spike HTTP Error 429: Too Many Requests
+so error nats.io high latency HTTP Error 429: Too Many Requests
+so error nats.io end-to-end latency HTTP Error 429: Too Many Requests
+so error nats.io p99 latency HTTP Error 429: Too Many Requests
+so error apache-flink consumer lag HTTP Error 429: Too Many Requests
+so error apache-flink latency spike HTTP Error 429: Too Many Requests
+so error apache-flink high latency HTTP Error 429: Too Many Requests
+so error apache-flink end-to-end latency HTTP Error 429: Too Many Requests
+so error apache-flink p99 latency HTTP Error 429: Too Many Requests
+so error confluent-kafka-python consumer lag HTTP Error 429: Too Many Requests
+so error confluent-kafka-python latency spike HTTP Error 429: Too Many Requests
+so error confluent-kafka-python high latency HTTP Error 429: Too Many Requests
+so error confluent-kafka-python end-to-end latency HTTP Error 429: Too Many Requests
+so error confluent-kafka-python p99 latency HTTP Error 429: Too Many Requests
+so error faust consumer lag HTTP Error 429: Too Many Requests
+so error faust latency spike HTTP Error 429: Too Many Requests
+so error faust high latency HTTP Error 429: Too Many Requests
+so error faust end-to-end latency HTTP Error 429: Too Many Requests
+so error faust p99 latency HTTP Error 429: Too Many Requests
+so trigger_latency 0 errors 45
+so error apache-kafka duplicate messages HTTP Error 429: Too Many Requests
+so error apache-kafka processed twice HTTP Error 429: Too Many Requests
+so error apache-kafka consumed twice HTTP Error 429: Too Many Requests
+so error apache-kafka message loss HTTP Error 429: Too Many Requests
+so error apache-kafka lost messages HTTP Error 429: Too Many Requests
+so error apache-kafka messages lost HTTP Error 429: Too Many Requests
+so error kafka-consumer-api duplicate messages HTTP Error 429: Too Many Requests
+so error kafka-consumer-api processed twice HTTP Error 429: Too Many Requests
+so error kafka-consumer-api consumed twice HTTP Error 429: Too Many Requests
+so error kafka-consumer-api message loss HTTP Error 429: Too Many Requests
+so error kafka-consumer-api lost messages HTTP Error 429: Too Many Requests
+so error kafka-consumer-api messages lost HTTP Error 429: Too Many Requests
+so error apache-kafka-streams duplicate messages HTTP Error 429: Too Many Requests
+so error apache-kafka-streams processed twice HTTP Error 429: Too Many Requests
+so error apache-kafka-streams consumed twice HTTP Error 429: Too Many Requests
+so error apache-kafka-streams message loss HTTP Error 429: Too Many Requests
+so error apache-kafka-streams lost messages HTTP Error 429: Too Many Requests
+so error apache-kafka-streams messages lost HTTP Error 429: Too Many Requests
+so error apache-pulsar duplicate messages HTTP Error 429: Too Many Requests
+so error apache-pulsar processed twice HTTP Error 429: Too Many Requests
+so error apache-pulsar consumed twice HTTP Error 429: Too Many Requests
+so error apache-pulsar message loss HTTP Error 429: Too Many Requests
+so error apache-pulsar lost messages HTTP Error 429: Too Many Requests
+so error apache-pulsar messages lost HTTP Error 429: Too Many Requests
+so error redpanda duplicate messages HTTP Error 429: Too Many Requests
+so error redpanda processed twice HTTP Error 429: Too Many Requests
+so error redpanda consumed twice HTTP Error 429: Too Many Requests
+so error redpanda message loss HTTP Error 429: Too Many Requests
+so error redpanda lost messages HTTP Error 429: Too Many Requests
+so error redpanda messages lost HTTP Error 429: Too Many Requests
+so error nats.io duplicate messages HTTP Error 429: Too Many Requests
+so error nats.io processed twice HTTP Error 429: Too Many Requests
+so error nats.io consumed twice HTTP Error 429: Too Many Requests
+so error nats.io message loss HTTP Error 429: Too Many Requests
+so error nats.io lost messages HTTP Error 429: Too Many Requests
+so error nats.io messages lost HTTP Error 429: Too Many Requests
+so error apache-flink duplicate messages HTTP Error 429: Too Many Requests
+so error apache-flink processed twice HTTP Error 429: Too Many Requests
+so error apache-flink consumed twice HTTP Error 429: Too Many Requests
+so error apache-flink message loss HTTP Error 429: Too Many Requests
+so error apache-flink lost messages HTTP Error 429: Too Many Requests
+so error apache-flink messages lost HTTP Error 429: Too Many Requests
+so error confluent-kafka-python duplicate messages HTTP Error 429: Too Many Requests
+so error confluent-kafka-python processed twice HTTP Error 429: Too Many Requests
+so error confluent-kafka-python consumed twice HTTP Error 429: Too Many Requests
+so error confluent-kafka-python message loss HTTP Error 429: Too Many Requests
+so error confluent-kafka-python lost messages HTTP Error 429: Too Many Requests
+so error confluent-kafka-python messages lost HTTP Error 429: Too Many Requests
+so error faust duplicate messages HTTP Error 429: Too Many Requests
+so error faust processed twice HTTP Error 429: Too Many Requests
+so error faust consumed twice HTTP Error 429: Too Many Requests
+so error faust message loss HTTP Error 429: Too Many Requests
+so error faust lost messages HTTP Error 429: Too Many Requests
+so error faust messages lost HTTP Error 429: Too Many Requests
+so duplicate_or_missing 0 errors 54
+so error apache-kafka state store restore HTTP Error 429: Too Many Requests
+so error apache-kafka restore state HTTP Error 429: Too Many Requests
+so error apache-kafka rebuild state HTTP Error 429: Too Many Requests
+so error apache-kafka state recovery HTTP Error 429: Too Many Requests
+so error apache-kafka state lost restart HTTP Error 429: Too Many Requests
+so error kafka-consumer-api state store restore HTTP Error 429: Too Many Requests
+so error kafka-consumer-api restore state HTTP Error 429: Too Many Requests
+so error kafka-consumer-api rebuild state HTTP Error 429: Too Many Requests
+so error kafka-consumer-api state recovery HTTP Error 429: Too Many Requests
+so error kafka-consumer-api state lost restart HTTP Error 429: Too Many Requests
+so error apache-kafka-streams state store restore HTTP Error 429: Too Many Requests
+so error apache-kafka-streams restore state HTTP Error 429: Too Many Requests
+so error apache-kafka-streams rebuild state HTTP Error 429: Too Many Requests
+so error apache-kafka-streams state recovery HTTP Error 429: Too Many Requests
+so error apache-kafka-streams state lost restart HTTP Error 429: Too Many Requests
+so error apache-pulsar state store restore HTTP Error 429: Too Many Requests
+so error apache-pulsar restore state HTTP Error 429: Too Many Requests
+so error apache-pulsar rebuild state HTTP Error 429: Too Many Requests
+so error apache-pulsar state recovery HTTP Error 429: Too Many Requests
+so error apache-pulsar state lost restart HTTP Error 429: Too Many Requests
+so error redpanda state store restore HTTP Error 429: Too Many Requests
+so error redpanda restore state HTTP Error 429: Too Many Requests
+so error redpanda rebuild state HTTP Error 429: Too Many Requests
+so error redpanda state recovery HTTP Error 429: Too Many Requests
+so error redpanda state lost restart HTTP Error 429: Too Many Requests
+so error nats.io state store restore HTTP Error 429: Too Many Requests
+so error nats.io restore state HTTP Error 429: Too Many Requests
+so error nats.io rebuild state HTTP Error 429: Too Many Requests
+so error nats.io state recovery HTTP Error 429: Too Many Requests
+so error nats.io state lost restart HTTP Error 429: Too Many Requests
+so error apache-flink state store restore HTTP Error 429: Too Many Requests
+so error apache-flink restore state HTTP Error 429: Too Many Requests
+so error apache-flink rebuild state HTTP Error 429: Too Many Requests
+so error apache-flink state recovery HTTP Error 429: Too Many Requests
+so error apache-flink state lost restart HTTP Error 429: Too Many Requests
+so error confluent-kafka-python state store restore HTTP Error 429: Too Many Requests
+so error confluent-kafka-python restore state HTTP Error 429: Too Many Requests
+so error confluent-kafka-python rebuild state HTTP Error 429: Too Many Requests
+so error confluent-kafka-python state recovery HTTP Error 429: Too Many Requests
+so error confluent-kafka-python state lost restart HTTP Error 429: Too Many Requests
+so error faust state store restore HTTP Error 429: Too Many Requests
+so error faust restore state HTTP Error 429: Too Many Requests
+so error faust rebuild state HTTP Error 429: Too Many Requests
+so error faust state recovery HTTP Error 429: Too Many Requests
+so error faust state lost restart HTTP Error 429: Too Many Requests
+so state_after_restart 0 errors 45
+{"github_issues": 1081, "stackoverflow_questions": 0, "hackernews_comments": 1492}

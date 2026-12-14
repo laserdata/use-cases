@@ -1,0 +1,108 @@
+[33m WARN[0m keyring backend unavailable: Platform failure: zbus error: Failed to connect to address `unix:path=/run/user/0/bus`: No such file or directory (os error 2)
+[33m WARN[0m keyring backend unavailable, cannot read session token: Platform failure: zbus error: Failed to connect to address `unix:path=/run/user/0/bus`: No such file or directory (os error 2)
+[33m WARN[0m keyring backend unavailable: Platform failure: zbus error: Failed to connect to address `unix:path=/run/user/0/bus`: No such file or directory (os error 2)
+[33m WARN[0m keyring backend unavailable, cannot read session token: Platform failure: zbus error: Failed to connect to address `unix:path=/run/user/0/bus`: No such file or directory (os error 2)
+{
+  "edge_server": "apache/iggy:0.10.0", "edge_topic": "persisted, max 40GB",
+  "edge_memory_pool": "as shipped", "cloud": "LaserData Cloud",
+  "laser_sdk": "0.9.1",
+  "python": "3.12.3", "arch": "aarch64",
+  "edge_cores": 2, "edge_zone": "us-central1-a", "edge_machine": "t2a-standard-2",
+  "test": "outage-10", "scale": 1, "rate": 4000, "partitions": 4,
+  "plan": {"rate": 4000, "partitions": 4, "online_before_s": 300, "outage_s": 600, "online_after_s": 900, "records": 7200000, "backlog_records": 2400000},
+  "started": "2026-12-02T12:01:49Z"
+}
+Reader assignment refresh will be retried after a transient error: Request transiently not accepted; retry, on any replica
+There was an error when sending a heartbeat. Client shutdown
+The client has been shut down - stopping the heartbeat.
+uplink cut for 600s
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <ip>:8090 took longer than 2s.
+Connecting to <ip>:8090 took longer than 2s.
+Connecting to <ip>:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+Connecting to <cluster>.us-central1.gcp.laserdata.cloud:8090 took longer than 2s.
+uplink restored
+{'records': 7200000, 'rate_target': 4000, 'seconds': 1800.0, 'achieved_rate': 4000, 'send_errors': 0, 'partitions': 4, 'devices': 64}
+{'forwarded': 7200000, 'peak_backlog_records': 2408200, 'catch_up_seconds': 24.9, 'failed_sends': 60, 'reconnects': 60, 'already_in_cloud_after_failed_send': 0, 'fwd_batch': 1000}
+{'records_expected': 7200000, 'received_unique': 7200000, 'missing': 0, 'duplicates': 0, 'out_of_range': 0, 'out_of_order': 0, 'edge_offset_gaps': 0, 'edge_offset_repeats': 0, 'missing_ranges': [], 'per_partition': {0: {'records': 1575000, 'out_of_order': 0, 'edge_offset_gaps': 0, 'edge_offset_repeats': 0, 'last_edge_offset': 1574999}, 1: {'records': 1800000, 'out_of_order': 0, 'edge_offset_gaps': 0, 'edge_offset_repeats': 0, 'last_edge_offset': 1799999}, 2: {'records': 2587500, 'out_of_order': 0, 'edge_offset_gaps': 0, 'edge_offset_repeats': 0, 'last_edge_offset': 2587499}, 3: {'records': 1237500, 'out_of_order': 0, 'edge_offset_gaps': 0, 'edge_offset_repeats': 0, 'last_edge_offset': 1237499}}}
+status 0

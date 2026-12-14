@@ -1,0 +1,44 @@
+{
+  "late_replies": 4282,
+  "episodes": 3,
+  "longest_episode_s": 0.478,
+  "max_round_trip_ms": 310.5,
+  "gap_between_episodes_s": {
+    "min": 16.4,
+    "max": 59.8
+  },
+  "episodes_mostly_to_bidder": 2,
+  "episodes_mostly_to_exchange": 1,
+  "list": [
+    {
+      "first_s": 48.739,
+      "last_s": 49.01,
+      "replies": 780,
+      "max_ms": 295.4,
+      "hop": [
+        780,
+        0
+      ]
+    },
+    {
+      "first_s": 65.436,
+      "last_s": 65.691,
+      "replies": 756,
+      "max_ms": 293.7,
+      "hop": [
+        0,
+        756
+      ]
+    },
+    {
+      "first_s": 125.474,
+      "last_s": 125.952,
+      "replies": 2746,
+      "max_ms": 310.5,
+      "hop": [
+        2746,
+        0
+      ]
+    }
+  ]
+}

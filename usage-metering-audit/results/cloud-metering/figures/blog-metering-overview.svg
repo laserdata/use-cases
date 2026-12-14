@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="940" viewBox="0 0 900 470" role="img" aria-label="Results of the four tests on LaserData Cloud. Billing through faults: 7,200,000 events billed once, 144,440 repeat copies dropped, 0 units of difference. Send to billing meter p99 at most 213 ms. Three audits replayed from the cluster, 0 differences. Server at most 20% of one core per node, 0 under-replicated partitions.">
+<rect width="900" height="470" fill="#0A1722"/>
+<text x="28" y="32" style="font:600 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;letter-spacing:.06em;fill:#93A0B6">7.2M USAGE EVENTS ON A 3-NODE LASERDATA CLOUD CLUSTER · ONE PANEL PER TEST</text>
+<rect x="28" y="48" width="416" height="196" rx="10" fill="#0F1E2B" stroke="#24344A"/>
+<text x="44" y="72" style="font:600 10.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;letter-spacing:.06em;fill:#93A0B6">1 · BILLING THROUGH FAULTS</text>
+<text x="44.0" y="90.0" text-anchor="start" style="font:400 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#93A0B6">meter killed 5 times, gateway killed once, 2 network cuts</text>
+<text x="44.0" y="130.0" text-anchor="start" style="font:700 26px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8CC63F">0 units of difference</text>
+<text x="44.0" y="150.0" text-anchor="start" style="font:400 11.5px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">from the ground truth, 7,199,534,681 units billed</text>
+<rect x="44" y="168" width="376.4" height="22" rx="3" fill="#8CC63F"/>
+<rect x="420.4" y="168" width="7.6" height="22" rx="2" fill="#F6B94A"/>
+<text x="44.0" y="210.0" text-anchor="start" style="font:600 11.5px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8CC63F">7,200,000 events billed once</text>
+<text x="428.0" y="210.0" text-anchor="end" style="font:600 11.5px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#F6B94A">144,440 repeats dropped</text>
+<text x="44.0" y="228.0" text-anchor="start" style="font:400 10.5px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#93A0B6">of 7,344,440 records the meter read</text>
+<rect x="456" y="48" width="416" height="196" rx="10" fill="#0F1E2B" stroke="#24344A"/>
+<text x="472" y="72" style="font:600 10.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;letter-spacing:.06em;fill:#93A0B6">2 · SEND TO BILLING METER, P99</text>
+<text x="472.0" y="90.0" text-anchor="start" style="font:400 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#93A0B6">no faults, at three send rates</text>
+<line x1="514" x2="858" y1="214.0" y2="214.0" stroke="#24344A"/>
+<text x="508.0" y="218.0" text-anchor="end" style="font:400 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">0 ms</text>
+<line x1="514" x2="858" y1="180.0" y2="180.0" stroke="#24344A"/>
+<text x="508.0" y="184.0" text-anchor="end" style="font:400 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">100 ms</text>
+<line x1="514" x2="858" y1="146.0" y2="146.0" stroke="#24344A"/>
+<text x="508.0" y="150.0" text-anchor="end" style="font:400 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">200 ms</text>
+<line x1="514" x2="858" y1="112.0" y2="112.0" stroke="#24344A"/>
+<text x="508.0" y="116.0" text-anchor="end" style="font:400 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">300 ms</text>
+<rect x="541.3" y="193.9" width="28" height="20.1" rx="3" fill="#52EAFD"/>
+<text x="555.3" y="189.9" text-anchor="middle" style="font:400 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">59</text>
+<rect x="573.3" y="170.7" width="28" height="43.3" rx="3" fill="#8CC63F"/>
+<text x="587.3" y="166.7" text-anchor="middle" style="font:400 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">127</text>
+<text x="571.3" y="228.0" text-anchor="middle" style="font:400 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">1,000/s</text>
+<rect x="656.0" y="188.8" width="28" height="25.2" rx="3" fill="#52EAFD"/>
+<text x="670.0" y="184.8" text-anchor="middle" style="font:400 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">74</text>
+<rect x="688.0" y="166.2" width="28" height="47.8" rx="3" fill="#8CC63F"/>
+<text x="702.0" y="162.2" text-anchor="middle" style="font:400 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">141</text>
+<text x="686.0" y="228.0" text-anchor="middle" style="font:400 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">2,000/s</text>
+<rect x="770.7" y="141.7" width="28" height="72.3" rx="3" fill="#52EAFD"/>
+<text x="784.7" y="137.7" text-anchor="middle" style="font:400 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">213</text>
+<rect x="802.7" y="124.3" width="28" height="89.7" rx="3" fill="#8CC63F"/>
+<text x="816.7" y="120.3" text-anchor="middle" style="font:400 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">264</text>
+<text x="800.7" y="228.0" text-anchor="middle" style="font:400 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">5,000/s</text>
+<rect x="686" y="80" width="10" height="10" rx="2" fill="#52EAFD"/><text x="700.0" y="89.0" text-anchor="start" style="font:400 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">at the meter</text>
+<rect x="778" y="80" width="10" height="10" rx="2" fill="#8CC63F"/><text x="792.0" y="89.0" text-anchor="start" style="font:400 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">in the bill</text>
+<rect x="28" y="256" width="416" height="196" rx="10" fill="#0F1E2B" stroke="#24344A"/>
+<text x="44" y="280" style="font:600 10.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;letter-spacing:.06em;fill:#93A0B6">3 · AUDIT REPLAY FROM THE CLUSTER</text>
+<text x="44.0" y="298.0" text-anchor="start" style="font:400 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#93A0B6">recounted one per event id, compared with the bill</text>
+<text x="44.0" y="322.0" text-anchor="start" style="font:400 11.5px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">by timestamp, 10 minutes</text>
+<rect x="44" y="330" width="21.0" height="14" rx="3" fill="#52EAFD"/>
+<text x="71.0" y="341.0" text-anchor="start" style="font:400 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">1,200,013 events in 149 s</text>
+<text x="428.0" y="341.0" text-anchor="end" style="font:700 11.5px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8CC63F">0 differences</text>
+<text x="44.0" y="364.0" text-anchor="start" style="font:400 11.5px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">by offset, one tenant-minute</text>
+<rect x="44" y="372" width="3.0" height="14" rx="3" fill="#52EAFD"/>
+<text x="53.0" y="383.0" text-anchor="start" style="font:400 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">3,882 events in 1.5 s</text>
+<text x="428.0" y="383.0" text-anchor="end" style="font:700 11.5px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8CC63F">0 differences</text>
+<text x="44.0" y="406.0" text-anchor="start" style="font:400 11.5px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">from the first offset, the hour</text>
+<rect x="44" y="414" width="126.0" height="14" rx="3" fill="#52EAFD"/>
+<text x="176.0" y="425.0" text-anchor="start" style="font:400 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">7,200,000 events</text>
+<text x="428.0" y="425.0" text-anchor="end" style="font:700 11.5px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8CC63F">0 differences</text>
+<rect x="456" y="256" width="416" height="196" rx="10" fill="#0F1E2B" stroke="#24344A"/>
+<text x="472" y="280" style="font:600 10.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;letter-spacing:.06em;fill:#93A0B6">4 · LASER STREAMS SERVER PER NODE</text>
+<text x="472.0" y="298.0" text-anchor="start" style="font:400 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#93A0B6">through the billing run and every fault</text>
+<text x="472.0" y="324.0" text-anchor="start" style="font:400 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">CPU, % of one core</text>
+<rect x="472" y="332" width="384" height="16" rx="3" fill="#0A1722" stroke="#24344A"/>
+<rect x="472" y="332" width="76.4" height="16" rx="3" fill="#8CC63F"/>
+<text x="554.4" y="344.0" text-anchor="start" style="font:400 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">peak 20% · median 9%</text>
+<text x="856.0" y="362.0" text-anchor="end" style="font:400 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">100%</text>
+<text x="472.0" y="404.0" text-anchor="start" style="font:700 24px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8CC63F">1.3 GiB</text>
+<text x="472.0" y="424.0" text-anchor="start" style="font:400 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">memory, peak</text>
+<text x="604.0" y="404.0" text-anchor="start" style="font:700 24px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8CC63F">0</text>
+<text x="604.0" y="424.0" text-anchor="start" style="font:400 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">under-replicated</text>
+<text x="736.0" y="404.0" text-anchor="start" style="font:700 24px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8CC63F">0</text>
+<text x="736.0" y="424.0" text-anchor="start" style="font:400 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">server restarts</text>
+</svg>

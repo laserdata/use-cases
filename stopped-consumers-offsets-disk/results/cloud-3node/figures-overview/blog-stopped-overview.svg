@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="940" viewBox="0 0 900 470" role="img" aria-label="Results of the three tests on LaserData Cloud. A consumer group stopped for two hours resumed at the next offset on every partition in both runs, 0 missing and 0 received twice of 22,800,000 records, caught up in 27 to 28 minutes. Disk per node while stopped reached 16.1 and 15.7 GiB, then came back within the 4 GiB topic limit. With no consumer group, disk peaked at 3.3 GiB. Server CPU at most 14.2% of one core, 0 under-replicated partitions.">
+<rect width="900" height="470" fill="#0A1722"/>
+<text x="28" y="32" style="font:600 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;letter-spacing:.06em;fill:#93A0B6">CONSUMER GROUP STOPPED FOR TWO HOURS ON A 3-NODE LASERDATA CLOUD CLUSTER · BOTH RUNS</text>
+<rect x="28" y="48" width="416" height="196" rx="10" fill="#0F1E2B" stroke="#24344A"/>
+<text x="44" y="72" style="font:600 10.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;letter-spacing:.06em;fill:#93A0B6">1 · RESUME AFTER THE STOP</text>
+<text x="44.0" y="90.0" text-anchor="start" style="font:400 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#93A0B6">14.4M records arrived while the group was stopped</text>
+<text x="44.0" y="128.0" text-anchor="start" style="font:700 24px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8CC63F">0 missing · 0 received twice</text>
+<text x="44.0" y="148.0" text-anchor="start" style="font:400 11.5px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">of 22,800,000 records, in each run</text>
+<text x="44.0" y="176.0" text-anchor="start" style="font:400 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">run</text>
+<text x="88.0" y="176.0" text-anchor="start" style="font:400 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">partition</text>
+<text x="158.0" y="176.0" text-anchor="start" style="font:400 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">stored</text>
+<text x="238.0" y="176.0" text-anchor="start" style="font:400 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6">first after resume</text>
+<text x="344.0" y="176.0" text-anchor="start" style="font:400 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#93A0B6"></text>
+<text x="44.0" y="191.0" text-anchor="start" style="font:400 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">1</text>
+<text x="88.0" y="191.0" text-anchor="start" style="font:400 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">0</text>
+<text x="158.0" y="191.0" text-anchor="start" style="font:400 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">599,399</text>
+<text x="238.0" y="191.0" text-anchor="start" style="font:400 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">599,400</text>
+<text x="344.0" y="191.0" text-anchor="start" style="font:400 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#8CC63F">next offset</text>
+<text x="44.0" y="204.0" text-anchor="start" style="font:400 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">1</text>
+<text x="88.0" y="204.0" text-anchor="start" style="font:400 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">1</text>
+<text x="158.0" y="204.0" text-anchor="start" style="font:400 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">599,300</text>
+<text x="238.0" y="204.0" text-anchor="start" style="font:400 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">599,301</text>
+<text x="344.0" y="204.0" text-anchor="start" style="font:400 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#8CC63F">next offset</text>
+<text x="44.0" y="217.0" text-anchor="start" style="font:400 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">2</text>
+<text x="88.0" y="217.0" text-anchor="start" style="font:400 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">0</text>
+<text x="158.0" y="217.0" text-anchor="start" style="font:400 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">598,799</text>
+<text x="238.0" y="217.0" text-anchor="start" style="font:400 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">598,800</text>
+<text x="344.0" y="217.0" text-anchor="start" style="font:400 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#8CC63F">next offset</text>
+<text x="44.0" y="230.0" text-anchor="start" style="font:400 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">2</text>
+<text x="88.0" y="230.0" text-anchor="start" style="font:400 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">1</text>
+<text x="158.0" y="230.0" text-anchor="start" style="font:400 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">598,700</text>
+<text x="238.0" y="230.0" text-anchor="start" style="font:400 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">598,701</text>
+<text x="344.0" y="230.0" text-anchor="start" style="font:400 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#8CC63F">next offset</text>
+<text x="428.0" y="128.0" text-anchor="end" style="font:400 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#93A0B6">caught up in</text>
+<text x="428.0" y="148.0" text-anchor="end" style="font:700 15px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8CC63F">27 to 28 min</text>
+<rect x="456" y="48" width="416" height="196" rx="10" fill="#0F1E2B" stroke="#24344A"/>
+<text x="472" y="72" style="font:600 10.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;letter-spacing:.06em;fill:#93A0B6">2 · DISK PER NODE, STOPPED GROUP</text>
+<text x="472.0" y="90.0" text-anchor="start" style="font:400 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#93A0B6">above its starting level, at resume and at the end of the run</text>
+<text x="472.0" y="127.0" text-anchor="start" style="font:400 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">run 1, at resume</text>
+<rect x="566" y="114" width="208.5" height="18" rx="3" fill="#F6B94A"/>
+<text x="780.5" y="127.0" text-anchor="start" style="font:400 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">16.1 GiB</text>
+<text x="472.0" y="153.0" text-anchor="start" style="font:400 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">run 2, at resume</text>
+<rect x="566" y="140" width="202.5" height="18" rx="3" fill="#F6B94A"/>
+<text x="774.5" y="153.0" text-anchor="start" style="font:400 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">15.7 GiB</text>
+<text x="472.0" y="179.0" text-anchor="start" style="font:400 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">run 1, end</text>
+<rect x="566" y="166" width="19.8" height="18" rx="3" fill="#8CC63F"/>
+<text x="623.7" y="179.0" text-anchor="start" style="font:400 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">1.5 GiB</text>
+<text x="472.0" y="205.0" text-anchor="start" style="font:400 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">run 2, end</text>
+<rect x="566" y="192" width="11.7" height="18" rx="3" fill="#8CC63F"/>
+<text x="623.7" y="205.0" text-anchor="start" style="font:400 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">0.9 GiB</text>
+<line x1="617.7" x2="617.7" y1="108" y2="212" stroke="#8CC63F" stroke-dasharray="4 3"/>
+<text x="621.7" y="110.0" text-anchor="start" style="font:400 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#8CC63F">4 GiB limit incl. active segments</text>
+<text x="472.0" y="232.0" text-anchor="start" style="font:600 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8CC63F">back within the limit 1.6 min after catching up</text>
+<rect x="28" y="256" width="416" height="196" rx="10" fill="#0F1E2B" stroke="#24344A"/>
+<text x="44" y="280" style="font:600 10.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;letter-spacing:.06em;fill:#93A0B6">3 · DISK PER NODE, NO CONSUMER GROUP</text>
+<text x="44.0" y="298.0" text-anchor="start" style="font:400 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#93A0B6">same topic and write rate for 61 minutes</text>
+<text x="44.0" y="335.0" text-anchor="start" style="font:400 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">peak</text>
+<rect x="138" y="322" width="128.2" height="18" rx="3" fill="#8CC63F"/>
+<text x="297.8" y="335.0" text-anchor="start" style="font:400 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">3.3 GiB</text>
+<text x="44.0" y="365.0" text-anchor="start" style="font:400 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">after a cleanup</text>
+<rect x="138" y="352" width="47.3" height="18" rx="3" fill="#8CC63F"/>
+<text x="297.8" y="365.0" text-anchor="start" style="font:400 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#E6EBF3">1.2 GiB</text>
+<line x1="291.8" x2="291.8" y1="316" y2="376" stroke="#8CC63F" stroke-dasharray="4 3"/>
+<text x="287.8" y="318.0" text-anchor="end" style="font:400 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#8CC63F">4 GiB limit incl. active segments</text>
+<text x="44.0" y="440.0" text-anchor="start" style="font:600 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8CC63F">within the topic's limit for the whole run</text>
+<rect x="456" y="256" width="416" height="196" rx="10" fill="#0F1E2B" stroke="#24344A"/>
+<text x="472" y="280" style="font:600 10.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;letter-spacing:.06em;fill:#93A0B6">LASER STREAMS SERVER PER NODE</text>
+<text x="472.0" y="298.0" text-anchor="start" style="font:400 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#93A0B6">through the live read, the stop and the catch-up, both runs</text>
+<text x="472.0" y="356.0" text-anchor="start" style="font:700 26px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8CC63F">14.2%</text>
+<text x="472.0" y="378.0" text-anchor="start" style="font:400 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">peak CPU, one core</text>
+<text x="604.0" y="356.0" text-anchor="start" style="font:700 26px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8CC63F">0</text>
+<text x="604.0" y="378.0" text-anchor="start" style="font:400 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">under-replicated</text>
+<text x="736.0" y="356.0" text-anchor="start" style="font:700 26px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8CC63F">0</text>
+<text x="736.0" y="378.0" text-anchor="start" style="font:400 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#E6EBF3">server restarts</text>
+<text x="472.0" y="422.0" text-anchor="start" style="font:400 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#93A0B6">consumer memory at most 78.5 MiB on the application VM</text>
+</svg>

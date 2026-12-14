@@ -1,0 +1,395 @@
+{
+  "test": "sale",
+  "stream": "commerce",
+  "partitions": {
+    "catalog": 2,
+    "orders": 1
+  },
+  "retention_ms": 259200000.0,
+  "stores": 200,
+  "skus": 5000,
+  "catalog_keys": 1000000,
+  "hot_keys": 10000,
+  "schedule": [
+    [
+      0.0,
+      2400.0
+    ],
+    [
+      300.0,
+      12000.0
+    ],
+    [
+      420.0,
+      2400.0
+    ]
+  ],
+  "duration_s": 1200.0,
+  "restarts": [
+    [
+      "storefront",
+      "offset",
+      600.0
+    ],
+    [
+      "pricing",
+      "timestamp",
+      840.0
+    ]
+  ],
+  "linger_ms": 20.0,
+  "max_batch": 100,
+  "max_wait_ms": 1000.0,
+  "min_count": 1,
+  "budget_ms": 100.0,
+  "changes_sent": 4016168,
+  "send_failed": 0,
+  "orders_opened": 161279,
+  "writer_send_ack_ms": [
+    {
+      "p50": 1.71,
+      "p99": 2.3,
+      "p999": 4.62,
+      "max": 227.27
+    },
+    {
+      "p50": 1.71,
+      "p99": 2.32,
+      "p999": 4.07,
+      "max": 57.8
+    },
+    {
+      "p50": 1.51,
+      "p99": 1.94,
+      "p999": 2.45,
+      "max": 70.98
+    }
+  ],
+  "writer_mean_batch": [
+    30.02,
+    30.0,
+    15.29
+  ],
+  "batches_per_s": 132.7,
+  "batches_per_s_peak": 143,
+  "writer_max_schedule_lag_ms": [
+    2.8,
+    4.2,
+    1.0
+  ],
+  "writer_backpressure_s": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "views": {
+    "pricing": {
+      "topic": "catalog",
+      "partitions": 2,
+      "changes_sent": 3225596,
+      "missing": 0,
+      "duplicates": 0,
+      "older": 0,
+      "gaps": 0,
+      "mismatched_keys": 0,
+      "keys_checked": 896096,
+      "incarnations": 4,
+      "errors": {},
+      "final_present": true,
+      "phases": {
+        "warmup": {
+          "n": 115170,
+          "p50": 14.86,
+          "p99": 24.68,
+          "p999": 25.17,
+          "max": 39.9
+        },
+        "steady": {
+          "n": 460800,
+          "p50": 15.0,
+          "p99": 24.68,
+          "p999": 30.71,
+          "max": 61.02
+        },
+        "spike": {
+          "n": 1151891,
+          "p50": 31.33,
+          "p99": 47.59,
+          "p999": 59.23,
+          "max": 73.27
+        },
+        "after-spike": {
+          "n": 345707,
+          "p50": 15.15,
+          "p99": 28.08,
+          "p999": 43.08,
+          "max": 230.42
+        },
+        "storefront-rebuild": {
+          "n": 459620,
+          "p50": 15.31,
+          "p99": 37.85,
+          "p999": 54.16,
+          "max": 80.4
+        },
+        "pricing-rebuild": {
+          "n": 630491,
+          "p50": 15.0,
+          "p99": 24.68,
+          "p999": 31.65,
+          "max": 165.21
+        }
+      }
+    },
+    "storefront": {
+      "topic": "catalog",
+      "partitions": 2,
+      "changes_sent": 3225596,
+      "missing": 0,
+      "duplicates": 0,
+      "older": 0,
+      "gaps": 0,
+      "mismatched_keys": 0,
+      "keys_checked": 896096,
+      "incarnations": 4,
+      "errors": {},
+      "final_present": true,
+      "phases": {
+        "warmup": {
+          "n": 115170,
+          "p50": 14.86,
+          "p99": 24.68,
+          "p999": 25.17,
+          "max": 39.93
+        },
+        "steady": {
+          "n": 460800,
+          "p50": 15.0,
+          "p99": 24.68,
+          "p999": 30.71,
+          "max": 61.0
+        },
+        "spike": {
+          "n": 1151891,
+          "p50": 31.33,
+          "p99": 48.06,
+          "p999": 58.65,
+          "max": 72.11
+        },
+        "after-spike": {
+          "n": 345391,
+          "p50": 15.15,
+          "p99": 28.36,
+          "p999": 43.95,
+          "max": 230.39
+        },
+        "storefront-rebuild": {
+          "n": 408448,
+          "p50": 15.0,
+          "p99": 24.68,
+          "p999": 28.93,
+          "max": 99.5
+        },
+        "pricing-rebuild": {
+          "n": 691227,
+          "p50": 15.15,
+          "p99": 25.42,
+          "p999": 40.99,
+          "max": 228.24
+        }
+      }
+    },
+    "tracker": {
+      "topic": "orders",
+      "partitions": 1,
+      "changes_sent": 790572,
+      "missing": 0,
+      "duplicates": 0,
+      "older": 0,
+      "gaps": 0,
+      "mismatched_keys": 0,
+      "keys_checked": 161279,
+      "incarnations": 1,
+      "errors": {},
+      "final_present": true,
+      "phases": {
+        "warmup": {
+          "n": 16264,
+          "p50": 13.32,
+          "p99": 23.25,
+          "p999": 24.19,
+          "max": 24.93
+        },
+        "steady": {
+          "n": 112000,
+          "p50": 13.99,
+          "p99": 24.19,
+          "p999": 27.53,
+          "max": 34.13
+        },
+        "spike": {
+          "n": 224855,
+          "p50": 16.41,
+          "p99": 28.08,
+          "p999": 38.61,
+          "max": 48.08
+        },
+        "after-spike": {
+          "n": 149397,
+          "p50": 15.15,
+          "p99": 27.26,
+          "p999": 40.58,
+          "max": 65.85
+        },
+        "storefront-rebuild": {
+          "n": 115288,
+          "p50": 14.28,
+          "p99": 37.85,
+          "p999": 53.62,
+          "max": 92.55
+        },
+        "pricing-rebuild": {
+          "n": 172768,
+          "p50": 14.42,
+          "p99": 51.53,
+          "p999": 66.74,
+          "max": 76.95
+        }
+      }
+    }
+  },
+  "phases": {
+    "warmup": {
+      "n": 246604,
+      "p50": 14.71,
+      "p99": 24.68,
+      "p999": 25.17,
+      "max": 39.93
+    },
+    "steady": {
+      "n": 1033600,
+      "p50": 14.86,
+      "p99": 24.68,
+      "p999": 30.41,
+      "max": 61.02
+    },
+    "spike": {
+      "n": 2528637,
+      "p50": 30.71,
+      "p99": 47.59,
+      "p999": 58.65,
+      "max": 73.27
+    },
+    "after-spike": {
+      "n": 840495,
+      "p50": 15.15,
+      "p99": 28.08,
+      "p999": 43.08,
+      "max": 230.42
+    },
+    "storefront-rebuild": {
+      "n": 983356,
+      "p50": 15.0,
+      "p99": 31.33,
+      "p999": 51.53,
+      "max": 99.5
+    },
+    "pricing-rebuild": {
+      "n": 1494486,
+      "p50": 15.0,
+      "p99": 25.42,
+      "p999": 56.36,
+      "max": 228.24
+    }
+  },
+  "rebuilds": [
+    {
+      "view": "pricing",
+      "partition": 0,
+      "incarnation": 1,
+      "mode": "timestamp",
+      "restart_s": 845.28,
+      "caught_up_s": 26.62,
+      "history_changes": 1272249,
+      "rebuild_read_s": 25.96,
+      "history_per_s": 47793,
+      "catching_up": {
+        "n": 25456,
+        "p50": 13285.77,
+        "p99": 26136.06,
+        "p999": 26208.45,
+        "max": 26208.45
+      }
+    },
+    {
+      "view": "pricing",
+      "partition": 1,
+      "incarnation": 1,
+      "mode": "timestamp",
+      "restart_s": 845.27,
+      "caught_up_s": 26.3,
+      "history_changes": 1272244,
+      "rebuild_read_s": 25.96,
+      "history_per_s": 48374,
+      "catching_up": {
+        "n": 25156,
+        "p50": 13023.99,
+        "p99": 25877.28,
+        "p999": 25877.28,
+        "max": 25894.34
+      }
+    },
+    {
+      "view": "storefront",
+      "partition": 0,
+      "incarnation": 1,
+      "mode": "offset",
+      "restart_s": 605.25,
+      "caught_up_s": 22.01,
+      "history_changes": 1041826,
+      "rebuild_read_s": 21.26,
+      "history_per_s": 47334,
+      "catching_up": {
+        "n": 21034,
+        "p50": 10888.28,
+        "p99": 21419.66,
+        "p999": 21619.0,
+        "max": 21619.0
+      }
+    },
+    {
+      "view": "storefront",
+      "partition": 1,
+      "incarnation": 1,
+      "mode": "offset",
+      "restart_s": 605.25,
+      "caught_up_s": 22.22,
+      "history_changes": 1041822,
+      "rebuild_read_s": 21.27,
+      "history_per_s": 46887,
+      "catching_up": {
+        "n": 21239,
+        "p50": 10997.16,
+        "p99": 21633.86,
+        "p999": 21832.94,
+        "max": 21832.94
+      }
+    }
+  ],
+  "p99_within_budget": {
+    "steady": true,
+    "spike": true,
+    "after-spike": true,
+    "storefront-rebuild": true,
+    "pricing-rebuild": true
+  },
+  "aborted": null,
+  "checks": {
+    "every_change_acknowledged": true,
+    "every_view_matches_truth": true,
+    "none_missing_none_repeated": true,
+    "per_key_order_kept": true,
+    "every_restart_caught_up": true
+  },
+  "pass": true
+}
