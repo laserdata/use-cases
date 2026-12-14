@@ -1,7 +1,5 @@
 # How LaserData keeps streaming memory steady under a 7M-record load
 
-> `use-cases` repo next to [`bounded-memory-under-pressure`](../bounded-memory-under-pressure).
-
 LaserData analysed 800+ public issues from other open-source streaming projects, where consumers and producers take gigabytes of memory during backlogs and outages. On LaserData Cloud, memory stayed steady and bounded under a 7M-record load.
 
 > **LaserData kept memory low while streaming 7 million records: at most 77.2 MiB for a consumer reading the backlog, 92 MiB for a producer through a network outage, and 544 MiB for a server after a restart.** That is a small fraction of the 6 GB, 8 GB and 5 GiB that public issues from other open-source streaming projects report for the same situations.
