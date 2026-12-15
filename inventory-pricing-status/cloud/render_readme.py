@@ -202,6 +202,7 @@ def main() -> None:
         f"having re-read {rng(m2(c['rebuild_history_min']['timestamp']), m2(c['rebuild_history_max']['timestamp']))} million per partition "
         f"from the point in time. \"Current again\" means the first change made after the restart was applied within {budget:g} ms. "
         f"A replaced cache node can load its state back from the stream it already reads, with no snapshot or second store to restore. "
+        f"This works while the topic still holds every key's latest change; a key that has not changed within the expiry needs a periodic snapshot or a re-send. "
         f"In all, the rebuilds re-read {pair(m(rb_tot[0]), m(rb_tot[1]), ' million stored changes')}.\n\n"
         f"**The rebuild pace was set by the view, not the cluster.** Each restarted process read stored changes in pages and capped "
         f"itself at {n0(cap)} changes/s, so a rebuild shares the cluster with live traffic the way a production rebuild would; it read "

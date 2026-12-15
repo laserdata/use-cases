@@ -46,7 +46,7 @@ During the same runs, the network between the application VM and the cluster was
 
 With nothing failing, the relay published 7 million orders at 5,000 orders per second.
 
-**Median 27.2 ms from database commit to acknowledged event, at 5,000 orders per second.** The delay from the order's database transaction to LaserData acknowledging its event was 26.7 to 27.2 ms at the median and 36.7 to 37.9 ms for 9 in 10 orders across the two runs. That includes the relay claiming the row in PostgreSQL, sending its batch to a topic with `persisted` durability, and receiving the acknowledgement, so downstream services hear about an order tens of milliseconds after it is saved, with the outbox's extra database round trips included.
+**Median 27.2 ms from database commit to acknowledged event, at 5,000 orders per second.** The delay from the order's database transaction to LaserData acknowledging its event was 26.7 to 27.2 ms at the median and 36.7 to 37.9 ms for 9 in 10 orders across the two runs. That includes the relay claiming the row in PostgreSQL, sending its batch to a topic with `persisted` durability, and receiving the acknowledgement, so the event is stored and ready for downstream services tens of milliseconds after the order is saved, with the outbox's extra database round trips included.
 
 ![Bar chart: delay from the order's transaction to LaserData acknowledging its event, 27.2 ms typical and 37.9 ms for 9 in 10 orders](results/cloud-large-3node/figures/blog-outbox-delay.svg)
 
@@ -81,7 +81,7 @@ The relay's send:
 
 ```rust
 // The batch was recorded in PostgreSQL before this send, with its epoch and first sequence.
-let producer = BatchProducer::new(producer_id, batch.epoch, batch.base_seq)?;
+let producer = BatchProducer::new(producer_id, batch.epoch, batch.base_seq).expect("producer within limits");
 let reply = laser.client()
     .send_producer_messages(&stream, &topic, partition, producer, &mut messages)
     .await?;
